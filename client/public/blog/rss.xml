@@ -5,7 +5,7 @@
     <link>https://www.orbitalsimulatorhub.com/blog</link>
     <description>Space technology, orbital mechanics, spacecraft simulation, robotics, artificial intelligence, and Space-AGI research.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 15:11:41 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:06:12 GMT</lastBuildDate>
     <generator>OrbitalSimulatorHub RSS Generator</generator>
     <atom:link href="https://www.orbitalsimulatorhub.com/blog/rss.xml" rel="self" type="application/rss+xml" />
     <image>
@@ -14,20 +14,20 @@
       <link>https://www.orbitalsimulatorhub.com</link>
     </image>
     <item>
+      <title>Daily Space News - 2026-11-28</title>
+      <link>https://www.orbitalsimulatorhub.com/blog/space-news-2026-11-28</link>
+      <guid isPermaLink="true">https://www.orbitalsimulatorhub.com/blog/space-news-2026-11-28</guid>
+      <description>6 recent, attributed space headlines, grouped by planet and mission topic.</description>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <category>nasa-news</category>
+      <author>OrbitalSimulatorHub</author>
+    </item>
+    <item>
       <title>Daily Space News - 2026-11-27</title>
       <link>https://www.orbitalsimulatorhub.com/blog/space-news-2026-11-27</link>
       <guid isPermaLink="true">https://www.orbitalsimulatorhub.com/blog/space-news-2026-11-27</guid>
       <description>5 recent, attributed space headlines, grouped by planet and mission topic.</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <category>nasa-news</category>
-      <author>OrbitalSimulatorHub</author>
-    </item>
-    <item>
-      <title>Daily Space News - 2026-11-26</title>
-      <link>https://www.orbitalsimulatorhub.com/blog/space-news-2026-11-26</link>
-      <guid isPermaLink="true">https://www.orbitalsimulatorhub.com/blog/space-news-2026-11-26</guid>
-      <description>5 recent, attributed space headlines, grouped by planet and mission topic.</description>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
       <category>nasa-news</category>
       <author>OrbitalSimulatorHub</author>
     </item>

@@ -1,5 +1,62 @@
 [
   {
+    "slug": "space-news-2026-11-28",
+    "title": "Daily Space News - 2026-11-28",
+    "excerpt": "6 recent, attributed space headlines, grouped by planet and mission topic.",
+    "content": "Daily space news desk for 2026-11-28 (America/New_York).\n\nAttributed headlines published within the last 7 days, because fewer than four headlines fell inside 48 hours. Follow each source for the full reporting; publication dates are not necessarily event dates.\n\n## Earth\n\n- [Seeking Refuge on Resolution Island](https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/) - NASA, published 2026-11-26.\n\n- [Dragon Returns to Earth Packed With Science and Cargo](https://www.nasa.gov/blogs/spacestation/2026/11/21/dragon-returns-to-earth-packed-with-science-and-cargo/) - NASA station, published 2026-11-21.\n\n## Mars\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Neptune\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Mercury\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Venus\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Jupiter\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Saturn\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Uranus\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Moon\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Space\n\n- [NASA Rolls Toward Northrop Grumman CRS-25 Launch with Pad Arrival](https://www.nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival/) - NASA station, published 2026-11-28.\n\n- [APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph](https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/) - NASA, published 2026-11-28.\n\n- [Progress Cargo Craft Docks to Station on Thanksgiving Day](https://www.nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-docks-to-station-on-thanksgiving-day/) - NASA station, published 2026-11-26.\n\n- [Progress Cargo Craft Approaching Station With Space Delivery](https://www.nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-approaching-station-with-space-delivery/) - NASA station, published 2026-11-26.\n\n## Coverage note\nOne or more feeds were unavailable; this roundup has partial source coverage.",
+    "category": "nasa-news",
+    "date": "2026-11-28",
+    "tags": [
+      "Space news",
+      "Earth",
+      "Space"
+    ],
+    "sources": [
+      {
+        "title": "Seeking Refuge on Resolution Island",
+        "url": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/",
+        "source": "NASA",
+        "published": "2026-11-26T05:01:00+00:00",
+        "topic": "Earth"
+      },
+      {
+        "title": "Dragon Returns to Earth Packed With Science and Cargo",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/11/21/dragon-returns-to-earth-packed-with-science-and-cargo/",
+        "source": "NASA station",
+        "published": "2026-11-21T22:10:07+00:00",
+        "topic": "Earth"
+      },
+      {
+        "title": "NASA Rolls Toward Northrop Grumman CRS-25 Launch with Pad Arrival",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival/",
+        "source": "NASA station",
+        "published": "2026-11-28T18:16:03+00:00",
+        "topic": "Space"
+      },
+      {
+        "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
+        "url": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
+        "source": "NASA",
+        "published": "2026-11-28T05:05:00+00:00",
+        "topic": "Space"
+      },
+      {
+        "title": "Progress Cargo Craft Docks to Station on Thanksgiving Day",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-docks-to-station-on-thanksgiving-day/",
+        "source": "NASA station",
+        "published": "2026-11-26T12:19:44+00:00",
+        "topic": "Space"
+      },
+      {
+        "title": "Progress Cargo Craft Approaching Station With Space Delivery",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-approaching-station-with-space-delivery/",
+        "source": "NASA station",
+        "published": "2026-11-26T11:32:37+00:00",
+        "topic": "Space"
+      }
+    ]
+  },
+  {
     "slug": "space-news-2026-11-27",
     "title": "Daily Space News - 2026-11-27",
     "excerpt": "5 recent, attributed space headlines, grouped by planet and mission topic.",
@@ -46,56 +103,6 @@
         "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
         "source": "NASA",
         "published": "2026-11-27T14:22:00+00:00",
-        "topic": "Space"
-      }
-    ]
-  },
-  {
-    "slug": "space-news-2026-11-26",
-    "title": "Daily Space News - 2026-11-26",
-    "excerpt": "5 recent, attributed space headlines, grouped by planet and mission topic.",
-    "content": "Daily space news desk for 2026-11-26 (America/New_York).\n\nAttributed headlines published within the last 48 hours. Follow each source for the full reporting; publication dates are not necessarily event dates.\n\n## Earth\n\n- [Seeking Refuge on Resolution Island](https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/) - NASA, published 2026-11-26.\n\n## Mars\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Neptune\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Mercury\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Venus\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Jupiter\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Saturn\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Uranus\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Moon\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Space\n\n- [Progress Cargo Craft Docks to Station on Thanksgiving Day](https://www.nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-docks-to-station-on-thanksgiving-day/) - NASA station, published 2026-11-26.\n\n- [Progress Cargo Craft Approaching Station With Space Delivery](https://www.nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-approaching-station-with-space-delivery/) - NASA station, published 2026-11-26.\n\n- [APOD: 2026 November 26 – Eye in the Sky: The Milky Way over Lençóis](https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/) - NASA, published 2026-11-26.\n\n- [Crew Works Biomedical Research Day Before Thanksgiving Space Delivery](https://www.nasa.gov/blogs/spacestation/2026/11/25/crew-works-biomedical-research-day-before-thanksgiving-space-delivery/) - NASA station, published 2026-11-25.\n\n## Coverage note\nOne or more feeds were unavailable; this roundup has partial source coverage.",
-    "category": "nasa-news",
-    "date": "2026-11-26",
-    "tags": [
-      "Space news",
-      "Earth",
-      "Space"
-    ],
-    "sources": [
-      {
-        "title": "Seeking Refuge on Resolution Island",
-        "url": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/",
-        "source": "NASA",
-        "published": "2026-11-26T05:01:00+00:00",
-        "topic": "Earth"
-      },
-      {
-        "title": "Progress Cargo Craft Docks to Station on Thanksgiving Day",
-        "url": "https://www.nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-docks-to-station-on-thanksgiving-day/",
-        "source": "NASA station",
-        "published": "2026-11-26T12:19:44+00:00",
-        "topic": "Space"
-      },
-      {
-        "title": "Progress Cargo Craft Approaching Station With Space Delivery",
-        "url": "https://www.nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-approaching-station-with-space-delivery/",
-        "source": "NASA station",
-        "published": "2026-11-26T11:32:37+00:00",
-        "topic": "Space"
-      },
-      {
-        "title": "APOD: 2026 November 26 – Eye in the Sky: The Milky Way over Lençóis",
-        "url": "https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/",
-        "source": "NASA",
-        "published": "2026-11-26T05:05:00+00:00",
-        "topic": "Space"
-      },
-      {
-        "title": "Crew Works Biomedical Research Day Before Thanksgiving Space Delivery",
-        "url": "https://www.nasa.gov/blogs/spacestation/2026/11/25/crew-works-biomedical-research-day-before-thanksgiving-space-delivery/",
-        "source": "NASA station",
-        "published": "2026-11-25T16:17:32+00:00",
         "topic": "Space"
       }
     ]
