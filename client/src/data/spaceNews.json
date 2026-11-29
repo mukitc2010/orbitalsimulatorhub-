@@ -1,5 +1,55 @@
 [
   {
+    "slug": "space-news-2026-11-29",
+    "title": "Daily Space News - 2026-11-29",
+    "excerpt": "5 recent, attributed space headlines, grouped by planet and mission topic.",
+    "content": "Daily space news desk for 2026-11-29 (America/New_York).\n\nAttributed headlines published within the last 48 hours. Follow each source for the full reporting; publication dates are not necessarily event dates.\n\n## Earth\n\n- [Cygnus XL Deploys Solar Arrays and Orbits Earth Toward Station](https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth-toward-station/) - NASA station, published 2026-11-29.\n\n## Mars\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Neptune\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Mercury\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Venus\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Jupiter\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Saturn\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Uranus\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Moon\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Space\n\n- [NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25](https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/) - NASA, published 2026-11-29.\n\n- [Cygnus XL Cargo Craft Launches Atop Falcon 9 Rocket to Resupply Crew](https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/) - NASA station, published 2026-11-29.\n\n- [Cygnus XL Cargo Craft Counts Down to Launch Atop Falcon 9 Rocket](https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-counts-down-to-launch-atop-falcon-9-rocket/) - NASA station, published 2026-11-29.\n\n- [APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud](https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/) - NASA, published 2026-11-29.\n\n## Coverage note\nOne or more feeds were unavailable; this roundup has partial source coverage.",
+    "category": "nasa-news",
+    "date": "2026-11-29",
+    "tags": [
+      "Space news",
+      "Earth",
+      "Space"
+    ],
+    "sources": [
+      {
+        "title": "Cygnus XL Deploys Solar Arrays and Orbits Earth Toward Station",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth-toward-station/",
+        "source": "NASA station",
+        "published": "2026-11-29T20:16:31+00:00",
+        "topic": "Earth"
+      },
+      {
+        "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+        "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+        "source": "NASA",
+        "published": "2026-11-29T20:17:39+00:00",
+        "topic": "Space"
+      },
+      {
+        "title": "Cygnus XL Cargo Craft Launches Atop Falcon 9 Rocket to Resupply Crew",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+        "source": "NASA station",
+        "published": "2026-11-29T16:19:16+00:00",
+        "topic": "Space"
+      },
+      {
+        "title": "Cygnus XL Cargo Craft Counts Down to Launch Atop Falcon 9 Rocket",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-counts-down-to-launch-atop-falcon-9-rocket/",
+        "source": "NASA station",
+        "published": "2026-11-29T15:29:48+00:00",
+        "topic": "Space"
+      },
+      {
+        "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+        "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+        "source": "NASA",
+        "published": "2026-11-29T05:05:00+00:00",
+        "topic": "Space"
+      }
+    ]
+  },
+  {
     "slug": "space-news-2026-11-28",
     "title": "Daily Space News - 2026-11-28",
     "excerpt": "6 recent, attributed space headlines, grouped by planet and mission topic.",
@@ -52,57 +102,6 @@
         "url": "https://www.nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-approaching-station-with-space-delivery/",
         "source": "NASA station",
         "published": "2026-11-26T11:32:37+00:00",
-        "topic": "Space"
-      }
-    ]
-  },
-  {
-    "slug": "space-news-2026-11-27",
-    "title": "Daily Space News - 2026-11-27",
-    "excerpt": "5 recent, attributed space headlines, grouped by planet and mission topic.",
-    "content": "Daily space news desk for 2026-11-27 (America/New_York).\n\nAttributed headlines published within the last 48 hours. Follow each source for the full reporting; publication dates are not necessarily event dates.\n\n## Earth\n\n- [Shivelyuch Socked In](https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/) - NASA, published 2026-11-27.\n\n## Mars\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Neptune\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Mercury\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Venus\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Jupiter\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Saturn\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Uranus\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Moon\n\n- [APOD: 2026 November 27 – The Moon Watchers](https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/) - NASA, published 2026-11-27.\n\n## Space\n\n- [NASA, Partners’ Preps on Track for Sunday Space Station Cargo Launch](https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch/) - NASA station, published 2026-11-27.\n\n- [Artemis III Astronaut Andre Douglas Visits VAB](https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/) - NASA, published 2026-11-27.\n\n- [NASA’s NG-25 Mission to Launch Pioneering Space Crops Research](https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/) - NASA, published 2026-11-27.\n\n## Coverage note\nOne or more feeds were unavailable; this roundup has partial source coverage.",
-    "category": "nasa-news",
-    "date": "2026-11-27",
-    "tags": [
-      "Space news",
-      "Earth",
-      "Moon",
-      "Space"
-    ],
-    "sources": [
-      {
-        "title": "Shivelyuch Socked In",
-        "url": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/",
-        "source": "NASA",
-        "published": "2026-11-27T05:01:00+00:00",
-        "topic": "Earth"
-      },
-      {
-        "title": "APOD: 2026 November 27 – The Moon Watchers",
-        "url": "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/",
-        "source": "NASA",
-        "published": "2026-11-27T05:05:00+00:00",
-        "topic": "Moon"
-      },
-      {
-        "title": "NASA, Partners’ Preps on Track for Sunday Space Station Cargo Launch",
-        "url": "https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch/",
-        "source": "NASA station",
-        "published": "2026-11-27T18:04:14+00:00",
-        "topic": "Space"
-      },
-      {
-        "title": "Artemis III Astronaut Andre Douglas Visits VAB",
-        "url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
-        "source": "NASA",
-        "published": "2026-11-27T15:01:00+00:00",
-        "topic": "Space"
-      },
-      {
-        "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-        "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
-        "source": "NASA",
-        "published": "2026-11-27T14:22:00+00:00",
         "topic": "Space"
       }
     ]
