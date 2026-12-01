@@ -1,5 +1,48 @@
 [
   {
+    "slug": "space-news-2026-11-30",
+    "title": "Daily Space News - 2026-11-30",
+    "excerpt": "4 recent, attributed space headlines, grouped by planet and mission topic.",
+    "content": "Daily space news desk for 2026-11-30 (America/New_York).\n\nAttributed headlines published within the last 48 hours. Follow each source for the full reporting; publication dates are not necessarily event dates.\n\n## Earth\n\n- [Alpenglow Bathes Himalayas in Gold](https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/) - NASA, published 2026-11-30.\n\n## Mars\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Neptune\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Mercury\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Venus\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Jupiter\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Saturn\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Uranus\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Moon\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Space\n\n- [Crew Awaits Cargo Mission Arrival, Conducts Advanced Health Checks](https://www.nasa.gov/blogs/spacestation/2026/11/30/crew-awaits-cargo-mission-arrival-conducts-advanced-health-checks/) - NASA station, published 2026-11-30.\n\n- [Hubble Studies Galaxy Similar to Milky Way](https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/) - NASA, published 2026-11-30.\n\n- [APOD: 2026 November 30 – Supermoon Before Star Cluster](https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/) - NASA, published 2026-11-30.\n\n## Coverage note\nOne or more feeds were unavailable; this roundup has partial source coverage.",
+    "category": "nasa-news",
+    "date": "2026-11-30",
+    "tags": [
+      "Space news",
+      "Earth",
+      "Space"
+    ],
+    "sources": [
+      {
+        "title": "Alpenglow Bathes Himalayas in Gold",
+        "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+        "source": "NASA",
+        "published": "2026-11-30T05:01:00+00:00",
+        "topic": "Earth"
+      },
+      {
+        "title": "Crew Awaits Cargo Mission Arrival, Conducts Advanced Health Checks",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/11/30/crew-awaits-cargo-mission-arrival-conducts-advanced-health-checks/",
+        "source": "NASA station",
+        "published": "2026-11-30T16:41:50+00:00",
+        "topic": "Space"
+      },
+      {
+        "title": "Hubble Studies Galaxy Similar to Milky Way",
+        "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+        "source": "NASA",
+        "published": "2026-11-30T16:16:57+00:00",
+        "topic": "Space"
+      },
+      {
+        "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
+        "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
+        "source": "NASA",
+        "published": "2026-11-30T05:05:00+00:00",
+        "topic": "Space"
+      }
+    ]
+  },
+  {
     "slug": "space-news-2026-11-29",
     "title": "Daily Space News - 2026-11-29",
     "excerpt": "5 recent, attributed space headlines, grouped by planet and mission topic.",
@@ -45,63 +88,6 @@
         "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
         "source": "NASA",
         "published": "2026-11-29T05:05:00+00:00",
-        "topic": "Space"
-      }
-    ]
-  },
-  {
-    "slug": "space-news-2026-11-28",
-    "title": "Daily Space News - 2026-11-28",
-    "excerpt": "6 recent, attributed space headlines, grouped by planet and mission topic.",
-    "content": "Daily space news desk for 2026-11-28 (America/New_York).\n\nAttributed headlines published within the last 7 days, because fewer than four headlines fell inside 48 hours. Follow each source for the full reporting; publication dates are not necessarily event dates.\n\n## Earth\n\n- [Seeking Refuge on Resolution Island](https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/) - NASA, published 2026-11-26.\n\n- [Dragon Returns to Earth Packed With Science and Cargo](https://www.nasa.gov/blogs/spacestation/2026/11/21/dragon-returns-to-earth-packed-with-science-and-cargo/) - NASA station, published 2026-11-21.\n\n## Mars\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Neptune\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Mercury\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Venus\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Jupiter\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Saturn\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Uranus\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Moon\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Space\n\n- [NASA Rolls Toward Northrop Grumman CRS-25 Launch with Pad Arrival](https://www.nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival/) - NASA station, published 2026-11-28.\n\n- [APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph](https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/) - NASA, published 2026-11-28.\n\n- [Progress Cargo Craft Docks to Station on Thanksgiving Day](https://www.nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-docks-to-station-on-thanksgiving-day/) - NASA station, published 2026-11-26.\n\n- [Progress Cargo Craft Approaching Station With Space Delivery](https://www.nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-approaching-station-with-space-delivery/) - NASA station, published 2026-11-26.\n\n## Coverage note\nOne or more feeds were unavailable; this roundup has partial source coverage.",
-    "category": "nasa-news",
-    "date": "2026-11-28",
-    "tags": [
-      "Space news",
-      "Earth",
-      "Space"
-    ],
-    "sources": [
-      {
-        "title": "Seeking Refuge on Resolution Island",
-        "url": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/",
-        "source": "NASA",
-        "published": "2026-11-26T05:01:00+00:00",
-        "topic": "Earth"
-      },
-      {
-        "title": "Dragon Returns to Earth Packed With Science and Cargo",
-        "url": "https://www.nasa.gov/blogs/spacestation/2026/11/21/dragon-returns-to-earth-packed-with-science-and-cargo/",
-        "source": "NASA station",
-        "published": "2026-11-21T22:10:07+00:00",
-        "topic": "Earth"
-      },
-      {
-        "title": "NASA Rolls Toward Northrop Grumman CRS-25 Launch with Pad Arrival",
-        "url": "https://www.nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival/",
-        "source": "NASA station",
-        "published": "2026-11-28T18:16:03+00:00",
-        "topic": "Space"
-      },
-      {
-        "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
-        "url": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
-        "source": "NASA",
-        "published": "2026-11-28T05:05:00+00:00",
-        "topic": "Space"
-      },
-      {
-        "title": "Progress Cargo Craft Docks to Station on Thanksgiving Day",
-        "url": "https://www.nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-docks-to-station-on-thanksgiving-day/",
-        "source": "NASA station",
-        "published": "2026-11-26T12:19:44+00:00",
-        "topic": "Space"
-      },
-      {
-        "title": "Progress Cargo Craft Approaching Station With Space Delivery",
-        "url": "https://www.nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-approaching-station-with-space-delivery/",
-        "source": "NASA station",
-        "published": "2026-11-26T11:32:37+00:00",
         "topic": "Space"
       }
     ]
