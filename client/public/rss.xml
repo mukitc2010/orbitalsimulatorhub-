@@ -5,7 +5,7 @@
     <link>https://www.orbitalsimulatorhub.com/blog</link>
     <description>Space technology, orbital mechanics, spacecraft simulation, robotics, artificial intelligence, and Space-AGI research.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 01:30:24 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 10:56:22 GMT</lastBuildDate>
     <generator>OrbitalSimulatorHub RSS Generator</generator>
     <atom:link href="https://www.orbitalsimulatorhub.com/rss.xml" rel="self" type="application/rss+xml" />
     <image>
@@ -14,20 +14,11 @@
       <link>https://www.orbitalsimulatorhub.com</link>
     </image>
     <item>
-      <title>Daily Space News - 2026-11-30</title>
-      <link>https://www.orbitalsimulatorhub.com/blog/space-news-2026-11-30</link>
-      <guid isPermaLink="true">https://www.orbitalsimulatorhub.com/blog/space-news-2026-11-30</guid>
-      <description>4 recent, attributed space headlines, grouped by planet and mission topic.</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <category>nasa-news</category>
-      <author>OrbitalSimulatorHub</author>
-    </item>
-    <item>
-      <title>Daily Space News - 2026-11-29</title>
-      <link>https://www.orbitalsimulatorhub.com/blog/space-news-2026-11-29</link>
-      <guid isPermaLink="true">https://www.orbitalsimulatorhub.com/blog/space-news-2026-11-29</guid>
-      <description>5 recent, attributed space headlines, grouped by planet and mission topic.</description>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <title>Daily Space News - 2026-12-02</title>
+      <link>https://www.orbitalsimulatorhub.com/blog/space-news-2026-12-02</link>
+      <guid isPermaLink="true">https://www.orbitalsimulatorhub.com/blog/space-news-2026-12-02</guid>
+      <description>6 recent, attributed space headlines, grouped by planet and mission topic.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <category>nasa-news</category>
       <author>OrbitalSimulatorHub</author>
     </item>

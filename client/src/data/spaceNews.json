@@ -1,11 +1,11 @@
 [
   {
-    "slug": "space-news-2026-11-30",
-    "title": "Daily Space News - 2026-11-30",
-    "excerpt": "4 recent, attributed space headlines, grouped by planet and mission topic.",
-    "content": "Daily space news desk for 2026-11-30 (America/New_York).\n\nAttributed headlines published within the last 48 hours. Follow each source for the full reporting; publication dates are not necessarily event dates.\n\n## Earth\n\n- [Alpenglow Bathes Himalayas in Gold](https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/) - NASA, published 2026-11-30.\n\n## Mars\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Neptune\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Mercury\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Venus\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Jupiter\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Saturn\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Uranus\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Moon\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Space\n\n- [Crew Awaits Cargo Mission Arrival, Conducts Advanced Health Checks](https://www.nasa.gov/blogs/spacestation/2026/11/30/crew-awaits-cargo-mission-arrival-conducts-advanced-health-checks/) - NASA station, published 2026-11-30.\n\n- [Hubble Studies Galaxy Similar to Milky Way](https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/) - NASA, published 2026-11-30.\n\n- [APOD: 2026 November 30 – Supermoon Before Star Cluster](https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/) - NASA, published 2026-11-30.\n\n## Coverage note\nOne or more feeds were unavailable; this roundup has partial source coverage.",
+    "slug": "space-news-2026-12-02",
+    "title": "Daily Space News - 2026-12-02",
+    "excerpt": "6 recent, attributed space headlines, grouped by planet and mission topic.",
+    "content": "Daily space news desk for 2026-12-02 (America/New_York).\n\nAttributed headlines published within the last 48 hours. Follow each source for the full reporting; publication dates are not necessarily event dates.\n\n## Earth\n\n- [Shades of Autumn and Winter in Japan](https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/) - NASA, published 2026-12-02.\n\n- [Nor’easter Churns Atlantic Waters](https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/) - NASA, published 2026-12-01.\n\n## Mars\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Neptune\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Mercury\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Venus\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Jupiter\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Saturn\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Uranus\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Moon\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Space\n\n- [APOD: 2026 December 2 – The Curious Case of Abell 35](https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/) - NASA, published 2026-12-02.\n\n- [NASA Launches Foundation Model to Support Medical Research](https://science.nasa.gov/science-research/biological-foundation-model-open-source/) - NASA, published 2026-12-01.\n\n- [What’s Up: December 2026 Skywatching Tips from NASA](https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/) - NASA, published 2026-12-01.\n\n- [Hubble Spots Sea of Stars](https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/) - NASA, published 2026-12-01.\n\n## Coverage note\nOne or more feeds were unavailable; this roundup has partial source coverage.",
     "category": "nasa-news",
-    "date": "2026-11-30",
+    "date": "2026-12-02",
     "tags": [
       "Space news",
       "Earth",
@@ -13,81 +13,45 @@
     ],
     "sources": [
       {
-        "title": "Alpenglow Bathes Himalayas in Gold",
-        "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+        "title": "Shades of Autumn and Winter in Japan",
+        "url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
         "source": "NASA",
-        "published": "2026-11-30T05:01:00+00:00",
+        "published": "2026-12-02T05:01:00+00:00",
         "topic": "Earth"
       },
       {
-        "title": "Crew Awaits Cargo Mission Arrival, Conducts Advanced Health Checks",
-        "url": "https://www.nasa.gov/blogs/spacestation/2026/11/30/crew-awaits-cargo-mission-arrival-conducts-advanced-health-checks/",
-        "source": "NASA station",
-        "published": "2026-11-30T16:41:50+00:00",
-        "topic": "Space"
-      },
-      {
-        "title": "Hubble Studies Galaxy Similar to Milky Way",
-        "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+        "title": "Nor’easter Churns Atlantic Waters",
+        "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
         "source": "NASA",
-        "published": "2026-11-30T16:16:57+00:00",
-        "topic": "Space"
-      },
-      {
-        "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
-        "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
-        "source": "NASA",
-        "published": "2026-11-30T05:05:00+00:00",
-        "topic": "Space"
-      }
-    ]
-  },
-  {
-    "slug": "space-news-2026-11-29",
-    "title": "Daily Space News - 2026-11-29",
-    "excerpt": "5 recent, attributed space headlines, grouped by planet and mission topic.",
-    "content": "Daily space news desk for 2026-11-29 (America/New_York).\n\nAttributed headlines published within the last 48 hours. Follow each source for the full reporting; publication dates are not necessarily event dates.\n\n## Earth\n\n- [Cygnus XL Deploys Solar Arrays and Orbits Earth Toward Station](https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth-toward-station/) - NASA station, published 2026-11-29.\n\n## Mars\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Neptune\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Mercury\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Venus\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Jupiter\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Saturn\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Uranus\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Moon\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Space\n\n- [NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25](https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/) - NASA, published 2026-11-29.\n\n- [Cygnus XL Cargo Craft Launches Atop Falcon 9 Rocket to Resupply Crew](https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/) - NASA station, published 2026-11-29.\n\n- [Cygnus XL Cargo Craft Counts Down to Launch Atop Falcon 9 Rocket](https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-counts-down-to-launch-atop-falcon-9-rocket/) - NASA station, published 2026-11-29.\n\n- [APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud](https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/) - NASA, published 2026-11-29.\n\n## Coverage note\nOne or more feeds were unavailable; this roundup has partial source coverage.",
-    "category": "nasa-news",
-    "date": "2026-11-29",
-    "tags": [
-      "Space news",
-      "Earth",
-      "Space"
-    ],
-    "sources": [
-      {
-        "title": "Cygnus XL Deploys Solar Arrays and Orbits Earth Toward Station",
-        "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth-toward-station/",
-        "source": "NASA station",
-        "published": "2026-11-29T20:16:31+00:00",
+        "published": "2026-12-01T05:00:00+00:00",
         "topic": "Earth"
       },
       {
-        "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-        "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+        "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
         "source": "NASA",
-        "published": "2026-11-29T20:17:39+00:00",
+        "published": "2026-12-02T05:05:00+00:00",
         "topic": "Space"
       },
       {
-        "title": "Cygnus XL Cargo Craft Launches Atop Falcon 9 Rocket to Resupply Crew",
-        "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
-        "source": "NASA station",
-        "published": "2026-11-29T16:19:16+00:00",
-        "topic": "Space"
-      },
-      {
-        "title": "Cygnus XL Cargo Craft Counts Down to Launch Atop Falcon 9 Rocket",
-        "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-counts-down-to-launch-atop-falcon-9-rocket/",
-        "source": "NASA station",
-        "published": "2026-11-29T15:29:48+00:00",
-        "topic": "Space"
-      },
-      {
-        "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
-        "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+        "title": "NASA Launches Foundation Model to Support Medical Research",
+        "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
         "source": "NASA",
-        "published": "2026-11-29T05:05:00+00:00",
+        "published": "2026-12-01T20:00:48+00:00",
+        "topic": "Space"
+      },
+      {
+        "title": "What’s Up: December 2026 Skywatching Tips from NASA",
+        "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+        "source": "NASA",
+        "published": "2026-12-01T17:00:05+00:00",
+        "topic": "Space"
+      },
+      {
+        "title": "Hubble Spots Sea of Stars",
+        "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
+        "source": "NASA",
+        "published": "2026-12-01T16:13:32+00:00",
         "topic": "Space"
       }
     ]
