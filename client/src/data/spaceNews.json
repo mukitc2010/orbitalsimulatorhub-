@@ -1,5 +1,78 @@
 [
   {
+    "slug": "space-news-2026-12-04",
+    "title": "Daily Space News - 2026-12-04",
+    "excerpt": "8 recent, attributed space headlines, grouped by planet and mission topic.",
+    "content": "Daily space news desk for 2026-12-04 (America/New_York).\n\nAttributed headlines published within the last 48 hours. Follow each source for the full reporting; publication dates are not necessarily event dates.\n\n## Earth\n\n- [Major Storm Soaks Southern California](https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/) - NASA, published 2026-12-04.\n\n- [Pixels & Parcels – Managing New Mexico’s Water with Landsat](https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/) - NASA, published 2026-12-03.\n\n## Mars\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Neptune\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Mercury\n\n- [APOD: 2026 December 4 – Northern Mercury from BepiColombo](https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/) - NASA, published 2026-12-04.\n\n## Venus\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Jupiter\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Saturn\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Uranus\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Moon\n\n- [NASA, Italy to Provide Update on Moon Base Plans](https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/) - NASA, published 2026-12-04.\n\n## Space\n\n- [Stem and Muscle Cell Observations on Station Advancing Human Health](https://www.nasa.gov/blogs/spacestation/2026/12/04/stem-and-muscle-cell-observations-on-station-advancing-human-health/) - NASA station, published 2026-12-04.\n\n- [Artemis III Crew Inspects Orion](https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/) - NASA, published 2026-12-04.\n\n- [NASA Volunteers Tracked Artemis II, Could Help Future Missions](https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/) - NASA, published 2026-12-04.\n\n- [NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years](https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/) - NASA, published 2026-12-03.\n\n## Coverage note\nOne or more feeds were unavailable; this roundup has partial source coverage.",
+    "category": "nasa-news",
+    "date": "2026-12-04",
+    "tags": [
+      "Space news",
+      "Earth",
+      "Mercury",
+      "Moon",
+      "Space"
+    ],
+    "sources": [
+      {
+        "title": "Major Storm Soaks Southern California",
+        "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+        "source": "NASA",
+        "published": "2026-12-04T05:01:00+00:00",
+        "topic": "Earth"
+      },
+      {
+        "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
+        "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
+        "source": "NASA",
+        "published": "2026-12-03T19:27:00+00:00",
+        "topic": "Earth"
+      },
+      {
+        "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+        "source": "NASA",
+        "published": "2026-12-04T05:05:00+00:00",
+        "topic": "Mercury"
+      },
+      {
+        "title": "NASA, Italy to Provide Update on Moon Base Plans",
+        "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+        "source": "NASA",
+        "published": "2026-12-04T15:22:27+00:00",
+        "topic": "Moon"
+      },
+      {
+        "title": "Stem and Muscle Cell Observations on Station Advancing Human Health",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/12/04/stem-and-muscle-cell-observations-on-station-advancing-human-health/",
+        "source": "NASA station",
+        "published": "2026-12-04T19:56:41+00:00",
+        "topic": "Space"
+      },
+      {
+        "title": "Artemis III Crew Inspects Orion",
+        "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+        "source": "NASA",
+        "published": "2026-12-04T17:19:39+00:00",
+        "topic": "Space"
+      },
+      {
+        "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+        "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+        "source": "NASA",
+        "published": "2026-12-04T15:01:22+00:00",
+        "topic": "Space"
+      },
+      {
+        "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+        "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+        "source": "NASA",
+        "published": "2026-12-03T21:14:28+00:00",
+        "topic": "Space"
+      }
+    ]
+  },
+  {
     "slug": "space-news-2026-12-03",
     "title": "Daily Space News - 2026-12-03",
     "excerpt": "7 recent, attributed space headlines, grouped by planet and mission topic.",
@@ -59,63 +132,6 @@
         "url": "https://www.nasa.gov/blogs/spacestation/2026/12/02/tons-of-new-science-and-supplies-unpacked-and-activated-aboard-station/",
         "source": "NASA station",
         "published": "2026-12-02T20:39:32+00:00",
-        "topic": "Space"
-      }
-    ]
-  },
-  {
-    "slug": "space-news-2026-12-02",
-    "title": "Daily Space News - 2026-12-02",
-    "excerpt": "6 recent, attributed space headlines, grouped by planet and mission topic.",
-    "content": "Daily space news desk for 2026-12-02 (America/New_York).\n\nAttributed headlines published within the last 48 hours. Follow each source for the full reporting; publication dates are not necessarily event dates.\n\n## Earth\n\n- [Shades of Autumn and Winter in Japan](https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/) - NASA, published 2026-12-02.\n\n- [Nor’easter Churns Atlantic Waters](https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/) - NASA, published 2026-12-01.\n\n## Mars\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Neptune\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Mercury\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Venus\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Jupiter\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Saturn\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Uranus\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Moon\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Space\n\n- [APOD: 2026 December 2 – The Curious Case of Abell 35](https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/) - NASA, published 2026-12-02.\n\n- [NASA Launches Foundation Model to Support Medical Research](https://science.nasa.gov/science-research/biological-foundation-model-open-source/) - NASA, published 2026-12-01.\n\n- [What’s Up: December 2026 Skywatching Tips from NASA](https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/) - NASA, published 2026-12-01.\n\n- [Hubble Spots Sea of Stars](https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/) - NASA, published 2026-12-01.\n\n## Coverage note\nOne or more feeds were unavailable; this roundup has partial source coverage.",
-    "category": "nasa-news",
-    "date": "2026-12-02",
-    "tags": [
-      "Space news",
-      "Earth",
-      "Space"
-    ],
-    "sources": [
-      {
-        "title": "Shades of Autumn and Winter in Japan",
-        "url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
-        "source": "NASA",
-        "published": "2026-12-02T05:01:00+00:00",
-        "topic": "Earth"
-      },
-      {
-        "title": "Nor’easter Churns Atlantic Waters",
-        "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
-        "source": "NASA",
-        "published": "2026-12-01T05:00:00+00:00",
-        "topic": "Earth"
-      },
-      {
-        "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
-        "source": "NASA",
-        "published": "2026-12-02T05:05:00+00:00",
-        "topic": "Space"
-      },
-      {
-        "title": "NASA Launches Foundation Model to Support Medical Research",
-        "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-        "source": "NASA",
-        "published": "2026-12-01T20:00:48+00:00",
-        "topic": "Space"
-      },
-      {
-        "title": "What’s Up: December 2026 Skywatching Tips from NASA",
-        "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
-        "source": "NASA",
-        "published": "2026-12-01T17:00:05+00:00",
-        "topic": "Space"
-      },
-      {
-        "title": "Hubble Spots Sea of Stars",
-        "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
-        "source": "NASA",
-        "published": "2026-12-01T16:13:32+00:00",
         "topic": "Space"
       }
     ]
