@@ -1,4 +1,4 @@
-import { lazy, Suspense, useState } from "react";
+import { useState } from "react";
 import { Link } from "wouter";
 import { DailyTopicIcon } from "../components/DailyTopicIcon";
 import { ShareBar } from "../components/ShareBar";
@@ -6,8 +6,6 @@ import { EARTH_RADIUS_KM, MU_EARTH_KM3_S2 } from "../../../shared/const";
 import { HOME_FEED } from "../data/homeFeed";
 import { getBlogImage } from "../data/blogImages";
 import { blogPostHref } from "../lib/blogHref";
-
-const HomeSpaceScene = lazy(() => import("../components/HomeSpaceScene").then((module) => ({ default: module.HomeSpaceScene })));
 
 const FEATURES = [
   { href: "/simulator", icon: "🛸", title: "3D Simulator", desc: "Add LEO, MEO, GEO satellites. Watch orbits in real time.", color: "cyan" },
@@ -94,10 +92,8 @@ export function Home() {
   return (
     <div className="home-page-wrapper -mx-4 px-4 py-2 rounded-2xl">
       <div className="max-w-5xl mx-auto">
-        <section className="relative mb-6 min-h-[560px] overflow-hidden rounded-3xl border border-cyan-400/25">
-          <Suspense fallback={<div className="absolute inset-0 bg-slate-950" aria-hidden="true" />}>
-            <HomeSpaceScene />
-          </Suspense>
+        <section className="relative mb-6 min-h-[560px] overflow-hidden rounded-3xl border border-cyan-400/25 bg-slate-950">
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(34,211,238,0.18),_transparent_55%)]" aria-hidden="true" />
           <div className="relative z-10 flex min-h-[560px] flex-col justify-end px-6 py-8 sm:px-10">
             <h1 className="max-w-xl text-4xl font-bold leading-tight text-white sm:text-5xl">Watch a satellite fall around Earth.</h1>
             <p className="mt-3 max-w-xl text-base leading-7 text-slate-100">

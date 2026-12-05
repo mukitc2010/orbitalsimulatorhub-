@@ -34,7 +34,7 @@
       "id": "orbit-simulator",
       "group": "product",
       "charter": "agents/roles/orbit-simulator.md",
-      "owns": ["client/src/orbitPhysics.ts", "client/src/orbitPhysics.test.ts", "client/src/orbitalUtils.ts", "client/src/orbitalClient.ts", "client/src/components/EarthVisualization.tsx", "client/src/components/HomeSpaceScene.tsx", "client/src/components/qsagi/**", "client/src/pages/OrbitMissionControl.tsx", "client/src/pages/Simulator.tsx", "server/orbital.ts", "server/orbital_mechanics.py", "server/qsagi/**", "shared/**", "simulation/**"],
+      "owns": ["client/src/orbitPhysics.ts", "client/src/orbitPhysics.test.ts", "client/src/orbitalUtils.ts", "client/src/orbitalClient.ts", "client/src/components/EarthVisualization.tsx", "client/src/components/qsagi/**", "client/src/pages/OrbitMissionControl.tsx", "client/src/pages/Simulator.tsx", "server/orbital.ts", "server/orbital_mechanics.py", "server/qsagi/**", "shared/**", "simulation/**"],
       "checks": ["npm run test:run", "npm run build"]
     },
     {
