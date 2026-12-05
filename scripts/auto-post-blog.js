@@ -13,7 +13,18 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const BLOG_POSTS_FILE = path.join(__dirname, '../client/src/data/blogPosts.ts');
+const BLOG_POSTS_FILE = path.join(__dirname, '../client/src/data/canonicalPosts.json');
+const NEWS_FILE = path.join(__dirname, '../client/src/data/spaceNews.json');
+
+function topicKey(slug) {
+  return slug.replace(/-\d{8}$/, '');
+}
+
+function existingTopicKeys() {
+  const posts = JSON.parse(fs.readFileSync(BLOG_POSTS_FILE, 'utf8'));
+  const news = JSON.parse(fs.readFileSync(NEWS_FILE, 'utf8').replace(/^\uFEFF/, ''));
+  return new Set([...posts, ...news].map((post) => topicKey(post.slug)));
+}
 
 const CATEGORIES = ['nasa-news', 'space-facts', 'satellite-tutorials', 'astronomy-lessons'];
 
@@ -89,27 +100,12 @@ ${title.toLowerCase()} demonstrates the incredible complexity and beauty of spac
 
 function addBlogPost(post) {
   try {
-    let content = fs.readFileSync(BLOG_POSTS_FILE, 'utf-8');
-
-    const postObject = `  {
-    slug: "${post.slug}",
-    title: "${post.title.replace(/"/g, '\\"')}",
-    excerpt: "${post.excerpt.replace(/"/g, '\\"')}",
-    content: \`${post.content.replace(/`/g, '\\`').replace(/\$\{/g, '\\${')}\`,
-    category: "${post.category}",
-    date: "${post.date}",
-    tags: [${post.tags.map(t => `"${t.replace(/"/g, '\\"')}"`).join(', ')}],
-    ${post.seoKeywords ? `seoKeywords: "${post.seoKeywords.replace(/"/g, '\\"')}",` : ''}
-  },`;
-
-    const beforeClosing = content.lastIndexOf('];');
-    if (beforeClosing === -1) {
-      throw new Error('Could not find array closing bracket');
+    const posts = JSON.parse(fs.readFileSync(BLOG_POSTS_FILE, 'utf-8'));
+    if (posts.some((item) => topicKey(item.slug) === topicKey(post.slug))) {
+      return { success: false, skipped: true, message: `Topic already exists (${topicKey(post.slug)}). Skipped.` };
     }
-
-    const newContent = content.slice(0, beforeClosing) + postObject + '\n' + content.slice(beforeClosing);
-    fs.writeFileSync(BLOG_POSTS_FILE, newContent, 'utf-8');
-
+    posts.push(post);
+    fs.writeFileSync(BLOG_POSTS_FILE, `${JSON.stringify(posts, null, 2)}\n`, 'utf-8');
     return { success: true, message: 'Blog post added successfully' };
   } catch (error) {
     return { success: false, message: `Error adding post: ${error.message}` };
@@ -170,7 +166,17 @@ function main() {
     seoKeywords,
   };
 
+  if (existingTopicKeys().has(topicKey(slug))) {
+    console.log(`Skipped. A post already exists for topic "${topicKey(slug)}".`);
+    process.exit(0);
+  }
+
   const result = addBlogPost(post);
+
+  if (result.skipped) {
+    console.log(`Skipped. ${result.message}`);
+    process.exit(0);
+  }
 
   if (result.success) {
     console.log('✅ Blog post added successfully!');

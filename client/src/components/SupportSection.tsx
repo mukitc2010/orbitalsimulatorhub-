@@ -62,7 +62,7 @@ export function SupportSection() {
       {/* Books, NASA t-shirts, toys — verified Amazon affiliate */}
       <div className="mt-4 pt-4 border-t" style={{ borderColor: "var(--border-color)" }}>
         <p className="text-xs font-medium mb-2" style={{ color: "var(--text-muted)" }}>
-          📚 Books • 👕 NASA T-Shirts • 🚀 Toys (verified on Amazon)
+          Affiliate disclosure: Amazon links below may earn a commission at no extra cost to you.
         </p>
         <div className="flex flex-wrap gap-2">
           {FEATURED.map((p) => (

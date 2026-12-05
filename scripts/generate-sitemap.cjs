@@ -4,22 +4,17 @@ const path = require("path");
 const SITE = "https://www.orbitalsimulatorhub.com";
 const TODAY = new Date().toISOString().split("T")[0];
 
-// Extract slugs and dates from blogPosts.ts
-const blogSrc = fs.readFileSync(
-  path.join(__dirname, "..", "client", "src", "data", "blogPosts.ts"),
-  "utf-8"
+// Canonical posts, plus the daily news file the news agent rewrites.
+const posts = JSON.parse(
+  fs.readFileSync(path.join(__dirname, "..", "client", "src", "data", "canonicalPosts.json"), "utf8")
+).map((post) => ({ slug: post.slug, date: post.date || TODAY }));
+const newsPosts = JSON.parse(
+  fs.readFileSync(path.join(__dirname, "..", "client", "src", "data", "spaceNews.json"), "utf8").replace(/^\uFEFF/, "")
 );
-
-const posts = [];
-const slugRe = /slug:\s*"([^"]+)"/g;
-const dateRe = /date:\s*"([^"]+)"/g;
-let m;
-const slugs = [];
-const dates = [];
-while ((m = slugRe.exec(blogSrc)) !== null) slugs.push(m[1]);
-while ((m = dateRe.exec(blogSrc)) !== null) dates.push(m[1]);
-for (let i = 0; i < slugs.length; i++) {
-  posts.push({ slug: slugs[i], date: dates[i] || TODAY });
+for (const post of newsPosts) {
+  if (!posts.some((item) => item.slug === post.slug)) {
+    posts.push({ slug: post.slug, date: post.date || TODAY });
+  }
 }
 
 // Static pages with priority and changefreq

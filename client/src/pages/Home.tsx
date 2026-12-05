@@ -135,13 +135,13 @@ export function Home() {
           </Link>
         </div>
         <div className="mb-8 grid gap-3 md:grid-cols-2">
-          <Link href="/blog/lamberts-problem-how-to-plan-an-intercept-between-two-orbits-20260608">
+          <Link href="/blog/lamberts-problem-how-to-plan-an-intercept-between-two-orbits-20260228">
             <a className="block rounded-2xl border border-white/10 bg-slate-950/80 p-4">
               <h2 className="text-lg font-semibold text-white">Lambert&apos;s problem</h2>
               <p className="mt-1 text-sm text-slate-300">How to plan an intercept between two orbits.</p>
             </a>
           </Link>
-          <Link href="/blog/what-is-space-agi-and-why-it-matters-for-future-space-exploration-20260804">
+          <Link href="/blog/what-is-space-agi-and-why-it-matters-for-future-space-exploration-20260301">
             <a className="block rounded-2xl border border-white/10 bg-slate-950/80 p-4">
               <h2 className="text-lg font-semibold text-white">What is Space AGI</h2>
               <p className="mt-1 text-sm text-slate-300">Why guidance and autonomy matter for later exploration.</p>
@@ -550,7 +550,7 @@ export function Home() {
           <Link href="/simulator/ai-astronaut-robot"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>AI Astronaut Robot</a></Link>
           <Link href="/blog/how-space-will-build-ai-based-astronaut-robots-for-future-missions"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>Space robotics</a></Link>
           <Link href="/blog/what-is-space-agi-why-it-matters"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>What is Space AGI?</a></Link>
-          <Link href="/blog/ai-collision-avoidance-how-500-satellites-avoid-each-other-without-human-input-20260227"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>AI collision avoidance</a></Link>
+          <Link href="/blog/ai-collision-avoidance-how-500-satellites-avoid-each-other-without-human-input-20260225"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>AI collision avoidance</a></Link>
           <Link href="/blog/vis-viva-equation-explained-master-formula-orbits"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>Vis-viva equation</a></Link>
           <Link href="/research/space-agi-lab"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>Space-AGI Math</a></Link>
           <Link href="/calculators"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>How fast does ISS orbit?</a></Link>

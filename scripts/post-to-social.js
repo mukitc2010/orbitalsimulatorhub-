@@ -17,7 +17,7 @@ import path from "path";
 import { fileURLToPath } from "url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const BLOG_FILE = path.join(__dirname, "../client/src/data/blogPosts.ts");
+const BLOG_FILE = path.join(__dirname, "../client/src/data/canonicalPosts.json");
 
 const HASHTAGS = "#SpaceScience #OrbitalMechanics #AerospaceEngineering #STEM #SpaceTechnology";
 const SITE_URL = "https://www.orbitalsimulatorhub.com";
@@ -26,11 +26,8 @@ function getPost(slug) {
   const news = JSON.parse(readFileSync(path.join(__dirname, "../client/src/data/spaceNews.json"), "utf8").replace(/^\uFEFF/, ""));
   const daily = news.find(post => post.slug === slug);
   if (daily) return daily;
-  const src = readFileSync(BLOG_FILE, "utf8");
-  const escapedSlug = slug.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  const match = src.match(new RegExp(`slug:\\s*"(${escapedSlug})",\\s*title:\\s*"([^"]+)",\\s*excerpt:\\s*"([^"]+)"`));
-  if (!match) return null;
-  return { slug: match[1], title: match[2], excerpt: match[3] };
+  const posts = JSON.parse(readFileSync(BLOG_FILE, "utf8"));
+  return posts.find((post) => post.slug === slug) || null;
 }
 
 function buildPostText(post, url) {
