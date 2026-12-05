@@ -43,9 +43,7 @@
 cd "c:\Users\mukit\OneDrive\Desktop\nasaArchitech\satellite_simulator_web" ; .\scripts\git-auto-deploy.ps1
 ```
 
-#### Node 7: (Optional) Trigger Vercel
-- If Vercel is connected to GitHub, this is optional
-- GitHub push will auto-trigger Vercel!
+Netlify builds when the Git push lands. Do not add a separate deploy-trigger node.
 
 ---
 
@@ -72,7 +70,7 @@ cd "c:\Users\mukit\OneDrive\Desktop\nasaArchitech\satellite_simulator_web" ; .\s
 4. Generate SEO Updates
 5. Update SEO Config
 6. Git Commit & Push
-7. (Optional) Trigger Vercel
+7. Netlify builds from that push
 
 **Result:** Complete automation from generation to live site! 🎉
 

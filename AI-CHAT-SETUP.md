@@ -1,33 +1,23 @@
 # AI Chat — Your Own Platform
 
-The floating chat widget uses **your** infrastructure. No ChatGPT or third-party chat UI — you control everything.
+The floating chat widget uses this repo's API. No third-party chat UI is embedded.
 
-## How It Works
+## How it works
 
-1. **ChatWidget** — Floating button (bottom-right) on every page. Click to open.
-2. **API Route** — `api/chat.ts` (Vercel serverless) calls OpenAI on your behalf.
-3. **Your API Key** — Stored securely in Vercel; never exposed to the browser.
+1. **ChatWidget** — Floating button on every page. It `POST`s to `/api/chat`.
+2. **Local API** — Vite proxies `/api` to the Express server. The handler is `server/chat-api.ts`, which calls OpenAI.
+3. **API key** — `OPENAI_API_KEY` lives in `.env` for local dev, or in the host's environment for a server that actually mounts this route. The key is not sent to the browser.
 
-## Setup (One-Time)
+Netlify serves the static client and two functions (`/api/asi-agent` and `/api/astrobot/chat`). It does not mount `/api/chat`. On the live site that path follows the SPA catch-all unless a function is added later.
 
-### 1. Get an OpenAI API Key
+## Setup for local development
+
+### 1. Get an OpenAI API key
 
 - Go to [platform.openai.com/api-keys](https://platform.openai.com/api-keys)
-- Create a new key
-- Add billing if needed ([platform.openai.com/account/billing](https://platform.openai.com/account/billing))
+- Create a key and add billing if needed
 
-### 2. Add to Vercel
-
-1. Open your project on [vercel.com](https://vercel.com)
-2. **Settings** → **Environment Variables**
-3. Add:
-   - **Name:** `OPENAI_API_KEY`
-   - **Value:** your key (e.g. `sk-...`)
-   - **Environment:** Production (and Preview if you want)
-4. **Save**
-5. **Redeploy** (Deployments → ⋮ → Redeploy)
-
-### 3. Local Development
+### 2. Local environment
 
 Create `.env` in the project root:
 
@@ -41,16 +31,16 @@ Run:
 npm run dev
 ```
 
-Vite + the API server run together. The chat uses `/api/chat` (proxied to Express locally, serverless on Vercel).
+Vite and the API server run together. The widget calls `/api/chat`, which the dev server proxies to Express.
 
 ## Customize
 
-- **System prompt:** Edit `api/chat.ts` → `SYSTEM_PROMPT` to change the AI's personality and focus.
-- **Model:** Change `model: "gpt-4o-mini"` to `gpt-4o` for higher quality (more cost).
-- **Widget style:** Edit `client/src/components/ChatWidget.tsx` — colors, position, suggestions.
+- **System prompt:** Edit `SYSTEM_PROMPT` in `server/chat-api.ts`.
+- **Model:** Change `model: "gpt-4o-mini"` in that file to `gpt-4o` for higher quality (more cost).
+- **Widget style:** Edit `client/src/components/ChatWidget.tsx`.
 
 ## Cost
 
-- **gpt-4o-mini:** ~$0.15 per 1M input tokens, ~$0.60 per 1M output tokens
-- Typical chat: ~500–1000 tokens per exchange ≈ $0.001–0.002 per message
+- **gpt-4o-mini:** about $0.15 per 1M input tokens and $0.60 per 1M output tokens
+- A typical exchange is a fraction of a cent
 - Monitor usage at [platform.openai.com/usage](https://platform.openai.com/usage)

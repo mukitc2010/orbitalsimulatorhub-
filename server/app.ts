@@ -1,5 +1,5 @@
 /**
- * Shared Express app for local dev (api-only.ts) and Vercel serverless (api/[[...path]].ts).
+ * Shared Express app for local dev (server/_core/index.ts and api-only.ts).
  */
 import "dotenv/config";
 import express from "express";

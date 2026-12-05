@@ -22,9 +22,9 @@ The site is one public app, one orbital simulator, one tutor, one publishing pip
 1. The chief orchestrator writes a scoped work item and names one implementation owner.
 2. That owner works on a feature branch or `pre-production`, inside the paths in its charter.
 3. Quality and security review the change. The reviewer is not the implementation owner.
-4. `.github/workflows/pre-production.yml` runs the test and build checks and deploys a Vercel preview.
+4. `.github/workflows/pre-production.yml` runs the test and build checks.
 5. The release agent promotes only that tested commit to `main`.
-6. Vercel deploys production from `main`. Rollback uses a known-good production commit.
+6. Netlify deploys production from `main`. Rollback uses a known-good production commit.
 
 ## Non-negotiable controls
 
@@ -40,7 +40,7 @@ The site is one public app, one orbital simulator, one tutor, one publishing pip
 - `npm run agents:check`
 - `npm run test:run`
 - `npm run build`
-- Vercel preview status when the public site changed
+- Netlify deploy status when the public site changed
 - Review of UI, accessibility, security, and source claims where the change touches them
 - A short release note and a rollback commit
 

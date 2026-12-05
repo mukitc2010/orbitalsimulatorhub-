@@ -61,7 +61,7 @@ I created a **Git Deploy API endpoint** that handles git commits and pushes. Now
 6. 🔄 **Git Deploy** (`/api/git/deploy`)
    - Commits changes
    - Pushes to GitHub
-7. 🚀 **Vercel auto-deploys** from GitHub
+7. 🚀 **Netlify auto-deploys** from GitHub
 8. ✅ **Content appears** on https://www.orbitalsimulatorhub.com/
 
 ---
@@ -88,11 +88,11 @@ I created a **Git Deploy API endpoint** that handles git commits and pushes. Now
    - Should go through all nodes
    - Should post content
    - Should deploy to GitHub
-   - Should trigger Vercel
+   - Should trigger Netlify
 
 3. **Check results:**
    - GitHub: Should see new commit
-   - Vercel: Should see new deployment
+   - Netlify: Should see new deployment
    - Website: Should see new content!
 
 ---
@@ -105,7 +105,7 @@ I created a **Git Deploy API endpoint** that handles git commits and pushes. Now
 - ✅ **Posts to API** (updates data files)
 - ✅ **Auto-commits** to GitHub
 - ✅ **Auto-pushes** to GitHub
-- ✅ **Vercel auto-deploys**
+- ✅ **Netlify auto-deploys**
 - ✅ **Content appears** on https://www.orbitalsimulatorhub.com/
 
 **Everything is automated!** 🚀

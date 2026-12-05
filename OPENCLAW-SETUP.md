@@ -62,7 +62,7 @@ cd c:\Users\mukit\OneDrive\Desktop\nasaArchitech\satellite_simulator_web
 | **Affiliate links** | Every post | 2 relevant Amazon books (hubdepot-20) appended to each post |
 | **SEO** | Every 2h | Updates sitemap lastmod → more Google visibility |
 | **RSS** | Every 6h | Regenerates blog RSS feed |
-| **Deploy** | On push | Git push → Vercel auto-deploys |
+| **Deploy** | On push | Git push → Netlify auto-deploys |
 | **Social** | Every 6h | Posts to LinkedIn + webhook (Zapier → Twitter, Medium, etc.) |
 
 ---
@@ -132,7 +132,7 @@ VITE_ADSENSE_ID=ca-pub-xxxxxxxxxx
 2. Updates SEO/sitemap
 3. Regenerates RSS
 4. Commits: `blogPosts.ts`, `seo-config.ts`, `sitemap.xml`, `rss.xml`, `index.html`
-5. Pushes to GitHub → Vercel auto-deploys
+5. Pushes to GitHub → Netlify auto-deploys
 
 **Do NOT** add unverified ASINs. Only use products in `client/src/data/nasaMerchandise.ts`.
 

@@ -1,5 +1,5 @@
 /**
- * Chat API — Express router for local dev. Same logic as api/chat.ts (Vercel).
+ * Chat API — Express router for local dev. Vite proxies /api/chat here.
  */
 import { Router } from "express";
 
@@ -19,7 +19,7 @@ export function createChatRouter(): Router {
     const key = process.env.OPENAI_API_KEY;
     if (!key || key.length < 10) {
       return res.status(500).json({
-        error: "AI chat is not configured. Add OPENAI_API_KEY in .env or Vercel Environment Variables.",
+        error: "AI chat is not configured. Add OPENAI_API_KEY in .env.",
       });
     }
 

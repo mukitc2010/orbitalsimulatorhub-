@@ -59,5 +59,5 @@ Single workspace “Orbital Simulator Hub Community” and default channels: #ho
 
 ## Deploy
 
-- Deploy as separate app (e.g. Vercel) at `community.orbitalsimulatorhub.com`.
+- Deploy as separate app (e.g. Netlify) at `community.orbitalsimulatorhub.com`.
 - Or mount under main site at `/community` if the main app supports it.

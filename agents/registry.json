@@ -83,7 +83,7 @@
       "id": "release",
       "group": "control",
       "charter": "agents/roles/release.md",
-      "owns": [".github/workflows/**", "vercel.json", "netlify.toml"],
+      "owns": [".github/workflows/**", "netlify.toml"],
       "checks": ["npm run test:run", "npm run build"]
     }
   ]

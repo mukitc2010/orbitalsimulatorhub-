@@ -16,7 +16,10 @@
       "name": "Schedule Trigger",
       "type": "n8n-nodes-base.scheduleTrigger",
       "typeVersion": 1.1,
-      "position": [250, 300]
+      "position": [
+        250,
+        300
+      ]
     },
     {
       "parameters": {
@@ -26,7 +29,10 @@
       "name": "Generate Content",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
-      "position": [450, 300]
+      "position": [
+        450,
+        300
+      ]
     },
     {
       "parameters": {
@@ -36,14 +42,38 @@
         "sendBody": true,
         "bodyParameters": {
           "parameters": [
-            {"name": "slug", "value": "={{$json.slug}}"},
-            {"name": "title", "value": "={{$json.title}}"},
-            {"name": "excerpt", "value": "={{$json.excerpt}}"},
-            {"name": "content", "value": "={{$json.content}}"},
-            {"name": "category", "value": "={{$json.category}}"},
-            {"name": "date", "value": "={{$json.date}}"},
-            {"name": "tags", "value": "={{$json.tags}}"},
-            {"name": "seoKeywords", "value": "={{$json.seoKeywords}}"}
+            {
+              "name": "slug",
+              "value": "={{$json.slug}}"
+            },
+            {
+              "name": "title",
+              "value": "={{$json.title}}"
+            },
+            {
+              "name": "excerpt",
+              "value": "={{$json.excerpt}}"
+            },
+            {
+              "name": "content",
+              "value": "={{$json.content}}"
+            },
+            {
+              "name": "category",
+              "value": "={{$json.category}}"
+            },
+            {
+              "name": "date",
+              "value": "={{$json.date}}"
+            },
+            {
+              "name": "tags",
+              "value": "={{$json.tags}}"
+            },
+            {
+              "name": "seoKeywords",
+              "value": "={{$json.seoKeywords}}"
+            }
           ]
         },
         "options": {}
@@ -52,7 +82,10 @@
       "name": "Post to Blog API",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.1,
-      "position": [650, 300]
+      "position": [
+        650,
+        300
+      ]
     },
     {
       "parameters": {
@@ -62,57 +95,50 @@
       "name": "Git Commit & Push",
       "type": "n8n-nodes-base.executeCommand",
       "typeVersion": 1,
-      "position": [850, 300]
-    },
-    {
-      "parameters": {
-        "url": "https://api.vercel.com/v1/deployments",
-        "method": "POST",
-        "authentication": "genericCredentialType",
-        "genericAuthType": "httpHeaderAuth",
-        "sendHeaders": true,
-        "headerParameters": {
-          "parameters": [
-            {
-              "name": "Authorization",
-              "value": "Bearer YOUR_VERCEL_TOKEN"
-            }
-          ]
-        },
-        "sendBody": true,
-        "bodyParameters": {
-          "parameters": [
-            {
-              "name": "name",
-              "value": "orbitalsimulatorhub"
-            },
-            {
-              "name": "gitSource",
-              "value": "{\"type\":\"github\",\"repo\":\"mukithc/orbitalsimulatorhub-\",\"ref\":\"main\"}"
-            }
-          ]
-        },
-        "options": {}
-      },
-      "id": "trigger-vercel",
-      "name": "Trigger Vercel Deploy (Optional)",
-      "type": "n8n-nodes-base.httpRequest",
-      "typeVersion": 4.1,
-      "position": [1050, 300]
+      "position": [
+        850,
+        300
+      ]
     }
   ],
   "connections": {
     "Schedule Trigger": {
-      "main": [[{"node": "Generate Content", "type": "main", "index": 0}]]
+      "main": [
+        [
+          {
+            "node": "Generate Content",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     },
     "Generate Content": {
-      "main": [[{"node": "Post to Blog API", "type": "main", "index": 0}]]
+      "main": [
+        [
+          {
+            "node": "Post to Blog API",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     },
     "Post to Blog API": {
-      "main": [[{"node": "Git Commit & Push", "type": "main", "index": 0}]]
+      "main": [
+        [
+          {
+            "node": "Git Commit & Push",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     },
     "Git Commit & Push": {
-      "main": [[{"node": "Trigger Vercel Deploy (Optional)", "type": "main", "index": 0}]]
+      "main": [
+        []
+      ]
     }
   },
   "pinData": {},

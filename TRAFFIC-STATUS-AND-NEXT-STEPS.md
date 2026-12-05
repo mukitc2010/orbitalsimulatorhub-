@@ -56,7 +56,7 @@ Right now you have:
 ### **STEP 2: Deploy & Submit to Google** 🟡
 
 **Do this NOW:**
-1. **Deploy your site** (Vercel/GitHub Pages)
+1. **Deploy your site** (Netlify/GitHub Pages)
 2. **Google Search Console:**
    - Go to: https://search.google.com/search-console
    - Add your site

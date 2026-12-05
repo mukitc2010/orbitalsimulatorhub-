@@ -6,11 +6,10 @@
  * This script:
  * 1. Regenerates RSS feed
  * 2. Builds the client
- * 3. Optionally triggers deployment (Vercel/GitHub Pages)
+ * 3. Leaves publishing to Netlify, which builds when the commit is pushed
  */
 
 import { execSync } from 'child_process';
-import { existsSync } from 'fs';
 import { fileURLToPath } from 'url';
 import { dirname, join } from 'path';
 
@@ -36,30 +35,12 @@ try {
     stdio: 'inherit'
   });
   console.log('✅ Client built\n');
+  console.log('ℹ️  Step 3: Push the commit to GitHub. Netlify builds the production site from that push.\n');
 
-  // Step 3: Check if Vercel CLI is available
-  const vercelPath = execSync('where vercel', { encoding: 'utf-8', stdio: 'pipe' }).trim();
-  if (vercelPath && existsSync(vercelPath)) {
-    console.log('🌐 Step 3: Deploying to Vercel...');
-    try {
-      execSync('vercel --prod', {
-        cwd: rootDir,
-        stdio: 'inherit'
-      });
-      console.log('✅ Deployed to Vercel\n');
-    } catch (e) {
-      console.log('⚠️  Vercel deployment skipped (not configured or failed)\n');
-    }
-  } else {
-    console.log('ℹ️  Step 3: Vercel CLI not found. Skipping deployment.');
-    console.log('   To enable auto-deploy, install Vercel CLI: npm i -g vercel\n');
-  }
-
-  console.log('✅ Auto-deploy completed successfully!');
+  console.log('✅ Auto-deploy prep completed successfully!');
   console.log('\n📝 Next steps:');
   console.log('   - Review the new blog post');
-  console.log('   - If using GitHub Pages, push to trigger deployment');
-  console.log('   - If using Vercel, it should auto-deploy on git push\n');
+  console.log('   - Push to the connected branch so Netlify deploys\n');
 
 } catch (error) {
   console.error('❌ Auto-deploy failed:', error.message);

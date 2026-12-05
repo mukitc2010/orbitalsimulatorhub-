@@ -54,7 +54,7 @@ Slack-style community for the Orbital Simulator Hub (space/aerospace learning). 
 
 ## Deploy
 
-- **Vercel:** Connect repo, set env, deploy. Set root directory to `community` if monorepo.
+- **Netlify:** Connect repo, set env, deploy. Set root directory to `community` if monorepo.
 - **Subdomain:** e.g. `community.orbitalsimulatorhub.com` → point to this app.
 
 ## Security

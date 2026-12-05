@@ -94,7 +94,7 @@ git commit -m "Add new blog post: [your title]"
 git push
 ```
 
-Vercel will automatically deploy your changes!
+Netlify will automatically deploy your changes!
 
 ---
 

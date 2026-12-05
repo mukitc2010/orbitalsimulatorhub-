@@ -3,22 +3,22 @@
 ## 🎯 How It Works
 
 **Current workflow:** Updates local files only
-**New workflow:** Updates local files → Commits to Git → Pushes to GitHub → Vercel auto-deploys → Live site updates!
+**New workflow:** Updates local files → Commits to Git → Pushes to GitHub → Netlify auto-deploys → Live site updates!
 
 ---
 
-## ✅ How Vercel Auto-Deployment Works
+## ✅ How Netlify Auto-Deployment Works
 
-**Vercel automatically deploys when:**
+**Netlify automatically deploys when:**
 1. ✅ Code is pushed to GitHub
-2. ✅ GitHub repo is connected to Vercel
-3. ✅ Vercel watches your repo for changes
+2. ✅ GitHub repo is connected to Netlify
+3. ✅ Netlify watches your repo for changes
 
 **So we just need to:**
 1. Update files (already done)
 2. Commit changes to Git
 3. Push to GitHub
-4. Vercel deploys automatically! 🎉
+4. Netlify deploys automatically! 🎉
 
 ---
 
@@ -26,7 +26,7 @@
 
 ### Option 1: Git Commit & Push (Recommended - Simplest)
 
-**This automatically triggers Vercel deployment!**
+**This automatically triggers Netlify deployment!**
 
 #### Step 1: Add Git Credentials to n8n
 
@@ -51,46 +51,13 @@
 
 1. Execute workflow manually
 2. Check GitHub - should see new commit
-3. Check Vercel - should see new deployment starting
+3. Check Netlify - should see new deployment starting
 4. Wait 1-2 minutes
 5. Visit https://www.orbitalsimulatorhub.com/ - should see new post!
 
 ---
 
-### Option 2: Vercel API (Advanced)
-
-**Directly trigger Vercel deployment via API**
-
-#### Step 1: Get Vercel Token
-
-1. Go to https://vercel.com/account/tokens
-2. Create new token
-3. Copy token
-
-#### Step 2: Add to n8n
-
-1. In n8n: **Settings** → **Credentials**
-2. Add **HTTP Header Auth** credential:
-   - **Name:** Authorization
-   - **Value:** Bearer YOUR_VERCEL_TOKEN
-
-#### Step 3: Add "Trigger Vercel Deploy" Node
-
-**Add HTTP Request node:**
-- **URL:** `https://api.vercel.com/v1/deployments`
-- **Method:** POST
-- **Authentication:** Use credential from Step 2
-- **Body:**
-```json
-{
-  "name": "orbitalsimulatorhub",
-  "gitSource": {
-    "type": "github",
-    "repo": "mukithc/orbitalsimulatorhub-",
-    "ref": "main"
-  }
-}
-```
+There is no second option. A push to the connected Git branch is what starts the Netlify build. Do not add an HTTP node that calls a deploy API.
 
 ---
 
@@ -106,7 +73,7 @@
 2. Generate Content
 3. Post to Blog API ✅
 4. **Git Commit & Push** ← NEW!
-5. **Vercel Auto-Deploys** ← AUTOMATIC!
+5. **Netlify Auto-Deploys** ← AUTOMATIC!
 6. **Live site updates!** ← RESULT!
 
 ---
@@ -129,8 +96,8 @@ Auto-update: New blog post - [title]
 2. Check **Commits** tab
 3. Should see new commits from n8n
 
-### Check 3: Vercel Dashboard
-1. Go to https://vercel.com/dashboard
+### Check 3: Netlify Dashboard
+1. Go to https://app.netlify.com
 2. Open your project
 3. Check **Deployments** tab
 4. Should see new deployment starting automatically
@@ -172,14 +139,14 @@ cd /c/Users/mukit/OneDrive/Desktop/nasaArchitech/satellite_simulator_web && git 
 
 ## ✅ Checklist
 
-- [ ] GitHub repo connected to Vercel
-- [ ] Vercel auto-deployment enabled
+- [ ] GitHub repo connected to Netlify
+- [ ] Netlify auto-deployment enabled
 - [ ] Git credentials configured in n8n (or use Execute Command)
 - [ ] "Git Commit & Push" node added to workflow
 - [ ] Path updated to your project directory
 - [ ] Test workflow manually
 - [ ] Verify GitHub commit appears
-- [ ] Verify Vercel deployment starts
+- [ ] Verify Netlify deployment starts
 - [ ] Check live site for new post
 
 ---
@@ -192,15 +159,15 @@ cd /c/Users/mukit/OneDrive/Desktop/nasaArchitech/satellite_simulator_web && git 
 - **Check:** GitHub remote configured (`git remote -v`)
 - **Fix:** Configure git credentials or use SSH keys
 
-### Vercel Not Deploying
-- **Check:** GitHub repo connected in Vercel dashboard
-- **Check:** Auto-deployment enabled in Vercel settings
-- **Check:** Vercel watching correct branch (main/master)
-- **Fix:** Reconnect GitHub repo in Vercel
+### Netlify Not Deploying
+- **Check:** GitHub repo connected in Netlify dashboard
+- **Check:** Auto-deployment enabled in Netlify settings
+- **Check:** Netlify watching correct branch (main/master)
+- **Fix:** Reconnect GitHub repo in Netlify
 
 ### Changes Not Appearing
-- **Wait:** Vercel deployment takes 1-3 minutes
-- **Check:** Vercel deployment logs for errors
+- **Wait:** Netlify deployment takes 1-3 minutes
+- **Check:** Netlify deployment logs for errors
 - **Check:** Browser cache (hard refresh: Ctrl+F5)
 - **Check:** Correct files committed to git
 
@@ -212,7 +179,7 @@ cd /c/Users/mukit/OneDrive/Desktop/nasaArchitech/satellite_simulator_web && git 
 - ✅ Blog posts generate automatically
 - ✅ Changes commit to Git automatically
 - ✅ GitHub updates automatically
-- ✅ Vercel deploys automatically
+- ✅ Netlify deploys automatically
 - ✅ **Live site updates automatically!**
 
 **Your site at https://www.orbitalsimulatorhub.com/ will update automatically every day!** 🚀

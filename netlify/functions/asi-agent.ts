@@ -1,4 +1,3 @@
-﻿import api from '../../api/asi-agent';
+import api from './asi-agent-handler';
 import { runApi } from '../adapter';
 export const handler = (event: { httpMethod: string; body: string | null }) => runApi(api, event);
-

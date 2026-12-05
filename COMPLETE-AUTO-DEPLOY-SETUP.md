@@ -1,4 +1,4 @@
-# 🚀 Complete Auto-Deploy Setup: Blog + SEO → GitHub → Vercel → Live Site
+# 🚀 Complete Auto-Deploy Setup: Blog + SEO → GitHub → Netlify → Live Site
 
 ## 🎯 What This Does
 
@@ -6,7 +6,7 @@
 1. ✅ Generates blog post automatically
 2. ✅ Updates SEO automatically
 3. ✅ Commits to GitHub automatically
-4. ✅ Triggers Vercel deployment automatically
+4. ✅ Triggers Netlify deployment automatically
 5. ✅ **Live site updates automatically!**
 
 **Result:** https://www.orbitalsimulatorhub.com/ updates automatically every day! 🎉
@@ -28,7 +28,7 @@ Update SEO Config (saves to seo-config.ts)
     ↓
 Git Commit & Push (commits to GitHub)
     ↓
-Trigger Vercel Deployment (or auto-deploys from GitHub)
+Git push (Netlify builds from that push)
     ↓
 🌐 Live Site Updates! (https://www.orbitalsimulatorhub.com/)
 ```
@@ -72,18 +72,9 @@ Trigger Vercel Deployment (or auto-deploys from GitHub)
 cd "c:\Users\mukit\OneDrive\Desktop\nasaArchitech\satellite_simulator_web" ; .\scripts\git-auto-deploy.ps1
 ```
 
-### Step 4: Configure Vercel Deployment (Optional)
+### Step 4: Let the Git push deploy
 
-**Option A: Let GitHub Auto-Trigger Vercel (Recommended)**
-
-If Vercel is connected to GitHub, it will auto-deploy when you push. You can **remove** the "Trigger Vercel Deployment" node - GitHub push is enough!
-
-**Option B: Use Vercel API (Advanced)**
-
-1. Get Vercel token: https://vercel.com/account/tokens
-2. Edit "Trigger Vercel Deployment" node:
-   - Replace `YOUR_VERCEL_TOKEN` with your actual token
-   - Or add as credential in n8n
+Netlify is connected to the Git repo and builds when you push. The workflow stops at the Git commit and push. Do not add a node that calls a deploy API.
 
 ### Step 5: Test the Workflow
 
@@ -94,7 +85,7 @@ If Vercel is connected to GitHub, it will auto-deploy when you push. You can **r
    - ✅ Generate SEO Updates - Should show SEO data
    - ✅ Update SEO Config - Should show success
    - ✅ Git Commit & Push - Should show git output
-   - ✅ Trigger Vercel (if used) - Should show deployment started
+   - ✅ Netlify - the connected site starts a build from that push
 
 ### Step 6: Activate
 
@@ -126,10 +117,10 @@ git remote -v
 ### Check 3: GitHub Connection
 - Go to your GitHub repo
 - Check it exists and is accessible
-- Verify Vercel is connected to this repo
+- Verify Netlify is connected to this repo
 
-### Check 4: Vercel Auto-Deploy
-- Go to Vercel dashboard
+### Check 4: Netlify Auto-Deploy
+- Go to Netlify dashboard
 - Check **Settings** → **Git**
 - Should show GitHub repo connected ✅
 - Auto-deployment should be enabled ✅
@@ -147,8 +138,8 @@ git remote -v
 5. **Update SEO Config** saves to `seo-config.ts`
 6. **Git Commit & Push** commits and pushes to GitHub
 7. **GitHub** receives new commit
-8. **Vercel** detects GitHub change (automatic!)
-9. **Vercel** builds and deploys (automatic!)
+8. **Netlify** detects GitHub change (automatic!)
+9. **Netlify** builds and deploys (automatic!)
 10. **Live site** updates! 🎉
 
 **Total time:** ~2-3 minutes from trigger to live site update!
@@ -179,15 +170,15 @@ git remote -v
 - **Check:** GitHub remote configured (`git remote -v`)
 - **Fix:** Use PowerShell script instead: `.\scripts\git-auto-deploy.ps1`
 
-### Vercel Not Deploying
-- **Check:** GitHub repo connected in Vercel
+### Netlify Not Deploying
+- **Check:** GitHub repo connected in Netlify
 - **Check:** Auto-deployment enabled
-- **Check:** Vercel watching correct branch (main)
-- **Note:** If GitHub push works, Vercel should auto-deploy!
+- **Check:** Netlify watching correct branch (main)
+- **Note:** If GitHub push works, Netlify should auto-deploy!
 
 ### Changes Not Appearing on Live Site
-- **Wait:** Vercel deployment takes 1-3 minutes
-- **Check:** Vercel deployment logs
+- **Wait:** Netlify deployment takes 1-3 minutes
+- **Check:** Netlify deployment logs
 - **Check:** Browser cache (hard refresh: Ctrl+F5)
 - **Check:** Correct files committed
 
@@ -199,7 +190,7 @@ git remote -v
 - ✅ 1 new blog post
 - ✅ SEO updated
 - ✅ GitHub commit
-- ✅ Vercel deployment
+- ✅ Netlify deployment
 - ✅ Live site updated
 
 ### Weekly:
@@ -220,7 +211,7 @@ git remote -v
 - ✅ Blog posts generate automatically
 - ✅ SEO optimizes automatically
 - ✅ GitHub updates automatically
-- ✅ Vercel deploys automatically
+- ✅ Netlify deploys automatically
 - ✅ **https://www.orbitalsimulatorhub.com/ updates automatically!**
 
 **You can literally set it and forget it!** 🚀
@@ -241,7 +232,7 @@ git remote -v
 - [ ] "Post to Blog API" method is POST (not GET!)
 - [ ] Git path updated in workflow
 - [ ] GitHub repo accessible
-- [ ] Vercel connected to GitHub
+- [ ] Netlify connected to GitHub
 - [ ] Workflow tested manually
 - [ ] Workflow activated
 - [ ] Live site updates automatically!

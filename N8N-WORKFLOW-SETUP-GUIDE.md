@@ -109,7 +109,7 @@ Workflows need to push to GitHub:
 4. 📝 Formats content for Research API
 5. 🌐 Posts to `POST /api/research/content`
 6. 💾 Commits & pushes to GitHub
-7. 🚀 Vercel auto-deploys
+7. 🚀 Netlify auto-deploys
 
 **Result:** New research content appears in Research tab daily!
 
@@ -126,7 +126,7 @@ Workflows need to push to GitHub:
 5. 🌐 Posts to `POST /api/blog/posts`
 6. 🤖 Also updates AstroBot knowledge
 7. 💾 Commits & pushes to GitHub
-8. 🚀 Vercel auto-deploys
+8. 🚀 Netlify auto-deploys
 
 **Result:** New blog posts appear daily!
 

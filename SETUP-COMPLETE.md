@@ -36,7 +36,7 @@
 **What it does:**
 - Regenerates RSS feed
 - Builds the client
-- Optionally deploys to Vercel (if configured)
+- Optionally deploys to Netlify (if configured)
 
 **Usage:**
 ```bash

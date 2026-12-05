@@ -1,5 +1,5 @@
 # Git Auto-Deploy Script
-# Commits changes and pushes to GitHub, triggering Vercel deployment
+# Commits changes and pushes to GitHub. Netlify deploys from that push.
 
 param(
     [string]$Message = "Auto-update: Blog post and SEO updates"
@@ -58,5 +58,5 @@ if ($LASTEXITCODE -ne 0) {
 
 Write-Host ""
 Write-Host "✅ Successfully pushed to GitHub!" -ForegroundColor Green
-Write-Host "🔄 Vercel will automatically deploy in 1-2 minutes..." -ForegroundColor Cyan
+Write-Host "🔄 Netlify will automatically deploy in 1-2 minutes..." -ForegroundColor Cyan
 Write-Host "🌐 Check: https://www.orbitalsimulatorhub.com/" -ForegroundColor Cyan

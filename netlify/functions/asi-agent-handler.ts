@@ -1,4 +1,4 @@
-import { planOracleMission } from "../lib/astrobot/oracleAgent";
+import { planOracleMission } from "../../lib/astrobot/oracleAgent";
 /**
  * ORACLE — ASI Mission Control agent for Orbital Simulator Hub.
  *
@@ -6,14 +6,12 @@ import { planOracleMission } from "../lib/astrobot/oracleAgent";
  * calculations, plans satellite deployments that execute in the 3D simulator,
  * and answers from the site's knowledge base.
  *
- * Setup: add ANTHROPIC_API_KEY in Vercel Environment Variables.
- * (Coexists with api/chat.ts, which powers the older OpenAI chat widget.)
+ * Setup: add ANTHROPIC_API_KEY in the Netlify environment variables.
+ * The older OpenAI chat widget is served by server/chat-api.ts in local dev.
  */
 
-import type { VercelRequest, VercelResponse } from "@vercel/node";
+import type { ApiRequest, ApiResponse } from "../http";
 import Anthropic from "@anthropic-ai/sdk";
-
-export const maxDuration = 60;
 
 // ─── Orbital mechanics (mirrors client/src/orbitalUtils.ts) ──────────────────
 
@@ -146,7 +144,7 @@ export type AgentAction =
 
 // ─── Handler ─────────────────────────────────────────────────────────────────
 
-export default async function handler(req: VercelRequest, res: VercelResponse) {
+export default async function handler(req: ApiRequest, res: ApiResponse) {
   res.setHeader("Access-Control-Allow-Origin", "*");
   res.setHeader("Access-Control-Allow-Methods", "POST, OPTIONS");
   res.setHeader("Access-Control-Allow-Headers", "Content-Type");
@@ -169,7 +167,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   const apiKey = process.env.ANTHROPIC_API_KEY;
   if (!apiKey || apiKey.length < 10) {
     return res.status(500).json({
-      error: "ORACLE is not configured. Add ANTHROPIC_API_KEY in Vercel Environment Variables.",
+      error: "ORACLE is not configured. Add ANTHROPIC_API_KEY in the Netlify environment variables.",
     });
   }
 

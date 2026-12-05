@@ -15,35 +15,29 @@ tools** — not just a chatbot. It lives at **`/asi-mission-control`**.
 The agent runs a multi-step tool loop server-side (up to 6 rounds per message),
 so it can calculate, compare, and plan deployments in a single reply.
 
-## Setup (one step)
+## Setup
 
-Add your Anthropic API key in **Vercel → Project → Settings → Environment Variables**:
+Add the Anthropic API key in the Netlify UI: **Site configuration → Environment variables**.
 
 ```
 ANTHROPIC_API_KEY=sk-ant-...
 ```
 
-Get a key at https://platform.claude.com. Redeploy after adding it.
+Scope it so Functions can read it. Get a key at https://platform.claude.com. Trigger a new deploy after adding it.
+
+For local checks, put the same variable in `.env`. The live route is the Netlify Function, not a local process.
 
 ## Architecture
 
-- **`api/asi-agent.ts`** — Vercel serverless function. Claude Opus 5
-  (`claude-opus-5`) with adaptive thinking, medium effort, prompt caching on the
-  system prompt, and server-side refusal fallbacks enabled. Manual tool loop;
-  returns `{ reply, actions, toolTrace }`.
-- **`client/src/pages/ASIMissionControl.tsx`** — the mission-control HUD chat.
-  Renders tool-trace chips and turns queued actions into a
-  `/simulator?deploy=LEO,MEO&play=1&speed=4` deep link.
-- **`client/src/pages/Simulator.tsx`** — reads those query params on mount and
-  auto-deploys/plays, so agent orders execute in the real 3D scene.
+- **`netlify/functions/asi-agent.ts`** — Netlify Function entry. `netlify.toml` rewrites `/api/asi-agent` to it.
+- **`netlify/functions/asi-agent-handler.ts`** — Claude Opus 5 (`claude-opus-5`) tool loop. Returns `{ reply, actions, toolTrace }`.
+- **`client/src/pages/ASIMissionControl.tsx`** — the mission-control HUD chat. Renders tool-trace chips and turns queued actions into a `/simulator?deploy=LEO,MEO&play=1&speed=4` deep link.
+- **`client/src/pages/Simulator.tsx`** — reads those query params on mount and auto-deploys/plays, so agent orders execute in the real 3D scene.
 
-The older OpenAI-powered chat (`api/chat.ts`) is untouched and coexists.
+The older OpenAI chat widget is `server/chat-api.ts` and is used by the local Express server.
 
-## Costs & safety
+## Costs and safety
 
-- Each message is one short Claude conversation (system prompt is cached, so
-  repeat traffic is cheap). History is capped at 12 turns, 4,000 chars each.
-- The agent has no write access to anything — its only "actions" are simulator
-  deployments executed client-side by the visitor's own browser.
-- Refusal fallbacks are enabled: if a safety classifier declines a request, the
-  API automatically re-serves it with the recommended fallback model.
+- Each message is one short Claude conversation (the system prompt is cached, so repeat traffic is cheaper). History is capped at 12 turns, 4,000 chars each.
+- The agent has no write access to anything — its only actions are simulator deployments executed in the visitor's browser.
+- If a safety classifier declines a request, the handler returns a short refusal instead of the declined content.

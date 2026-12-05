@@ -5,7 +5,7 @@
  * 1. Generate new blog post (content-agent)
  * 2. Update SEO / sitemap (auto-seo-update)
  * 3. Regenerate RSS feed
- * 4. Git commit & push → triggers Vercel deploy
+ * 4. Git commit & push → Netlify deploys from the push
  * 5. Optional: Post to LinkedIn (POST_TO_SOCIAL=1, LINKEDIN_ACCESS_TOKEN in .env)
  *
  * Usage: node scripts/openclaw-full-update.js
@@ -68,7 +68,7 @@ function main() {
     if (status.trim()) {
       run(`git commit -m "OpenClaw: auto-update ${new Date().toISOString().slice(0, 10)}"`, { stdio: "pipe" });
       run("git push origin main", { stdio: "pipe" });
-      console.log("\n✓ Pushed to GitHub → Vercel will deploy");
+      console.log("\n✓ Pushed to GitHub → Netlify will deploy");
     } else {
       console.log("\n✓ No changes to commit");
     }

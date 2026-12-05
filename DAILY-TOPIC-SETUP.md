@@ -90,7 +90,7 @@ Git Commit & Push
     ↓
 GitHub Updates
     ↓
-Vercel Auto-Deploys
+Netlify Auto-Deploys
     ↓
 🌐 Live Site Updates!
 ```

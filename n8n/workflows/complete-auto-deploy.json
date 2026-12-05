@@ -1,5 +1,5 @@
 {
-  "name": "Complete Auto-Deploy: Blog + SEO → GitHub → Vercel → Live Site",
+  "name": "Complete Auto-Deploy: Blog + SEO \u2192 GitHub \u2192 Netlify \u2192 Live Site",
   "nodes": [
     {
       "parameters": {
@@ -16,7 +16,10 @@
       "name": "Schedule Trigger (Daily)",
       "type": "n8n-nodes-base.scheduleTrigger",
       "typeVersion": 1.1,
-      "position": [250, 300]
+      "position": [
+        250,
+        300
+      ]
     },
     {
       "parameters": {
@@ -26,7 +29,10 @@
       "name": "Generate Blog Post",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
-      "position": [450, 300]
+      "position": [
+        450,
+        300
+      ]
     },
     {
       "parameters": {
@@ -42,17 +48,23 @@
       "name": "Post to Blog API",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.1,
-      "position": [650, 300]
+      "position": [
+        650,
+        300
+      ]
     },
     {
       "parameters": {
-        "jsCode": "// Generate SEO updates for homepage\nconst currentDate = new Date().toISOString().split('T')[0];\nconst year = new Date().getFullYear();\n\nreturn {\n  json: {\n    path: '/',\n    title: `Orbital Simulator Hub | orbitalsimulatorhub.com — Satellite Orbit Simulator & Space Learning ${year}`,\n    description: `Free interactive 3D satellite orbit simulator ${year}. Learn orbital mechanics, NASA physics, space science. Real-time LEO, MEO, GEO orbit visualization. Perfect for students, scientists, and PhD researchers. Updated ${currentDate}.`,\n    keywords: `orbital mechanics simulator ${year}, satellite orbit simulator free, 3D space simulator online, learn orbital mechanics, NASA orbit calculator, ISS orbit time, how satellites orbit earth, space physics for kids, gravity simulator, orbital mechanics for PhD, aerospace research tools`,\n    ogTitle: `Orbital Simulator Hub | Free Satellite Orbit Simulator ${year}`,\n    ogDescription: `Free interactive 3D satellite orbit simulator. Learn orbital mechanics with real NASA physics. Perfect for students, scientists, and researchers.`\n  }\n};"
+        "jsCode": "// Generate SEO updates for homepage\nconst currentDate = new Date().toISOString().split('T')[0];\nconst year = new Date().getFullYear();\n\nreturn {\n  json: {\n    path: '/',\n    title: `Orbital Simulator Hub | orbitalsimulatorhub.com \u2014 Satellite Orbit Simulator & Space Learning ${year}`,\n    description: `Free interactive 3D satellite orbit simulator ${year}. Learn orbital mechanics, NASA physics, space science. Real-time LEO, MEO, GEO orbit visualization. Perfect for students, scientists, and PhD researchers. Updated ${currentDate}.`,\n    keywords: `orbital mechanics simulator ${year}, satellite orbit simulator free, 3D space simulator online, learn orbital mechanics, NASA orbit calculator, ISS orbit time, how satellites orbit earth, space physics for kids, gravity simulator, orbital mechanics for PhD, aerospace research tools`,\n    ogTitle: `Orbital Simulator Hub | Free Satellite Orbit Simulator ${year}`,\n    ogDescription: `Free interactive 3D satellite orbit simulator. Learn orbital mechanics with real NASA physics. Perfect for students, scientists, and researchers.`\n  }\n};"
       },
       "id": "generate-seo",
       "name": "Generate SEO Updates",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
-      "position": [850, 300]
+      "position": [
+        850,
+        300
+      ]
     },
     {
       "parameters": {
@@ -68,7 +80,10 @@
       "name": "Update SEO Config",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.1,
-      "position": [1050, 300]
+      "position": [
+        1050,
+        300
+      ]
     },
     {
       "parameters": {
@@ -78,53 +93,72 @@
       "name": "Git Commit & Push to GitHub",
       "type": "n8n-nodes-base.executeCommand",
       "typeVersion": 1,
-      "position": [1250, 300]
-    },
-    {
-      "parameters": {
-        "url": "https://api.vercel.com/v1/deployments",
-        "method": "POST",
-        "authentication": "genericCredentialType",
-        "genericAuthType": "httpHeaderAuth",
-        "sendHeaders": true,
-        "headerParameters": {
-          "parameters": [
-            {
-              "name": "Authorization",
-              "value": "Bearer YOUR_VERCEL_TOKEN"
-            }
-          ]
-        },
-        "sendBody": true,
-        "bodyContentType": "json",
-        "jsonBody": "={\"name\":\"orbitalsimulatorhub\",\"gitSource\":{\"type\":\"github\",\"repo\":\"mukithc/orbitalsimulatorhub-\",\"ref\":\"main\"}}",
-        "options": {}
-      },
-      "id": "trigger-vercel",
-      "name": "Trigger Vercel Deployment",
-      "type": "n8n-nodes-base.httpRequest",
-      "typeVersion": 4.1,
-      "position": [1450, 300]
+      "position": [
+        1250,
+        300
+      ]
     }
   ],
   "connections": {
     "Schedule Trigger (Daily)": {
-      "main": [[{"node": "Generate Blog Post", "type": "main", "index": 0}]]
+      "main": [
+        [
+          {
+            "node": "Generate Blog Post",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     },
     "Generate Blog Post": {
-      "main": [[{"node": "Post to Blog API", "type": "main", "index": 0}]]
+      "main": [
+        [
+          {
+            "node": "Post to Blog API",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     },
     "Post to Blog API": {
-      "main": [[{"node": "Generate SEO Updates", "type": "main", "index": 0}]]
+      "main": [
+        [
+          {
+            "node": "Generate SEO Updates",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     },
     "Generate SEO Updates": {
-      "main": [[{"node": "Update SEO Config", "type": "main", "index": 0}]]
+      "main": [
+        [
+          {
+            "node": "Update SEO Config",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     },
     "Update SEO Config": {
-      "main": [[{"node": "Git Commit & Push to GitHub", "type": "main", "index": 0}]]
+      "main": [
+        [
+          {
+            "node": "Git Commit & Push to GitHub",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     },
     "Git Commit & Push to GitHub": {
-      "main": [[{"node": "Trigger Vercel Deployment", "type": "main", "index": 0}]]
+      "main": [
+        []
+      ]
     }
   },
   "pinData": {},

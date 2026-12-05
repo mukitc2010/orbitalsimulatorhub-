@@ -8,7 +8,7 @@ When you run `npm run openclaw:update`, you will:
 2. **Update SEO** (auto-seo-update.js) — sitemap lastmod
 3. **Regenerate RSS** (generate-rss.js)
 4. **Git add** these files only: `blogPosts.ts`, `seo-config.ts`, `sitemap.xml`, `rss.xml`, `index.html`
-5. **Commit & push** to GitHub → Vercel deploys
+5. **Commit & push** to GitHub → Netlify deploys
 
 ## What NOT to Change
 

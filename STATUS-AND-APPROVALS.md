@@ -23,7 +23,7 @@
 
 | Item | What it is | Your action |
 |------|------------|-------------|
-| **Deploy** | Push and deploy so Google can crawl. | Deploy when ready (e.g. Vercel). |
+| **Deploy** | Push and deploy so Google can crawl. | Deploy when ready (e.g. Netlify). |
 | **Google Search Console** | Submit sitemap so Google indexes. | Add property, submit `sitemap.xml`. |
 | **n8n workflows** | Auto-post 2–3 posts/day. | Import workflows in n8n and turn them **Active** (see QUICK-START-READY.md). |
 | **Domain in sitemap/robots** | Sitemap uses `https://orbitalsimulatorhub.com`. | If you use another domain, say so and we update it. |

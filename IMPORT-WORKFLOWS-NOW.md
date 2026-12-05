@@ -205,7 +205,7 @@ Before waiting for automatic runs, test them:
 4. 📝 Formats for Research API
 5. 🌐 Posts to `/api/research/content`
 6. 💾 Commits & pushes to GitHub
-7. 🚀 Vercel auto-deploys
+7. 🚀 Netlify auto-deploys
 8. ✅ **New content appears in Research tab!**
 
 ### Blog Workflow (Daily):
@@ -216,7 +216,7 @@ Before waiting for automatic runs, test them:
 5. 🌐 Posts to `/api/blog/posts`
 6. 🤖 Updates AstroBot knowledge
 7. 💾 Commits & pushes to GitHub
-8. 🚀 Vercel auto-deploys
+8. 🚀 Netlify auto-deploys
 9. ✅ **New blog post appears!**
 
 ---

@@ -1,4 +1,4 @@
-# OpenClaw Scheduled Task — runs every 6 hours for reliable GitHub → Vercel updates
+# OpenClaw Scheduled Task — runs every 6 hours for reliable GitHub → Netlify updates
 # Uses Claude (Anthropic) for AI content generation, falls back to Ollama.
 # Run once to register. Works even if OpenClaw gateway is down.
 

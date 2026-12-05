@@ -131,7 +131,7 @@
 4. **Deploy**
    - After posts are added, run: `npm run generate:rss`
    - Build: `npm run build:client`
-   - Deploy to Vercel/GitHub Pages
+   - Deploy to Netlify/GitHub Pages
 
 ---
 

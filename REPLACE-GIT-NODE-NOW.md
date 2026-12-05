@@ -84,7 +84,7 @@ After updating:
 6. ✅ **Git Deploy** (HTTP Request to `/api/git/deploy`)
    - Commits changes
    - Pushes to GitHub
-   - Triggers Vercel deployment
+   - Triggers Netlify deployment
 
 ---
 

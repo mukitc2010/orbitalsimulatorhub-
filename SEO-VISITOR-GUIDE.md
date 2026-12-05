@@ -58,5 +58,5 @@
 ## 📊 Monitor Progress
 
 - **Google Search Console:** impressions, clicks, average position
-- **Vercel Analytics:** page views, referrers (if enabled)
+- **Netlify Analytics:** page views, referrers (if enabled)
 - **Rank tracking:** Use free tools to track "orbital mechanics simulator", "how fast does ISS orbit"

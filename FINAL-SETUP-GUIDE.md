@@ -8,7 +8,7 @@
 - ✅ **SEO updates** (homepage, pages)
 - ✅ **Git commits** (automatic)
 - ✅ **GitHub updates** (automatic)
-- ✅ **Vercel deployment** (automatic)
+- ✅ **Netlify deployment** (automatic)
 - ✅ **Live site updates** (automatic)
 
 **Result:** https://www.orbitalsimulatorhub.com/ updates automatically every day! 🎉
@@ -40,7 +40,7 @@ Daily Topics API at http://localhost:3001/api/daily-topics
    - Posts to APIs
    - Commits to Git
    - Pushes to GitHub
-   - Vercel auto-deploys
+   - Netlify auto-deploys
 
 ### Step 3: Configure & Activate
 
@@ -88,7 +88,7 @@ Daily Topics API at http://localhost:3001/api/daily-topics
 4. **Post Daily Topic** → Saves to `dailyTopics.ts`
 5. **Git Commit & Push** → Commits all changes
 6. **GitHub Updates** → Receives commit
-7. **Vercel Auto-Deploys** → Builds and deploys
+7. **Netlify Auto-Deploys** → Builds and deploys
 8. **Live Site Updates!** → https://www.orbitalsimulatorhub.com/
 
 **Total time:** ~2-3 minutes from trigger to live!
@@ -126,8 +126,8 @@ Visit: https://www.orbitalsimulatorhub.com/
 - Check **Commits** tab
 - Should see daily commits
 
-### Check Vercel:
-- Go to Vercel dashboard
+### Check Netlify:
+- Go to Netlify dashboard
 - Check **Deployments** tab
 - Should see daily deployments
 
@@ -189,7 +189,7 @@ Visit: https://www.orbitalsimulatorhub.com/
 3. SEO updates ✅
 4. Git commit ✅
 5. GitHub push ✅
-6. Vercel deploy ✅
+6. Netlify deploy ✅
 7. Live site update ✅
 
 **Import `everything-automated.json` and activate it!** 🎉

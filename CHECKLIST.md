@@ -47,7 +47,7 @@ Quick verification of your full setup.
 | Item | Status |
 |------|--------|
 | GitHub connected | ✓ |
-| Vercel deploy on push | ✓ |
+| Netlify deploy on push | ✓ |
 | Live: www.orbitalsimulatorhub.com | ✓ |
 
 ---

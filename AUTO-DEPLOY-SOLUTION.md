@@ -146,7 +146,7 @@ Create a simple webhook service (like Zapier, Make.com, or a simple server) that
 4. 🌐 **Posts to API** (`/api/research/content` or `/api/blog/posts`)
 5. 💾 **API updates** data files (`researchContent.ts`, `blogPosts.ts`)
 6. 🔄 **Git Deploy API** commits and pushes to GitHub
-7. 🚀 **Vercel auto-deploys** from GitHub
+7. 🚀 **Netlify auto-deploys** from GitHub
 8. ✅ **Content appears** on https://www.orbitalsimulatorhub.com/
 
 ---
@@ -178,7 +178,7 @@ I can create the git deploy API endpoint for you. It will:
 - ✅ Accept POST requests from n8n
 - ✅ Run git commands securely
 - ✅ Push to GitHub
-- ✅ Trigger Vercel deployment
+- ✅ Netlify builds from the Git push
 
 **Would you like me to create this API endpoint?**
 

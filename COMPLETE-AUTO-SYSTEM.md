@@ -1,4 +1,4 @@
-# 🚀 Complete Auto-System: Blog + SEO + Daily Topics → GitHub → Vercel → Live Site
+# 🚀 Complete Auto-System: Blog + SEO + Daily Topics → GitHub → Netlify → Live Site
 
 ## 🎯 What You Get
 
@@ -7,7 +7,7 @@
 2. ✅ **Updates SEO** automatically (homepage, pages)
 3. ✅ **Adds daily featured topic** (NASA, Newton, Quantum Physics, Astrophysics)
 4. ✅ **Commits to GitHub** automatically
-5. ✅ **Deploys to Vercel** automatically
+5. ✅ **Deploys to Netlify** automatically
 6. ✅ **Updates live site** automatically
 
 **Result:** https://www.orbitalsimulatorhub.com/ updates automatically every day! 🎉
@@ -37,7 +37,7 @@ Git Commit & Push (all changes)
     ↓
 GitHub Updates
     ↓
-Vercel Auto-Deploys
+Netlify Auto-Deploys
     ↓
 🌐 Live Site Updates!
 ```
@@ -104,13 +104,13 @@ Vercel Auto-Deploys
 1. Generate blog post
 2. Update SEO
 3. Commit & push to GitHub
-4. Vercel deploys
+4. Netlify deploys
 5. Live site updates
 
 **Evening (Workflow 2 - Optional):**
 1. Generate daily topic
 2. Commit & push
-3. Vercel deploys
+3. Netlify deploys
 4. Homepage updates with new topic
 
 **Result:** Fresh content every day!
@@ -172,7 +172,7 @@ Add more topics:
 - ✅ 1 new featured topic icon
 - ✅ SEO updated
 - ✅ GitHub commit
-- ✅ Vercel deployment
+- ✅ Netlify deployment
 - ✅ Live site updated
 
 ### Weekly:

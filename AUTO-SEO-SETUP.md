@@ -6,7 +6,7 @@ SEO updates run automatically every 2 hours to keep sitemap `lastmod` fresh for 
 
 - Updates `client/public/sitemap.xml` — sets all `lastmod` dates to today
 - Commits and pushes to GitHub (only when changes exist)
-- Triggers Vercel redeploy
+- A push to the connected branch triggers a Netlify deploy
 
 ## Option 1: n8n (Recommended if n8n runs 24/7)
 

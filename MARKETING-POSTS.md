@@ -80,7 +80,7 @@ Built orbitalsimulatorhub.com as a solo project. Here's the stack:
 - **AI:** AstroBot chatbot for space Q&A
 - **SEO:** 228-URL sitemap, 40+ FAQ structured data entries, RSS feed
 - **Content:** 110+ blog posts, auto-updated every 5 hours
-- **Deployment:** Vercel with auto-deploy from GitHub
+- **Deployment:** Netlify with auto-deploy from GitHub
 
 The trickiest part was getting accurate orbital mechanics — implementing vis-viva equation, J2 perturbation, and Hohmann transfers in JavaScript while keeping 60fps in the 3D renderer.
 

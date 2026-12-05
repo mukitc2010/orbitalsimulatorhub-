@@ -60,8 +60,8 @@ export function ChatWidget() {
 
       setMessages((m) => [...m, { role: "assistant", content: data.reply || "" }]);
     } catch {
-      setError("Failed to connect. Check your API key in Vercel.");
-      setMessages((m) => [...m, { role: "assistant", content: "Could not reach the AI. Add OPENAI_API_KEY in Vercel Environment Variables." }]);
+      setError("Failed to connect. Check that the API server is running and OPENAI_API_KEY is set.");
+      setMessages((m) => [...m, { role: "assistant", content: "Could not reach the AI. Add OPENAI_API_KEY in .env and run the local API server." }]);
     } finally {
       setLoading(false);
     }

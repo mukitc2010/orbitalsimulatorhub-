@@ -1,16 +1,9 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
-import { Analytics } from "@vercel/analytics/react";
-import { SpeedInsights } from "@vercel/speed-insights/react";
 import { ErrorBoundary } from "./ErrorBoundary";
 import { ThemeProvider } from "./lib/ThemeContext";
 import App from "./App";
 import "./index.css";
-
-// These endpoints exist on Vercel, but Netlify rewrites them to the SPA HTML.
-// Custom Vercel domains can explicitly opt in with the build variable below.
-const enableVercelTelemetry = window.location.hostname.endsWith(".vercel.app") ||
-  import.meta.env.VITE_ENABLE_VERCEL_TELEMETRY === "true";
 
 // Apply saved theme before React renders to prevent flash
 (function () {
@@ -31,8 +24,6 @@ if (!rootEl) {
         <ErrorBoundary>
           <ThemeProvider>
             <App />
-            {enableVercelTelemetry && <Analytics />}
-            {enableVercelTelemetry && <SpeedInsights />}
           </ThemeProvider>
         </ErrorBoundary>
       </StrictMode>

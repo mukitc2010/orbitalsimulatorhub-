@@ -4,7 +4,7 @@ Placeholder service for quantum-assisted trajectory optimization. Replace with r
 
 ## Deployment boundary
 
-This service is intentionally not deployed with the Vercel static frontend. Qiskit and its scientific
+This service is intentionally not deployed with the Netlify static frontend. Qiskit and its scientific
 Python dependencies substantially increase a serverless deployment bundle. Deploy this directory as a
 separate Docker or Python service and configure `QASSIST_URL` in the application environment to its
 public base URL.

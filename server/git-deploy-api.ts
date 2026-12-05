@@ -1,6 +1,6 @@
 /**
  * Git Deploy API endpoint for n8n automation
- * Handles git commit and push operations to trigger Vercel deployment
+ * Handles git commit and push operations. A push to the connected repo triggers a Netlify deploy.
  */
 import express from "express";
 import { exec } from "child_process";
@@ -18,7 +18,7 @@ const PROJECT_PATH = path.join(__dirname, "../");
 
 /**
  * POST /api/git/deploy
- * Commits changes and pushes to GitHub, triggering Vercel deployment
+ * Commits changes and pushes to GitHub. Netlify deploys from that push.
  */
 router.post("/deploy", async (req, res) => {
   try {
@@ -70,12 +70,12 @@ router.post("/deploy", async (req, res) => {
     await execAsync("git push origin main", { cwd: PROJECT_PATH });
 
     console.log("✅ Successfully deployed to GitHub!");
-    console.log("🔄 Vercel will auto-deploy in 1-2 minutes...");
+    console.log("🔄 Netlify will auto-deploy in 1-2 minutes...");
 
     res.json({
       success: true,
       message: "Deployed successfully to GitHub",
-      vercel: "Vercel will auto-deploy in 1-2 minutes",
+      netlify: "Netlify will auto-deploy in 1-2 minutes",
       url: "https://www.orbitalsimulatorhub.com/",
     });
   } catch (error: any) {
