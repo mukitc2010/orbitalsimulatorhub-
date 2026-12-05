@@ -129,8 +129,8 @@ const MODULES = [
     history: "Clohessy–Wiltshire equations, the Kalman filter (1960), the linear quadratic regulator, and model predictive control are modern. They use the older geometry and mechanics as the plant model. An educational page that names them is not a certified flight computer.",
     formula: String.raw`u=-Kx`,
     steps: ["Model the plant.", "Estimate the state when sensors are noisy.", "Choose a control that reduces a stated cost.", "Keep the estimator and the controller separate from any language-model explanation."],
-    use: "The mathematics page records the formulas. The small pointing demo below is a damped angle, checked by a unit test, and is not an autonomous flight controller.",
-    sim: { href: "/research/space-agi-math", label: "Open Space-AGI Mathematics" },
+    use: "The Space-AGI lab and the formula library record the equations used on this site. The small pointing demo below is a damped angle, checked by a unit test, and is not an autonomous flight controller.",
+    sim: { href: "/research/space-agi-lab", label: "Open the Space-AGI lab" },
     sources: ["R. E. Kalman, A New Approach to Linear Filtering and Prediction Problems (1960).", "Bryson and Ho, Applied Optimal Control."],
   },
 ];
@@ -174,8 +174,8 @@ const GRAPH = [
   },
   {
     title: "State estimation",
-    detail: "Sensors do not give the full state. A Kalman filter folds a noisy measurement into an estimate and a covariance. The filter formula is on the mathematics page. This site does not claim a certified navigation filter.",
-    href: "/research/space-agi-math",
+    detail: "Sensors do not give the full state. A Kalman filter folds a noisy measurement into an estimate and a covariance. The Space-AGI lab names that update. This site does not claim a certified navigation filter.",
+    href: "/research/space-agi-lab",
     link: "Read the Kalman formulas",
   },
   {
@@ -336,7 +336,7 @@ export function MathHistory() {
           <input className="mt-1 w-full" type="range" min={-180} max={180} value={angleDeg} onChange={(e) => setAngleDeg(Number(e.target.value))} />
         </label>
         <p className="mt-2 text-sm">An educational damper, error ← error − k·error·Δt for 30 steps, leaves {((pointing * 180) / Math.PI).toFixed(2)}°. This is a checked classroom recurrence. It is not flight software and it is not an AI controller.</p>
-        <p className="mt-2 text-sm"><Link href="/research/space-agi-math"><a className="text-cyan-300 underline">Formulas for LQR, MPC, and the Kalman filter</a></Link> stay on the mathematics page, separate from this damper.</p>
+        <p className="mt-2 text-sm"><Link href="/formulas-library"><a className="text-cyan-300 underline">Orbital formulas</a></Link> and the <Link href="/research/space-agi-lab"><a className="text-cyan-300 underline">Space-AGI lab</a></Link> are separate from this damper.</p>
       </section>
 
       <section id="riccati" className="rounded-2xl border border-white/10 p-4 text-sm leading-6">
@@ -344,7 +344,7 @@ export function MathHistory() {
         <div dangerouslySetInnerHTML={{ __html: tex(String.raw`A^{T}P+PA-PBR^{-1}B^{T}P+Q=0`) }} />
         <p className="mt-2">Old Babylonian tablets include problems that reduce to a quadratic. The scalar station-keeping Riccati equation is also a quadratic, solved here with the quadratic formula. The matrix form above is modern. It is how an LQR gain is computed. Babylonian astronomers did not have this control law.</p>
         <p className="mt-2">With ẋ = 0.02 x + u, q = 2, and r = 8, P = {scalarAlgebraicRiccati(0.02, 1, 2, 8).p.toFixed(3)} and the first correction on a 1,000 m error is {( -scalarAlgebraicRiccati(0.02, 1, 2, 8).k * 1000).toFixed(2)} m/s². After 12 s the classroom loop is at {scalarClosedLoop(1000, 0.02, 1, scalarAlgebraicRiccati(0.02, 1, 2, 8).k, 0.5, 24).at(-1)?.toFixed(1)} m.</p>
-        <p className="mt-2"><Link href="/research/space-agi-math"><a className="text-cyan-300 underline">Change q and r on the mathematics page</a></Link></p>
+        <p className="mt-2">The q and r values above are the ones used in this example. <Link href="/formulas-library"><a className="text-cyan-300 underline">The formula library</a></Link> lists the orbital equations beside it.</p>
       </section>
 
       <section id="lagrange" className="rounded-2xl border border-white/10 p-4 text-sm leading-6">

@@ -1,4 +1,4 @@
-import { lazy, Suspense, useState } from "react";
+import { useState } from "react";
 import { Link } from "wouter";
 import { DailyTopicIcon } from "../components/DailyTopicIcon";
 import { ShareBar } from "../components/ShareBar";
@@ -7,8 +7,6 @@ import { HOME_FEED } from "../data/homeFeed";
 import { getBlogImage } from "../data/blogImages";
 import { blogPostHref } from "../lib/blogHref";
 
-const HomeSpaceScene = lazy(() => import("../components/HomeSpaceScene").then((module) => ({ default: module.HomeSpaceScene })));
-
 const FEATURES = [
   { href: "/simulator", icon: "🛸", title: "3D Simulator", desc: "Add LEO, MEO, GEO satellites. Watch orbits in real time.", color: "cyan" },
   { href: "/simulator/ai-astronaut-robot", icon: "🤖", title: "AI Robot Lab", desc: "Build and train AI space robots. Humanoid, rover, vision AI.", color: "purple" },
@@ -16,7 +14,7 @@ const FEATURES = [
   { href: "/learn/orbital-mechanics", icon: "🧠", title: "Orbital Mechanics", desc: "Master orbits, escape velocity, Hohmann transfer.", color: "cyan" },
   { href: "/ai-in-space", icon: "🚀", title: "AI in Space", desc: "Autonomous spacecraft, Mars rover AI, Space AGI.", color: "pink" },
   { href: "/research/space-agi-lab", icon: "🔬", title: "Space-AGI Lab", desc: "5 pillars, humanoid robotics, multi-gravity AGI, live swarm simulator.", color: "cyan" },
-  { href: "/marketing-ai-agent", icon: "📣", title: "Marketing AI Agent", desc: "Launch campaigns, content strategy, brand messaging, and growth ideas.", color: "pink" },
+  { href: "/learn/nasa-for-kids", icon: "🌟", title: "Space for kids", desc: "Astronomy, NASA, and a student path, with games and a simulator.", color: "pink" },
 ];
 
 const QUICK_LINKS = [
@@ -32,7 +30,7 @@ const QUICK_LINKS = [
   { href: "/research", label: "Research" },
   { href: "/simulator/ai-astronaut-robot", label: "AI Robot Simulator" },
   { href: "/research/space-agi-lab", label: "Space-AGI Lab" },
-  { href: "/research/space-agi-math", label: "Space-AGI Math" },
+  { href: "/research/space-agi-lab", label: "Space-AGI Math" },
   { href: "/research/asi-astronaut-mathematics", label: "ASI Astronaut Math" },
   { href: "/recommended-books", label: "Books" },
   { href: "/space-shop", label: "Space Shop" },
@@ -53,7 +51,7 @@ function getTodaysUpdates() {
   const featuredResearch = [
     { href: "/simulator/ai-astronaut-robot", label: "🤖 AI Astronaut Robot Lab", desc: "Build and train AI space robots. World-first Space-AGI simulator.", isNew: true },
     { href: "/blog/how-space-will-build-ai-based-astronaut-robots-for-future-missions", label: "📄 AI Astronaut Robots", desc: "How NASA & SpaceX will build AI robots for Moon, Mars, deep space.", isNew: true },
-    { href: "/research/space-agi-math", label: "🧮 Space-AGI Mathematics", desc: "MPC, LQR, Pontryagin, optimal control — graduate-level", isNew: false },
+    { href: "/research/space-agi-lab", label: "🧮 Space-AGI Mathematics", desc: "MPC, LQR, Pontryagin, optimal control — graduate-level", isNew: false },
   ];
   const staticLinks = [
     { href: "/space-news", label: "📰 Daily Space News", desc: "NASA, Artemis, SpaceX, James Webb — updated daily", isNew: false },
@@ -70,7 +68,7 @@ const EXPLORE_BY_TOPIC = [
   { href: "/blog/category/space-agi", icon: "🧠", title: "Space AGI" },
   { href: "/blog/category/space-engineering", icon: "⚙️", title: "Space Engineering" },
   { href: "/research/space-agi-lab", icon: "🔬", title: "Space-AGI Lab" },
-  { href: "/research/space-agi-math", icon: "🧮", title: "Space-AGI Math" },
+  { href: "/research/space-agi-lab", icon: "🧮", title: "Space-AGI Math" },
   { href: "/research/asi-astronaut-mathematics", icon: "🛰", title: "ASI Astronaut Math" },
   { href: "/learn/quantum-space", icon: "⚛", title: "Quantum & Space" },
   { href: "/ai-in-space", icon: "🤖", title: "AI in Aerospace" },
@@ -96,10 +94,8 @@ export function Home() {
   return (
     <div className="home-page-wrapper -mx-4 px-4 py-2 rounded-2xl">
       <div className="max-w-5xl mx-auto">
-        <section className="relative mb-6 min-h-[560px] overflow-hidden rounded-3xl border border-cyan-400/25">
-          <Suspense fallback={<div className="absolute inset-0 bg-slate-950" aria-hidden="true" />}>
-            <HomeSpaceScene />
-          </Suspense>
+        <section className="relative mb-6 min-h-[560px] overflow-hidden rounded-3xl border border-cyan-400/25 bg-slate-950">
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(34,211,238,0.18),_transparent_55%)]" aria-hidden="true" />
           <div className="relative z-10 flex min-h-[560px] flex-col justify-end px-6 py-8 sm:px-10">
             <h1 className="max-w-xl text-4xl font-bold leading-tight text-white sm:text-5xl">Watch a satellite fall around Earth.</h1>
             <p className="mt-3 max-w-xl text-base leading-7 text-slate-100">
@@ -123,7 +119,7 @@ export function Home() {
               <p className="mt-1 text-sm text-slate-300">Open the orbit sandbox and add a LEO, MEO, or GEO satellite.</p>
             </a>
           </Link>
-          <Link href="/research/space-agi-math">
+          <Link href="/research/math-history">
             <a className="block rounded-2xl border border-cyan-400/30 bg-slate-950/80 p-4">
               <h2 className="text-lg font-semibold text-white">Mathematics</h2>
               <p className="mt-1 text-sm text-slate-300">Newton, Euler, and the Riccati gain, with the numbers computed on the page.</p>
@@ -137,13 +133,13 @@ export function Home() {
           </Link>
         </div>
         <div className="mb-8 grid gap-3 md:grid-cols-2">
-          <Link href="/blog/lamberts-problem-how-to-plan-an-intercept-between-two-orbits-20260608">
+          <Link href="/blog/lamberts-problem-how-to-plan-an-intercept-between-two-orbits-20260228">
             <a className="block rounded-2xl border border-white/10 bg-slate-950/80 p-4">
               <h2 className="text-lg font-semibold text-white">Lambert&apos;s problem</h2>
               <p className="mt-1 text-sm text-slate-300">How to plan an intercept between two orbits.</p>
             </a>
           </Link>
-          <Link href="/blog/what-is-space-agi-and-why-it-matters-for-future-space-exploration-20260804">
+          <Link href="/blog/what-is-space-agi-and-why-it-matters-for-future-space-exploration-20260301">
             <a className="block rounded-2xl border border-white/10 bg-slate-950/80 p-4">
               <h2 className="text-lg font-semibold text-white">What is Space AGI</h2>
               <p className="mt-1 text-sm text-slate-300">Why guidance and autonomy matter for later exploration.</p>
@@ -256,7 +252,7 @@ export function Home() {
             </div>
           </div>
           <div className="mt-3">
-            <Link href="/research/space-agi-math">
+            <Link href="/research/space-agi-lab">
               <a className="inline-flex px-4 py-2 rounded-xl font-semibold text-sm" style={{ background: "var(--accent-cyan)", color: "#0f172a" }}>
                 Open full Mathematics →
               </a>
@@ -322,7 +318,7 @@ export function Home() {
             </div>
           </div>
           <div className="grid gap-3 md:grid-cols-3">
-            <Link href="/research/agi-asi-framework">
+            <Link href="/research/space-agi-lab">
               <a className="block rounded-xl p-4 border transition hover:-translate-y-0.5" style={{ background: "rgba(255,255,255,0.04)", borderColor: "rgba(0,217,255,0.2)" }}>
                 <div className="text-xs font-semibold uppercase tracking-[0.24em] mb-2" style={{ color: "var(--accent-cyan)" }}>ASI / AGI</div>
                 <h3 className="font-bold mb-2" style={{ color: "var(--text-primary)" }}>A conceptual framework for advanced space intelligence</h3>
@@ -494,7 +490,7 @@ export function Home() {
             <Link href="/blog/category/space-agi"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>Space AGI</a></Link>
             <Link href="/blog/category/space-engineering"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>Space Robotics</a></Link>
             <Link href="/research/space-agi-lab"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>AGI Robotics Lab</a></Link>
-            <Link href="/research/space-agi-math"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>Space-AGI Math</a></Link>
+            <Link href="/research/space-agi-lab"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>Space-AGI Math</a></Link>
             <Link href="/learn/quantum-space"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>Quantum Computing</a></Link>
             <Link href="/space-news"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>Daily News</a></Link>
             <Link href="/research/future-civilization"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>Future Tech</a></Link>
@@ -552,9 +548,9 @@ export function Home() {
           <Link href="/simulator/ai-astronaut-robot"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>AI Astronaut Robot</a></Link>
           <Link href="/blog/how-space-will-build-ai-based-astronaut-robots-for-future-missions"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>Space robotics</a></Link>
           <Link href="/blog/what-is-space-agi-why-it-matters"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>What is Space AGI?</a></Link>
-          <Link href="/blog/ai-collision-avoidance-how-500-satellites-avoid-each-other-without-human-input-20260227"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>AI collision avoidance</a></Link>
+          <Link href="/blog/ai-collision-avoidance-how-500-satellites-avoid-each-other-without-human-input-20260225"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>AI collision avoidance</a></Link>
           <Link href="/blog/vis-viva-equation-explained-master-formula-orbits"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>Vis-viva equation</a></Link>
-          <Link href="/research/space-agi-math"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>Space-AGI Math</a></Link>
+          <Link href="/research/space-agi-lab"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>Space-AGI Math</a></Link>
           <Link href="/calculators"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>How fast does ISS orbit?</a></Link>
           <Link href="/learn/quantum-space"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>Quantum in space</a></Link>
           <Link href="/simulator"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>Orbit simulator</a></Link>
@@ -568,7 +564,7 @@ export function Home() {
           <Link href="/simulator/ai-astronaut-robot"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>AI Astronaut Robots</a></Link>
           <Link href="/blog/category/space-engineering"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>Space Engineering</a></Link>
           <Link href="/blog/category/space-agi"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>Space AGI</a></Link>
-          <Link href="/research/space-agi-math"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>Space-AGI Math</a></Link>
+          <Link href="/research/space-agi-lab"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>Space-AGI Math</a></Link>
           <Link href="/formulas-library"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>Orbital formulas</a></Link>
           <Link href="/learn/quantum-space"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>Quantum computing</a></Link>
           <Link href="/ai-in-space"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>AI in space</a></Link>

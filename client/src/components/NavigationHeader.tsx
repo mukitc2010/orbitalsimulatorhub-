@@ -14,17 +14,12 @@ const SIMULATOR_SUBNAV = [
   { path: "/simulator/ai-astronaut-robot", label: "AI Robot Lab", title: "Build and train AI space robots — humanoid, rover, vision AI" },
   { path: "/simulator/spacecraft", label: "Spacecraft Ops", title: "3D spacecraft systems, signal delay, and repair modes" },
   { path: "/simulator/euler-lab", label: "Euler Lab", title: "Explicit Euler, semi-implicit Euler, and RK4 orbital mechanics" },
-  { path: "/quantum-space-agi", label: "Quantum Space AGI Lab", title: "Quantum Space AGI Lab — curvature-aware navigation" },
-  { path: "/simulator/quantum-space-agi", label: "Quantum Simulator", title: "Quantum-assisted black hole flyby — Schwarzschild, Kerr, wormhole" },
+  { path: "/quantum-space-agi/sim", label: "Quantum Simulator", title: "Quantum-assisted black hole flyby — Schwarzschild, Kerr, wormhole" },
 ];
 
 const SPACE_AGI_SUBNAV = [
   { path: "/research/space-agi-lab", label: "Engineering Lab", title: "5 pillars: autonomous spacecraft, decision intelligence, orbital math" },
-  { path: "/research/space-agi-roadmap", label: "Roadmap", title: "2025–2060+ timeline: AI satellites to interstellar" },
-  { path: "/research/space-agi-explanation", label: "Explanation", title: "Plain-language guides — Math Explained tab for teens & college" },
-  { path: "/research/space-agi-math", label: "Mathematics", title: "Optimal control, MPC, LQR, Space-AGI framework (graduate level)" },
   { path: "/research/math-history", label: "Math History", title: "Ancient mathematics through orbital mechanics and autonomous control" },
-  { path: "/research/agi-asi-framework", label: "AGI/ASI Framework", title: "Conceptual module for AGI and ASI in future space systems" },
   { path: "/research/asi-astronaut-mathematics", label: "ASI Astronaut Math", title: "15-level AI math foundation and Mars-grade autonomous astronaut equations" },
   { path: "/research/pmp-nmpc-autonomous-control", label: "PMP–NMPC Framework", title: "Hybrid autonomous control: PMP + estimation + NMPC + reachability + CBF safety" },
 ];
@@ -55,17 +50,12 @@ function isMissionsActive(location: string) {
 }
 
 function isSimulatorActive(location: string) {
-  return location === "/simulator" || location === "/simulator/swarm" || location === "/simulator/ai-astronaut-robot" || location === "/simulator/spacecraft" || location === "/simulator/euler-lab" || location === "/simulator/quantum-space-agi"
-    || location === "/quantum-space-agi" || location.startsWith("/quantum-space-agi/");
+  return location === "/simulator" || location.startsWith("/simulator/") || location.startsWith("/quantum-space-agi/");
 }
 
 function isSpaceAgiActive(location: string) {
   return location === "/research/space-agi-lab"
-    || location === "/research/space-agi-roadmap"
-    || location === "/research/space-agi-math"
     || location === "/research/math-history"
-    || location === "/research/space-agi-explanation"
-    || location === "/research/agi-asi-framework"
     || location === "/research/asi-astronaut-mathematics"
     || location === "/research/pmp-nmpc-autonomous-control";
 }
@@ -273,7 +263,7 @@ function NavMenu({
 }
 
 function NavLink({ path, label, title, location }: { path: string; label: string; title: string; location: string }) {
-  const active = location === path || (path !== "/" && location.startsWith(path)) || (path === "/research/space-agi-lab" && location === "/research/space-agi-roadmap");
+  const active = location === path || (path !== "/" && location.startsWith(path));
   return (
     <Link href={path} title={title}>
       <a

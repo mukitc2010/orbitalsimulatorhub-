@@ -20,14 +20,12 @@ Preview is read-only. Generate writes `client/src/data/spaceNews.json`, which is
 
 ## Daily automation and LinkedIn
 
-`.github/workflows/daily-space-news.yml` runs at 13:15 UTC daily (9:15 AM New York during daylight time; 8:15 AM during standard time). GitHub schedules can be delayed. News dates use America/New_York.
+The daily workflow that committed the roundup on `main` and deployed production has been removed. News dates still use America/New_York. Generate a roundup locally with `python scripts/space-news/agent.py --write`. It does not push or deploy.
 
-The scheduled workflow writes the roundup, commits it on `main`, builds the client, and deploys the Netlify site when `NETLIFY_AUTH_TOKEN` is set. After that commit, `publish-linkedin.yml` can promote the roundup. A commit by itself is not the live page until the deploy step finishes.
+`publish-linkedin.yml` posts to the owner's personal profile when a merged pull request comes from a branch named `automation/…` and carries the `automated` label. It does not run on a timer, and it does not push or deploy. Setup is in `docs/LINKEDIN-PERSONAL-POSTING.md`.
 
-To activate, merge these files into the default branch, enable Actions and allow Actions to create PRs. For workflows on bot-created PRs to trigger, configure a narrowly scoped GitHub App/PAT as `NEWS_AUTOMATION_TOKEN`; the default GITHUB_TOKEN cannot trigger most downstream workflows. Existing branch protection and required checks still apply.
+Configure repository secrets `LINKEDIN_ACCESS_TOKEN` (`w_member_social`) and `LINKEDIN_MEMBER_URN` (`urn:li:person:<id>`). Configure repository variable `LINKEDIN_API_VERSION` with a supported YYYYMM API version; default is 202606. Tokens expire after about 60 days. Never put credentials in code or chat.
 
-Configure repository secrets `LINKEDIN_ACCESS_TOKEN` and `LINKEDIN_ORGANIZATION_URN` (`urn:li:organization:<id>`). The token needs organization posting permission and an authorized page role. Configure repository variable `LINKEDIN_API_VERSION` with a supported YYYYMM API version; default is 202606. Tokens expire and API versions sunset. Never put credentials in code or chat. Personal-profile posting is not included.
-
-LinkedIn requests are not automatically retried because an ambiguous timeout could duplicate a successful post. Check the organization page before rerunning a failed publication job. No credential validation or live social posting is performed during local testing.
+LinkedIn requests are not automatically retried because an ambiguous timeout could duplicate a successful post. Check the personal profile before rerunning a failed publication job. Local checks use `--dry-run` and do not call the Posts API.
 
 Sources: https://www.nasa.gov/rss-feeds/ ; https://www.jpl.nasa.gov/rss/ ; https://www.esa.int/Services/RSS_Feeds ; https://learn.microsoft.com/en-us/linkedin/marketing/community-management/shares/posts-api ; https://learn.microsoft.com/en-us/linkedin/marketing/versioning

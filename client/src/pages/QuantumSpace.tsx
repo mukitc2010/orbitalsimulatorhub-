@@ -207,7 +207,7 @@ export function QuantumSpace() {
         <p className="mb-2">
           <Link href="/learn/quantum-physics"><a className="text-[var(--accent-cyan)] hover:underline">Quantum physics basics</a></Link>
           {" · "}
-          <Link href="/learn/quantum-physics-nasa"><a className="text-[var(--accent-cyan)] hover:underline">Quantum physics in NASA missions</a></Link>
+          <Link href="/learn/quantum-physics"><a className="text-[var(--accent-cyan)] hover:underline">Quantum physics, including NASA clocks and sensors</a></Link>
           {" · "}
           <Link href="/learn/how-gps-works"><a className="text-[var(--accent-cyan)] hover:underline">How GPS works</a></Link>
           {" · "}

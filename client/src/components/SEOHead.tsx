@@ -1,6 +1,5 @@
 import { useLayoutEffect, useRef } from "react";
 import { useLocation } from "wouter";
-import { getSEOConfig, NOINDEX_PATHS } from "../data/seo-config";
 import { normalizePath } from "../lib/normalizePath";
 
 const DEFAULT_TITLE = "Orbital Mechanics Simulator — Free 3D Satellite Orbit Simulator | NASA & Space Study";
@@ -14,7 +13,6 @@ function titleFromPath(cleanPath: string): string {
   return `${label} | Orbital Simulator Hub`;
 }
 const SITE_URL = "https://www.orbitalsimulatorhub.com";
-const SITE_NAME = "Orbital Simulator Hub";
 const OG_IMAGE = `${SITE_URL}/og-image.png`;
 
 function setMeta(name: string, content: string, isProperty = false) {
@@ -38,17 +36,6 @@ function setLink(rel: string, href: string) {
   el.href = href;
 }
 
-function setJsonLd(id: string, data: object) {
-  let el = document.getElementById(id) as HTMLScriptElement | null;
-  if (!el) {
-    el = document.createElement("script");
-    el.id = id;
-    el.type = "application/ld+json";
-    document.head.appendChild(el);
-  }
-  el.textContent = JSON.stringify(data);
-}
-
 export function SEOHead() {
   const [path] = useLocation();
   const cleanPath = normalizePath(path);
@@ -57,7 +44,7 @@ export function SEOHead() {
   useLayoutEffect(() => {
     let cancel = false;
 
-    const apply = (config: ReturnType<typeof getSEOConfig>) => {
+    const apply = (config: { title?: string; description?: string; keywords?: string; ogTitle?: string; ogDescription?: string } | null, noindexPaths: Set<string>) => {
       if (cancel) return;
       const isHome = cleanPath === "/";
       const title = config?.title ?? (isHome ? DEFAULT_TITLE : titleFromPath(cleanPath));
@@ -71,7 +58,7 @@ export function SEOHead() {
       prevTitle.current = title;
 
       const known = Boolean(config);
-      const noindex = !known || NOINDEX_PATHS.has(cleanPath);
+      const noindex = !known || noindexPaths.has(cleanPath);
 
       setMeta("description", description);
       setMeta("keywords", keywords);
@@ -92,48 +79,18 @@ export function SEOHead() {
 
       if (known) setLink("canonical", fullUrl);
       else document.querySelector('link[rel="canonical"]')?.remove();
-
-      setJsonLd("seo-website", {
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        name: SITE_NAME,
-        url: SITE_URL,
-        description: "Free orbital mechanics simulator, space blog, astronaut database, planet explorer. NASA, ISS, Starlink, Mars missions.",
-        publisher: { "@type": "Organization", name: SITE_NAME, logo: { "@type": "ImageObject", url: OG_IMAGE } },
-        inLanguage: "en-US",
-      });
-
-      const breadcrumbItems: { name: string; item: string }[] = [
-        { name: "Home", item: SITE_URL + "/" },
-      ];
-      const segments = cleanPath.split("/").filter(Boolean);
-      let accumulated = "";
-      for (const seg of segments) {
-        accumulated += "/" + seg;
-        const label = seg.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
-        breadcrumbItems.push({ name: label, item: SITE_URL + accumulated });
-      }
-      if (breadcrumbItems.length > 1) {
-        setJsonLd("seo-breadcrumb", {
-          "@context": "https://schema.org",
-          "@type": "BreadcrumbList",
-          itemListElement: breadcrumbItems.map((b, i) => ({
-            "@type": "ListItem",
-            position: i + 1,
-            name: b.name,
-            item: b.item,
-          })),
-        });
-      }
     };
 
-    apply(getSEOConfig(cleanPath));
-    if (cleanPath.startsWith("/blog/") && !cleanPath.startsWith("/blog/category/")) {
-      void import("../data/blogSeo").then(({ blogPostSEO }) => {
-        const blog = blogPostSEO(cleanPath);
-        if (blog) apply(blog);
-      });
-    }
+    void import("../data/seo-config").then(({ getSEOConfig, NOINDEX_PATHS }) => {
+      if (cancel) return;
+      apply(getSEOConfig(cleanPath), NOINDEX_PATHS);
+      if (cleanPath.startsWith("/blog/") && !cleanPath.startsWith("/blog/category/")) {
+        void import("../data/blogSeo").then(({ blogPostSEO }) => {
+          const blog = blogPostSEO(cleanPath);
+          if (blog && !cancel) apply(blog, NOINDEX_PATHS);
+        });
+      }
+    });
 
     return () => {
       cancel = true;

@@ -174,8 +174,8 @@ export function ASIAstronautMathematics() {
             This is a conceptual research synthesis, not an official single-equation standard from NASA or any agency.
           </p>
           <div className="mt-4 flex flex-wrap gap-2">
-            <Link href="/research/space-agi-math"><a className="orbit-chip">Space-AGI Mathematics</a></Link>
-            <Link href="/research/agi-asi-framework"><a className="orbit-chip">AGI/ASI Framework</a></Link>
+            <Link href="/research/space-agi-lab"><a className="orbit-chip">Space-AGI Lab</a></Link>
+            <Link href="/research/math-history"><a className="orbit-chip">Math history</a></Link>
             <Link href="/research/pmp-nmpc-autonomous-control"><a className="orbit-chip">PMP + NMPC Control</a></Link>
           </div>
         </div>

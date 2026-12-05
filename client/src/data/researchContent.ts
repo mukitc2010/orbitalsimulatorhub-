@@ -1,6 +1,6 @@
 /**
  * Research Content for PhD Students and Researchers
- * Auto-updated daily via n8n workflow
+ * Research copy used by the public research pages.
  * Provides valuable content for research papers and scientific work
  */
 

@@ -31,17 +31,11 @@ function buildDescription(excerpt = "", content = "") {
   return text.length > 320 ? `${text.slice(0, 317)}...` : text;
 }
 
-const blogPostsPath = path.join(__dirname, "../client/src/data/blogPosts.ts");
-const blogPostsContent = fs.readFileSync(blogPostsPath, "utf8");
-
-const postRegex = /{\s*slug:\s*"([^"]+)",\s*title:\s*"([^"]+)",\s*excerpt:\s*"([^"]+)",[\s\S]*?category:\s*"([^"]+)",\s*date:\s*"([^"]+)",[\s\S]*?tags:\s*\[([^\]]+)\],/g;
-
-const posts = JSON.parse(fs.readFileSync(path.join(__dirname, "../client/src/data/spaceNews.json"), "utf8").replace(/^\uFEFF/, ""));
-let match;
-while ((match = postRegex.exec(blogPostsContent)) !== null) {
-  const [, slug, title, excerpt, category, date, tagsStr] = match;
-  const tags = tagsStr.split(",").map((tag) => tag.trim().replace(/"/g, ""));
-  posts.push({ slug, title, excerpt, category, date, tags });
+const posts = JSON.parse(fs.readFileSync(path.join(__dirname, "../client/src/data/canonicalPosts.json"), "utf8"));
+const news = JSON.parse(fs.readFileSync(path.join(__dirname, "../client/src/data/spaceNews.json"), "utf8").replace(/^\uFEFF/, ""));
+const seen = new Set(posts.map((post) => post.slug));
+for (const post of news) {
+  if (!seen.has(post.slug)) posts.push(post);
 }
 
 posts.sort((a, b) => b.date.localeCompare(a.date));

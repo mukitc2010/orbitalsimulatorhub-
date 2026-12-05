@@ -47,33 +47,24 @@ const HowSolarSystemWorks = lazy(() => import("./pages/HowSolarSystemWorks").the
 const WhatIsMoon = lazy(() => import("./pages/WhatIsMoon").then((m) => ({ default: m.WhatIsMoon })));
 const Astrophysics = lazy(() => import("./pages/Astrophysics").then((m) => ({ default: m.Astrophysics })));
 const QuantumPhysics = lazy(() => import("./pages/QuantumPhysics").then((m) => ({ default: m.QuantumPhysics })));
-const QuantumPhysicsNASA = lazy(() => import("./pages/QuantumPhysicsNASA").then((m) => ({ default: m.QuantumPhysicsNASA })));
 const Aerodynamics = lazy(() => import("./pages/Aerodynamics").then((m) => ({ default: m.Aerodynamics })));
 const QuantumSpace = lazy(() => import("./pages/QuantumSpace").then((m) => ({ default: m.QuantumSpace })));
 const AIInAerospace = lazy(() => import("./pages/AIInAerospace").then((m) => ({ default: m.AIInAerospace })));
 const SpaceCareers = lazy(() => import("./pages/SpaceCareers").then((m) => ({ default: m.SpaceCareers })));
 const NASAStudyGuide = lazy(() => import("./pages/NASAStudyGuide").then((m) => ({ default: m.NASAStudyGuide })));
 const HowSatellitesWork = lazy(() => import("./pages/HowSatellitesWork").then((m) => ({ default: m.HowSatellitesWork })));
-const AstronomyForKids = lazy(() => import("./pages/AstronomyForKids").then((m) => ({ default: m.AstronomyForKids })));
-const NASAForStudents = lazy(() => import("./pages/NASAForStudents").then((m) => ({ default: m.NASAForStudents })));
 const SpaceNews = lazy(() => import("./pages/SpaceNews").then((m) => ({ default: m.SpaceNews })));
 const NASAForKids = lazy(() => import("./pages/NASAForKids").then((m) => ({ default: m.NASAForKids })));
 const SatelliteTutorial = lazy(() => import("./pages/SatelliteTutorial").then((m) => ({ default: m.SatelliteTutorial })));
 const SpaceQuiz = lazy(() => import("./pages/SpaceQuiz").then((m) => ({ default: m.SpaceQuiz })));
-const PlatformBlueprint = lazy(() => import("./pages/PlatformBlueprint").then((m) => ({ default: m.PlatformBlueprint })));
 const AstronautExplorer = lazy(() => import("./pages/AstronautExplorer").then((m) => ({ default: m.AstronautExplorer })));
 const AstronautProfile = lazy(() => import("./pages/AstronautProfile").then((m) => ({ default: m.AstronautProfile })));
 const PlanetHub = lazy(() => import("./pages/PlanetHub").then((m) => ({ default: m.PlanetHub })));
 const PlanetDetail = lazy(() => import("./pages/PlanetDetail").then((m) => ({ default: m.PlanetDetail })));
 const LunarGeology = lazy(() => import("./pages/LunarGeology").then((m) => ({ default: m.LunarGeology })));
 const NeuroSpaceResearch = lazy(() => import("./pages/NeuroSpaceResearch").then((m) => ({ default: m.NeuroSpaceResearch })));
-const SpaceAGIDoctrine = lazy(() => import("./pages/SpaceAGIDoctrine").then((m) => ({ default: m.SpaceAGIDoctrine })));
 const SpaceAGIEngineeringLab = lazy(() => import("./pages/SpaceAGIEngineeringLab").then((m) => ({ default: m.SpaceAGIEngineeringLab })));
-const SpaceAGIRoadmap = lazy(() => import("./pages/SpaceAGIRoadmap").then((m) => ({ default: m.SpaceAGIRoadmap })));
-const SpaceAGIMathematics = lazy(() => import("./pages/SpaceAGIMathematics").then((m) => ({ default: m.SpaceAGIMathematics })));
 const MathHistory = lazy(() => import("./pages/MathHistory").then((m) => ({ default: m.MathHistory })));
-const SpaceAGIExplanation = lazy(() => import("./pages/SpaceAGIExplanation").then((m) => ({ default: m.SpaceAGIExplanation })));
-const AGIASIFramework = lazy(() => import("./pages/AGIASIFramework").then((m) => ({ default: m.AGIASIFramework })));
 const PMPNMPCControlFramework = lazy(() => import("./pages/PMPNMPCControlFramework").then((m) => ({ default: m.PMPNMPCControlFramework })));
 const ASIAstronautMathematics = lazy(() => import("./pages/ASIAstronautMathematics").then((m) => ({ default: m.ASIAstronautMathematics })));
 const SpaceAGISwarmSimulator = lazy(() => import("./pages/SpaceAGISwarmSimulator").then((m) => ({ default: m.SpaceAGISwarmSimulator })));
@@ -81,12 +72,8 @@ const AIAstronautRobotSimulator = lazy(() => import("./pages/AIAstronautRobotSim
 const SpacecraftOperations = lazy(() => import("./pages/SpacecraftOperations").then((m) => ({ default: m.SpacecraftOperations })));
 const EulerOrbitalLab = lazy(() => import("./pages/EulerOrbitalLab").then((m) => ({ default: m.EulerOrbitalLab })));
 const QuantumSpaceAGISimulator = lazy(() => import("./pages/QuantumSpaceAGISimulator").then((m) => ({ default: m.QuantumSpaceAGISimulator })));
-const QuantumSpaceAGILab = lazy(() => import("./pages/QuantumSpaceAGILab").then((m) => ({ default: m.QuantumSpaceAGILab })));
-const QuantumSpaceAGIScenario = lazy(() => import("./pages/QuantumSpaceAGIScenario").then((m) => ({ default: m.QuantumSpaceAGIScenario })));
-const QuantumSpaceAGICompare = lazy(() => import("./pages/QuantumSpaceAGICompare").then((m) => ({ default: m.QuantumSpaceAGICompare })));
 const FutureSpaceCivilization = lazy(() => import("./pages/FutureSpaceCivilization").then((m) => ({ default: m.FutureSpaceCivilization })));
 const Next100Years = lazy(() => import("./pages/Next100Years").then((m) => ({ default: m.Next100Years })));
-const MarketingAIAgent = lazy(() => import("./pages/MarketingAIAgent").then((m) => ({ default: m.MarketingAIAgent })));
 const Welcome = lazy(() => import("./pages/Welcome").then((m) => ({ default: m.Welcome })));
 const PrivacyPolicy = lazy(() => import("./pages/PrivacyPolicy").then((m) => ({ default: m.PrivacyPolicy })));
 const Account = lazy(() => import("./pages/Account").then((m) => ({ default: m.Account })));
@@ -125,11 +112,7 @@ function App() {
           <Route path="/simulator/ai-astronaut-robot" component={AIAstronautRobotSimulator} />
           <Route path="/simulator/spacecraft" component={SpacecraftOperations} />
           <Route path="/simulator/euler-lab" component={EulerOrbitalLab} />
-          <Route path="/quantum-space-agi" component={QuantumSpaceAGILab} />
-          <Route path="/quantum-space-agi/scenario" component={QuantumSpaceAGIScenario} />
           <Route path="/quantum-space-agi/sim" component={QuantumSpaceAGISimulator} />
-          <Route path="/quantum-space-agi/compare" component={QuantumSpaceAGICompare} />
-          <Route path="/simulator/quantum-space-agi" component={QuantumSpaceAGISimulator} />
           <Route path="/learn/newton" component={LearnNewton} />
           <Route path="/learn/formulas" component={NewtonFormulas} />
           <Route path="/guide" component={KidsGuide} />
@@ -139,16 +122,10 @@ function App() {
           <Route path="/research/neuro-space" component={NeuroSpaceResearch} />
           <Route path="/research/future-civilization" component={FutureSpaceCivilization} />
           <Route path="/research/next-100-years" component={Next100Years} />
-          <Route path="/research/space-agi-doctrine" component={SpaceAGIDoctrine} />
           <Route path="/research/space-agi-lab" component={SpaceAGIEngineeringLab} />
-          <Route path="/research/space-agi-roadmap" component={SpaceAGIRoadmap} />
-          <Route path="/research/space-agi-math" component={SpaceAGIMathematics} />
           <Route path="/research/math-history" component={MathHistory} />
-          <Route path="/research/space-agi-explanation" component={SpaceAGIExplanation} />
-          <Route path="/research/agi-asi-framework" component={AGIASIFramework} />
           <Route path="/research/pmp-nmpc-autonomous-control" component={PMPNMPCControlFramework} />
           <Route path="/research/asi-astronaut-mathematics" component={ASIAstronautMathematics} />
-          <Route path="/marketing-ai-agent" component={MarketingAIAgent} />
           <Route path="/welcome" component={Welcome} />
           <Route path="/privacy-policy" component={PrivacyPolicy} />
           <Route path="/account" component={Account} />
@@ -183,7 +160,6 @@ function App() {
           <Route path="/learn/lunar-geology" component={LunarGeology} />
           <Route path="/learn/astrophysics" component={Astrophysics} />
           <Route path="/learn/quantum-physics" component={QuantumPhysics} />
-          <Route path="/learn/quantum-physics-nasa" component={QuantumPhysicsNASA} />
           <Route path="/learn/aerodynamics" component={Aerodynamics} />
           <Route path="/learn/quantum-space" component={QuantumSpace} />
           <Route path="/ai-in-aerospace" component={AIInAerospace} />
@@ -191,13 +167,10 @@ function App() {
           <Route path="/careers" component={SpaceCareers} />
           <Route path="/learn/nasa-study-guide" component={NASAStudyGuide} />
           <Route path="/learn/how-satellites-work" component={HowSatellitesWork} />
-          <Route path="/learn/astronomy-for-kids" component={AstronomyForKids} />
-          <Route path="/learn/nasa-for-students" component={NASAForStudents} />
           <Route path="/space-news" component={SpaceNews} />
           <Route path="/learn/nasa-for-kids" component={NASAForKids} />
           <Route path="/learn/satellite-tutorial" component={SatelliteTutorial} />
           <Route path="/space-quiz" component={SpaceQuiz} />
-          <Route path="/platform-blueprint" component={PlatformBlueprint} />
           <Route path="/astronauts" component={AstronautExplorer} />
           <Route path="/astronauts/:slug" component={AstronautProfile} />
           <Route path="/planets" component={PlanetHub} />

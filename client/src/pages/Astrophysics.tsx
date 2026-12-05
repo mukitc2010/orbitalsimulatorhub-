@@ -66,6 +66,56 @@ export function Astrophysics() {
                 <p className="text-xs text-slate-600">How energy moves through star (radiation/convection)</p>
               </div>
             </div>
+          <div className="bg-blue-50 rounded-lg p-4 border border-blue-200 mt-4">
+            <h3 className="font-bold text-slate-800 mb-2">Stellar life cycle and mass-luminosity</h3>
+            <ul className="space-y-2 text-slate-700 text-sm mb-3">
+              <li><strong>Balance:</strong> Gravity pulls inward and fusion pressure pushes outward.</li>
+              <li><strong>Life cycle:</strong> Nebula → protostar → main sequence → red giant → white dwarf, neutron star, or black hole.</li>
+              <li><strong>Our Sun:</strong> A medium-sized star, about 4.6 billion years old, with a main-sequence life of about 10 billion years.</li>
+            </ul>
+            <p className="font-mono text-sm bg-white p-2 rounded mb-2">L ∝ M^3.5</p>
+            <p className="text-sm text-slate-700">
+              For many main-sequence stars, luminosity rises steeply with mass. A star twice as massive is roughly 11 times brighter.
+            </p>
+          </div>
+          </div>
+        </div>
+
+        <div>
+          <h2 className="text-2xl font-bold text-slate-800 mb-4">🌌 Galaxies: Cities of Stars</h2>
+          <div className="grid md:grid-cols-2 gap-4">
+            <div className="bg-slate-50 rounded-lg p-4">
+              <h3 className="font-bold text-slate-800 mb-2">Types of galaxies</h3>
+              <ul className="text-sm text-slate-700 space-y-1">
+                <li>• <strong>Spiral:</strong> A rotating disk with arms, like the Milky Way</li>
+                <li>• <strong>Elliptical:</strong> Round or oval, dominated by older stars</li>
+                <li>• <strong>Irregular:</strong> No defined shape</li>
+              </ul>
+            </div>
+            <div className="bg-slate-50 rounded-lg p-4">
+              <h3 className="font-bold text-slate-800 mb-2">Milky Way</h3>
+              <ul className="text-sm text-slate-700 space-y-1">
+                <li>• <strong>Stars:</strong> on the order of 100–400 billion</li>
+                <li>• <strong>Diameter:</strong> about 100,000 light-years</li>
+                <li>• <strong>Our position:</strong> about 27,000 light-years from the center</li>
+                <li>• <strong>Rotation:</strong> one trip around the galaxy takes about 225 million years</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h2 className="text-2xl font-bold text-slate-800 mb-4">📏 Cosmic Distances</h2>
+          <div className="space-y-3">
+            <div className="bg-blue-50 rounded-lg p-4 border border-blue-200">
+              <h3 className="font-bold text-slate-800 mb-2">Light-year</h3>
+              <p className="text-sm text-slate-700 mb-2">The distance light travels in one year is 9.46 × 10¹² km.</p>
+              <p className="font-mono text-xs bg-white p-2 rounded">1 ly = c × 1 year = 9.46 × 10¹² km</p>
+            </div>
+            <div className="bg-green-50 rounded-lg p-4 border border-green-200">
+              <h3 className="font-bold text-slate-800 mb-2">Parsec</h3>
+              <p className="text-sm text-slate-700 mb-2">1 parsec = 3.26 light-years = 3.09 × 10¹³ km. Proxima Centauri is 1.30 parsecs, or 4.24 light-years, away.</p>
+            </div>
           </div>
         </div>
 
@@ -238,7 +288,7 @@ export function Astrophysics() {
           <div className="space-y-3">
             <div className="bg-slate-50 rounded-lg p-4">
               <h3 className="font-bold text-slate-800 mb-1">James Webb Space Telescope (JWST)</h3>
-              <p className="text-sm text-slate-700">Infrared telescope studying first stars, galaxies, exoplanets. Launched 2021.</p>
+              <p className="text-sm text-slate-700">Infrared telescope at the Sun-Earth L2 point, about 1.5 million km from Earth. It studies the first galaxies and exoplanet atmospheres. Launched in 2021.</p>
             </div>
             <div className="bg-slate-50 rounded-lg p-4">
               <h3 className="font-bold text-slate-800 mb-1">Hubble Space Telescope</h3>

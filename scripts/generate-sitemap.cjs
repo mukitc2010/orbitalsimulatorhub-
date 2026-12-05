@@ -4,22 +4,17 @@ const path = require("path");
 const SITE = "https://www.orbitalsimulatorhub.com";
 const TODAY = new Date().toISOString().split("T")[0];
 
-// Extract slugs and dates from blogPosts.ts
-const blogSrc = fs.readFileSync(
-  path.join(__dirname, "..", "client", "src", "data", "blogPosts.ts"),
-  "utf-8"
+// Canonical posts, plus the daily news file the news agent rewrites.
+const posts = JSON.parse(
+  fs.readFileSync(path.join(__dirname, "..", "client", "src", "data", "canonicalPosts.json"), "utf8")
+).map((post) => ({ slug: post.slug, date: post.date || TODAY }));
+const newsPosts = JSON.parse(
+  fs.readFileSync(path.join(__dirname, "..", "client", "src", "data", "spaceNews.json"), "utf8").replace(/^\uFEFF/, "")
 );
-
-const posts = [];
-const slugRe = /slug:\s*"([^"]+)"/g;
-const dateRe = /date:\s*"([^"]+)"/g;
-let m;
-const slugs = [];
-const dates = [];
-while ((m = slugRe.exec(blogSrc)) !== null) slugs.push(m[1]);
-while ((m = dateRe.exec(blogSrc)) !== null) dates.push(m[1]);
-for (let i = 0; i < slugs.length; i++) {
-  posts.push({ slug: slugs[i], date: dates[i] || TODAY });
+for (const post of newsPosts) {
+  if (!posts.some((item) => item.slug === post.slug)) {
+    posts.push({ slug: post.slug, date: post.date || TODAY });
+  }
 }
 
 // Static pages with priority and changefreq
@@ -42,19 +37,13 @@ const staticPages = [
   // Research
   { loc: "/research", priority: "0.85", changefreq: "monthly" },
   { loc: "/research/space-agi-lab", priority: "0.85", changefreq: "monthly" },
-  { loc: "/research/space-agi-roadmap", priority: "0.8", changefreq: "monthly" },
-  { loc: "/research/space-agi-math", priority: "0.8", changefreq: "monthly" },
-  { loc: "/research/space-agi-explanation", priority: "0.8", changefreq: "monthly" },
-  { loc: "/research/space-agi-doctrine", priority: "0.8", changefreq: "monthly" },
+  { loc: "/research/math-history", priority: "0.8", changefreq: "monthly" },
   { loc: "/research/neuro-space", priority: "0.8", changefreq: "monthly" },
   { loc: "/research/future-civilization", priority: "0.85", changefreq: "monthly" },
   { loc: "/research/next-100-years", priority: "0.85", changefreq: "monthly" },
 
   // Simulators
-  { loc: "/quantum-space-agi", priority: "0.85", changefreq: "monthly" },
-  { loc: "/quantum-space-agi/scenario", priority: "0.75", changefreq: "monthly" },
   { loc: "/quantum-space-agi/sim", priority: "0.8", changefreq: "monthly" },
-  { loc: "/simulator/quantum-space-agi", priority: "0.8", changefreq: "monthly" },
 
   // Learn
   { loc: "/learn/orbital-mechanics", priority: "0.9", changefreq: "monthly" },
@@ -64,8 +53,6 @@ const staticPages = [
   { loc: "/learn/nasa-study-guide", priority: "0.8", changefreq: "monthly" },
   { loc: "/learn/satellite-tutorial", priority: "0.8", changefreq: "monthly" },
   { loc: "/learn/nasa-for-kids", priority: "0.85", changefreq: "monthly" },
-  { loc: "/learn/astronomy-for-kids", priority: "0.8", changefreq: "monthly" },
-  { loc: "/learn/nasa-for-students", priority: "0.8", changefreq: "monthly" },
   { loc: "/learn/what-is-moon", priority: "0.75", changefreq: "monthly" },
   { loc: "/learn/how-solar-system-works", priority: "0.8", changefreq: "monthly" },
   { loc: "/learn/how-gps-works", priority: "0.85", changefreq: "monthly" },
@@ -76,7 +63,6 @@ const staticPages = [
   { loc: "/learn/how-mars-rovers-work", priority: "0.85", changefreq: "monthly" },
   { loc: "/learn/astrophysics", priority: "0.75", changefreq: "monthly" },
   { loc: "/learn/quantum-physics", priority: "0.75", changefreq: "monthly" },
-  { loc: "/learn/quantum-physics-nasa", priority: "0.7", changefreq: "monthly" },
   { loc: "/learn/aerodynamics", priority: "0.75", changefreq: "monthly" },
   { loc: "/learn/quantum-space", priority: "0.7", changefreq: "monthly" },
   { loc: "/learn/experiments", priority: "0.7", changefreq: "monthly" },

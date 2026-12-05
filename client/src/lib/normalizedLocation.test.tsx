@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import { afterEach, expect, it } from "vitest";
-import { cleanup, render, screen } from "@testing-library/react";
+import { cleanup, render, screen, waitFor } from "@testing-library/react";
 import "@testing-library/jest-dom/vitest";
 import { Route, Router, Switch } from "wouter";
 import { SEOHead } from "../components/SEOHead";
@@ -27,23 +27,27 @@ function Probe() {
   );
 }
 
-it("matches sitemap routes with and without a trailing slash", () => {
+it("matches sitemap routes with and without a trailing slash", async () => {
   window.history.pushState({}, "", "/astronauts/neil-armstrong/");
   render(<Probe />);
   expect(screen.getByText("astro:neil-armstrong")).toBeInTheDocument();
   expect(screen.queryByText("missing")).not.toBeInTheDocument();
   expect(document.body.textContent).not.toContain("Page not found");
+  await waitFor(() => {
+    expect(document.title).toBe(getSEOConfig("/astronauts/neil-armstrong")?.title);
+  });
   const robots = document.querySelector('meta[name="robots"]')?.getAttribute("content") ?? "";
   expect(robots).not.toContain("noindex");
-  expect(document.title).toBe(getSEOConfig("/astronauts/neil-armstrong")?.title);
   expect(document.title).not.toContain("Free 3D Orbit Simulator");
 });
 
-it("resolves /blog/ to the blog index entry", () => {
+it("resolves /blog/ to the blog index entry", async () => {
   window.history.pushState({}, "", "/blog/");
   render(<Probe />);
   expect(screen.getByText("blog-index")).toBeInTheDocument();
-  expect(document.title).toBe(getSEOConfig("/blog")?.title);
+  await waitFor(() => {
+    expect(document.title).toBe(getSEOConfig("/blog")?.title);
+  });
   expect(document.querySelector('link[rel="canonical"]')?.getAttribute("href")).toBe(
     "https://www.orbitalsimulatorhub.com/blog",
   );

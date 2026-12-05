@@ -15,7 +15,7 @@ export function SpaceShop() {
     <div className="max-w-4xl mx-auto">
       <h1 className="headline mb-2">Space Shop</h1>
       <p className="text-[var(--text-secondary)] mb-6">
-        Verified Amazon products: space books, NASA t-shirts, toys, and accessories. Purchases support OrbitalSimulatorHub at no extra cost to you.
+        Affiliate disclosure: these are Amazon affiliate links. A purchase supports Orbital Simulator Hub at no extra cost to you.
       </p>
 
       <div className="space-y-8">

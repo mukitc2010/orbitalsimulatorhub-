@@ -2,10 +2,10 @@
 
 ID: `community`. Group: product.
 
-Owns the member app in `community/`: pages, chat UI, auth callback, and Supabase schema. A member sees only the rows the row-level security policy allows. The anon key may ship to the browser. The service-role key must not.
+Owns the Supabase schema that the community hub will use when it is rebuilt inside the main site. There is no separate community app on this branch, and the public footer does not link to a localhost community server.
 
-Owns `community/app/**`, `community/components/**`, `community/lib/**`, `community/supabase/**`, and `community/middleware.ts`.
+Owns `supabase/migrations/**`.
 
-Does not change the public marketing site to finish a community screen. Does not disable RLS to make a query return rows.
+Does not change the public marketing site to finish a community screen. Does not disable RLS to make a query return rows. Does not run `005_drop_main_site_tables.sql` against production.
 
-Check: `npm run build --prefix community`. Walk the changed flow: sign-in, the screen that reads the new data, and one screen that must not show another member's private row.
+Check: `npm run test:run`.

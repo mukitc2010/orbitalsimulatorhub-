@@ -2,10 +2,10 @@ import { useState } from "react";
 import { Link } from "wouter";
 
 const LAB_QUICK_START = [
-  { href: "/research/space-agi-explanation", icon: "📖", title: "Explanation", desc: "Math Explained tab — plain English, examples for teens & college" },
-  { href: "/research/space-agi-math", icon: "📐", title: "Learn the Math (Full)", desc: "Optimal control, MPC, LQR, Pontryagin — graduate level" },
-  { href: "/simulator", icon: "🛰", title: "Orbit & Swarm Simulators", desc: "3D orbits, swarm AI collision avoidance" },
-  { href: "/calculators", icon: "🧮", title: "Use Calculators", desc: "Hohmann, collision P, Mars delay" },
+  { href: "/research/math-history", icon: "📖", title: "Math history", desc: "From ancient tables to Euler, LQR, and the Riccati gain" },
+  { href: "/formulas-library", icon: "📐", title: "Formula library", desc: "Vis-viva, period, escape velocity, and the rocket equation" },
+  { href: "/simulator", icon: "🛰", title: "Orbit and swarm simulators", desc: "3D orbits and swarm collision avoidance" },
+  { href: "/calculators", icon: "🧮", title: "Calculators", desc: "Hohmann, collision probability, Mars delay" },
 ];
 
 function MarsDelayWidget() {
@@ -29,7 +29,7 @@ const LAB_EXPERIMENTS = [
   { href: "/calculators", label: "Mars Delay Simulator", desc: "τ = d/c — see one-way light-time" },
   { href: "/calculators", label: "Collision Probability", desc: "P_c from miss distance + uncertainty" },
   { href: "/calculators", label: "Hohmann Transfer", desc: "Δv₁, Δv₂ for orbit changes" },
-  { href: "/research/space-agi-doctrine", label: "Delayed MDP", desc: "Predictive vs naive policy" },
+  { href: "/research/math-history", label: "Riccati gain", desc: "A checked classroom LQR example" },
   { href: "/simulator", label: "Orbit Propagation", desc: "Add LEO/MEO/GEO, watch evolution" },
 ];
 
@@ -100,7 +100,7 @@ export function SpaceAGIEngineeringLab() {
         </div>
         <div className="mt-4 p-3 rounded-lg" style={{ background: "var(--bg-surface)", borderLeft: "4px solid var(--accent-cyan)" }}>
           <p className="text-xs font-bold uppercase mb-1" style={{ color: "var(--accent-cyan)" }}>Real-world</p>
-          <p className="text-sm" style={{ color: "var(--text-secondary)" }}>Curiosity & Perseverance use autonomous navigation for terrain analysis. Starlink uses AI for collision avoidance. See <Link href="/research/space-agi-roadmap"><a className="text-[var(--accent-cyan)] hover:underline">Roadmap Phase 1</a></Link>.</p>
+          <p className="text-sm" style={{ color: "var(--text-secondary)" }}>Curiosity and Perseverance use onboard navigation for terrain. Starlink satellites maneuver to reduce collision risk. Try the <Link href="/simulator/swarm"><a className="text-[var(--accent-cyan)] hover:underline">swarm simulator</a></Link>.</p>
         </div>
       </section>
 
@@ -120,7 +120,7 @@ export function SpaceAGIEngineeringLab() {
           <p>π*(s) = argmax<sub>a</sub> E[R + γV]</p>
         </div>
         <p className="text-sm mb-4" style={{ color: "var(--text-secondary)" }}>
-          Predictive AI beats naive control when delay τ increases. See <Link href="/research/space-agi-doctrine"><a className="text-[var(--accent-cyan)] hover:underline">Space-AGI Doctrine</a></Link> for delay vs performance graphs.
+          A longer light-time means more of the decision has to be made onboard. The delay above is d/c for the distance you set.
         </p>
         <Link href="/calculators">
           <a className="inline-flex items-center gap-2 px-3 py-2 rounded-lg text-sm font-medium" style={{ background: "var(--accent-pink)", color: "#0f172a" }}>
@@ -152,7 +152,7 @@ export function SpaceAGIEngineeringLab() {
           </div>
         </div>
         <div className="mt-4 flex flex-wrap gap-2">
-          <Link href="/research/space-agi-math"><a className="px-3 py-1.5 rounded-lg text-sm font-medium" style={{ background: "var(--accent-gold)", color: "#0f172a" }}>Space-AGI Mathematics →</a></Link>
+          <Link href="/research/math-history"><a className="px-3 py-1.5 rounded-lg text-sm font-medium" style={{ background: "var(--accent-gold)", color: "#0f172a" }}>Math history →</a></Link>
           <Link href="/formulas-library"><a className="px-3 py-1.5 rounded-lg text-sm font-medium" style={{ background: "var(--accent-gold)", color: "#0f172a" }}>Formulas Library →</a></Link>
           <Link href="/calculators"><a className="px-3 py-1.5 rounded-lg text-sm font-medium" style={{ background: "var(--accent-gold)", color: "#0f172a" }}>Calculators →</a></Link>
           <Link href="/simulator"><a className="px-3 py-1.5 rounded-lg text-sm font-medium border-2" style={{ borderColor: "var(--accent-gold)", color: "var(--text-primary)" }}>3D Simulator →</a></Link>
@@ -182,8 +182,8 @@ export function SpaceAGIEngineeringLab() {
             </div>
           ))}
         </div>
-        <Link href="/research/space-agi-roadmap">
-          <a className="text-sm font-medium" style={{ color: "var(--accent-cyan)" }}>View Space-AGI Roadmap →</a>
+        <Link href="/research/next-100-years">
+          <a className="text-sm font-medium" style={{ color: "var(--accent-cyan)" }}>Next 100 years →</a>
         </Link>
       </section>
 
@@ -217,9 +217,9 @@ export function SpaceAGIEngineeringLab() {
               All Calculators →
             </a>
           </Link>
-          <Link href="/research/space-agi-doctrine">
+          <Link href="/research/neuro-space">
             <a className="px-5 py-2.5 rounded-xl font-medium border-2" style={{ borderColor: "var(--accent-cyan)", color: "var(--text-primary)" }}>
-              Space-AGI Doctrine →
+              Light-time and autonomy →
             </a>
           </Link>
         </div>
@@ -234,21 +234,20 @@ export function SpaceAGIEngineeringLab() {
           </p>
           <ul className="space-y-2 text-sm" style={{ color: "var(--text-secondary)" }}>
             <li><Link href="/learn/aerospace"><a className="text-[var(--accent-cyan)] hover:underline">Aerospace reference</a></Link> — equations, models</li>
-            <li><Link href="/research/space-agi-doctrine"><a className="text-[var(--accent-cyan)] hover:underline">Space-AGI Doctrine</a></Link> — delayed MDP, belief, energy, discovery</li>
+            <li><Link href="/research/neuro-space"><a className="text-[var(--accent-cyan)] hover:underline">Light-time and autonomy</a></Link> — why deep-space craft cannot wait for Earth</li>
             <li><Link href="/formulas-library"><a className="text-[var(--accent-cyan)] hover:underline">Formulas library</a></Link> — orbital mechanics</li>
-            <li><Link href="/research/neuro-space"><a className="text-[var(--accent-cyan)] hover:underline">Neuro-Space</a></Link> — relativistic aerospace</li>
-            <li><Link href="/research/space-agi-roadmap"><a className="text-[var(--accent-cyan)] hover:underline">Space-AGI Roadmap</a></Link> — 2025–2060+ vision</li>
-            <li><Link href="/research/space-agi-math"><a className="text-[var(--accent-cyan)] hover:underline">Space-AGI Mathematics</a></Link> — optimal control, MPC, LQR, Space-AGI framework</li>
+            <li><Link href="/research/math-history"><a className="text-[var(--accent-cyan)] hover:underline">Math history</a></Link> — Euler, LQR, and the Riccati gain</li>
+            <li><Link href="/research/next-100-years"><a className="text-[var(--accent-cyan)] hover:underline">Next 100 years</a></Link> — a longer look at exploration plans</li>
           </ul>
         </section>
       )}
 
       <div className="flex flex-wrap gap-3 items-center">
-        <Link href="/research/space-agi-roadmap">
-          <a className="px-4 py-2 rounded-lg font-medium" style={{ background: "var(--accent-cyan)", color: "#0f172a" }}>Space-AGI Roadmap →</a>
+        <Link href="/simulator">
+          <a className="px-4 py-2 rounded-lg font-medium" style={{ background: "var(--accent-cyan)", color: "#0f172a" }}>Open the simulator →</a>
         </Link>
-        <Link href="/research/space-agi-doctrine">
-          <a className="px-4 py-2 rounded-lg font-medium border-2" style={{ borderColor: "var(--accent-cyan)", color: "var(--text-primary)" }}>Space-AGI Doctrine</a>
+        <Link href="/research/math-history">
+          <a className="px-4 py-2 rounded-lg font-medium border-2" style={{ borderColor: "var(--accent-cyan)", color: "var(--text-primary)" }}>Math history</a>
         </Link>
         <Link href="/astrobot">
           <a className="px-4 py-2 rounded-lg font-medium border-2" style={{ borderColor: "var(--accent-gold)", color: "var(--text-primary)" }}>🤖 Ask AstroBot</a>

@@ -3,7 +3,7 @@
  * Research Content Agent — NASA-style scientific content generator
  *
  * Generates:
- *   1. One blog post → appended to client/src/data/blogPosts.ts
+ *   1. One blog post → appended to client/src/data/canonicalPosts.json
  *   2. Daily content JSON → community/data/daily-content.json
  *   3. Regenerates RSS feed
  *
@@ -16,6 +16,7 @@
  * closed when the provider is unavailable, preventing uncited content updates.
  */
 
+import { spawnSync } from 'node:child_process';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -23,11 +24,10 @@ import { execSync } from 'child_process';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, '..');
-const BLOG_FILE = path.join(ROOT, 'client/src/data/blogPosts.ts');
+const BLOG_FILE = path.join(ROOT, 'client/src/data/canonicalPosts.json');
+const NEWS_FILE = path.join(ROOT, 'client/src/data/spaceNews.json');
 const DAILY_JSON = path.join(ROOT, 'community/data/daily-content.json');
 const TOPICS_FILE = path.join(ROOT, 'scripts/content-topics.json');
-const AFFILIATE_BOOKS = path.join(ROOT, 'scripts/affiliate-books.json');
-
 const AI_PROVIDER = process.env.AI_PROVIDER || 'anthropic';
 const OLLAMA_URL = process.env.OLLAMA_URL || 'http://localhost:11434';
 const OLLAMA_MODEL = process.env.OLLAMA_MODEL || 'llama3';
@@ -43,6 +43,20 @@ const FORCE_CATEGORY = args.find((_, i, a) => a[i - 1] === '--category') || null
 
 function slugify(text) {
   return text.toLowerCase().replace(/[^\w\s-]/g, '').replace(/\s+/g, '-').replace(/-+/g, '-').trim();
+}
+
+function topicKey(slug) {
+  return slug.replace(/-\d{8}$/, '');
+}
+
+function loadPosts() {
+  const posts = JSON.parse(fs.readFileSync(BLOG_FILE, 'utf8'));
+  const news = JSON.parse(fs.readFileSync(NEWS_FILE, 'utf8').replace(/^\uFEFF/, ''));
+  return [...news, ...posts];
+}
+
+function existingTopicKeys() {
+  return new Set(loadPosts().map((post) => topicKey(post.slug)));
 }
 
 function today() {
@@ -142,24 +156,13 @@ function hasRequiredScientificSections(content) {
   return requiredHeadings.every((heading) => content.includes(heading)) && primarySource.test(content);
 }
 
-function getAffiliateBooksForCategory(categoryId) {
-  if (!fs.existsSync(AFFILIATE_BOOKS)) return [];
-  const data = JSON.parse(fs.readFileSync(AFFILIATE_BOOKS, 'utf8'));
-  const tag = data.tag || 'hubdepot-20';
-  const books = data.categories?.[categoryId] || data.fallback || [];
-  return books.slice(0, 4).map((b) => ({ ...b, tag }));
-}
-
-function appendAffiliateSection(content, categoryId) {
-  const books = getAffiliateBooksForCategory(categoryId);
-  if (books.length === 0) return content;
-  const tag = books[0]?.tag || 'hubdepot-20';
-  const lines = books.map((b) => `- [${b.name}](https://www.amazon.com/dp/${b.asin}?tag=${tag})`);
-  return content.trimEnd() + `\n\n**Recommended Reading & Products**\n\n${lines.join('\n')}\n\nExplore more in our [Space Shop](/space-shop) — NASA t-shirts, LEGO sets, and verified Amazon products.\n`;
-}
-
 async function generateBlogPost(cat) {
-  const topic = pickRandom(cat.topics);
+  const taken = existingTopicKeys();
+  const fresh = cat.topics.filter((topic) => !taken.has(topicKey(slugify(topic))));
+  if (fresh.length === 0) {
+    throw new Error(`Every topic in ${cat.id} already has a canonical post. Refusing to add a dated duplicate.`);
+  }
+  const topic = pickRandom(fresh);
   const title = topic;
   const slug = slugify(title) + '-' + today().replace(/-/g, '');
   const prompt = topicsData.blog_prompt.replace('{topic}', topic);
@@ -167,7 +170,6 @@ async function generateBlogPost(cat) {
   if (!hasRequiredScientificSections(content)) {
     throw new Error('Generated article did not meet required NASA-style evidence and citation standards');
   }
-  content = appendAffiliateSection(content, cat.id);
   const excerpt = `Learn about ${title.toLowerCase()} — covering the science, real-world applications, and how it connects to space exploration.`;
 
   return {
@@ -183,22 +185,13 @@ async function generateBlogPost(cat) {
 }
 
 function appendBlogPost(post) {
-  let src = fs.readFileSync(BLOG_FILE, 'utf8');
-  const entry = `  {
-    slug: "${post.slug}",
-    title: "${post.title.replace(/"/g, '\\"')}",
-    excerpt: "${post.excerpt.replace(/"/g, '\\"')}",
-    content: \`${post.content.replace(/`/g, '\\`').replace(/\$\{/g, '\\${')}\`,
-    category: "${post.category}",
-    date: "${post.date}",
-    tags: [${post.tags.map(t => `"${t}"`).join(', ')}],
-    seoKeywords: "${post.seoKeywords}",
-  },`;
-
-  const idx = src.lastIndexOf('];');
-  if (idx === -1) throw new Error('Cannot find end of BLOG_POSTS array');
-  src = src.slice(0, idx) + entry + '\n' + src.slice(idx);
-  fs.writeFileSync(BLOG_FILE, src, 'utf8');
+  const posts = JSON.parse(fs.readFileSync(BLOG_FILE, 'utf8'));
+  if (posts.some((item) => topicKey(item.slug) === topicKey(post.slug))) {
+    throw new Error(`Topic already exists for ${post.slug}. Refusing to add a dated duplicate.`);
+  }
+  posts.push(post);
+  fs.writeFileSync(BLOG_FILE, `${JSON.stringify(posts, null, 2)}\n`);
+  spawnSync(process.execPath, [path.join(ROOT, 'scripts/split-blog-bodies.mjs')], { stdio: 'inherit' });
 }
 
 // ─── Generate daily content JSON ───────────────────────
@@ -221,13 +214,13 @@ async function generateDailyContent(blogPost) {
   const didYouKnow = await aiGenerate(topicsData.fact_prompt);
 
   // Read existing blog posts for latest_posts
-  const blogSrc = fs.readFileSync(BLOG_FILE, 'utf8');
-  const postRegex = /slug:\s*"([^"]+)",\s*title:\s*"([^"]+)",\s*excerpt:\s*"([^"]+)",[\s\S]*?category:\s*"([^"]+)",\s*date:\s*"([^"]+)"/g;
-  const allPosts = [];
-  let m;
-  while ((m = postRegex.exec(blogSrc)) !== null) {
-    allPosts.push({ slug: m[1], title: m[2], excerpt: m[3], category: m[4], date: m[5] });
-  }
+  const allPosts = loadPosts().map((post) => ({
+    slug: post.slug,
+    title: post.title,
+    excerpt: post.excerpt,
+    category: post.category,
+    date: post.date,
+  }));
   allPosts.sort((a, b) => b.date.localeCompare(a.date));
   const latestPosts = allPosts.slice(0, 3);
 
@@ -280,7 +273,7 @@ async function main() {
 
   if (!DRY_RUN) {
     appendBlogPost(blogPost);
-    console.log('   ✅ Blog post appended to blogPosts.ts');
+    console.log('   ✅ Blog post appended to canonicalPosts.json');
   } else {
     console.log('   (dry run — not written)');
   }

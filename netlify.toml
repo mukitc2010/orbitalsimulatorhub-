@@ -78,6 +78,149 @@
   to = "/compare/orbits/"
   status = 301
 
+# Page consolidation. Specific rules stay above the SPA catch-all.
+# Both slash forms. No force: these paths are not files in the publish directory.
+
+[[redirects]]
+  from = "/learn/quantum-physics-nasa"
+  to = "/learn/quantum-physics/"
+  status = 301
+
+[[redirects]]
+  from = "/learn/quantum-physics-nasa/"
+  to = "/learn/quantum-physics/"
+  status = 301
+
+[[redirects]]
+  from = "/learn/astronomy-for-kids"
+  to = "/learn/nasa-for-kids/"
+  status = 301
+
+[[redirects]]
+  from = "/learn/astronomy-for-kids/"
+  to = "/learn/nasa-for-kids/"
+  status = 301
+
+[[redirects]]
+  from = "/learn/nasa-for-students"
+  to = "/learn/nasa-for-kids/"
+  status = 301
+
+[[redirects]]
+  from = "/learn/nasa-for-students/"
+  to = "/learn/nasa-for-kids/"
+  status = 301
+
+[[redirects]]
+  from = "/simulator/quantum-space-agi"
+  to = "/quantum-space-agi/sim/"
+  status = 301
+
+[[redirects]]
+  from = "/simulator/quantum-space-agi/"
+  to = "/quantum-space-agi/sim/"
+  status = 301
+
+[[redirects]]
+  from = "/quantum-space-agi"
+  to = "/research/space-agi-lab/"
+  status = 301
+
+[[redirects]]
+  from = "/quantum-space-agi/"
+  to = "/research/space-agi-lab/"
+  status = 301
+
+[[redirects]]
+  from = "/quantum-space-agi/scenario"
+  to = "/research/space-agi-lab/"
+  status = 301
+
+[[redirects]]
+  from = "/quantum-space-agi/scenario/"
+  to = "/research/space-agi-lab/"
+  status = 301
+
+[[redirects]]
+  from = "/quantum-space-agi/compare"
+  to = "/research/space-agi-lab/"
+  status = 301
+
+[[redirects]]
+  from = "/quantum-space-agi/compare/"
+  to = "/research/space-agi-lab/"
+  status = 301
+
+[[redirects]]
+  from = "/research/space-agi-doctrine"
+  to = "/research/space-agi-lab/"
+  status = 301
+
+[[redirects]]
+  from = "/research/space-agi-doctrine/"
+  to = "/research/space-agi-lab/"
+  status = 301
+
+[[redirects]]
+  from = "/research/space-agi-roadmap"
+  to = "/research/space-agi-lab/"
+  status = 301
+
+[[redirects]]
+  from = "/research/space-agi-roadmap/"
+  to = "/research/space-agi-lab/"
+  status = 301
+
+[[redirects]]
+  from = "/research/space-agi-math"
+  to = "/research/space-agi-lab/"
+  status = 301
+
+[[redirects]]
+  from = "/research/space-agi-math/"
+  to = "/research/space-agi-lab/"
+  status = 301
+
+[[redirects]]
+  from = "/research/space-agi-explanation"
+  to = "/research/space-agi-lab/"
+  status = 301
+
+[[redirects]]
+  from = "/research/space-agi-explanation/"
+  to = "/research/space-agi-lab/"
+  status = 301
+
+[[redirects]]
+  from = "/research/agi-asi-framework"
+  to = "/research/space-agi-lab/"
+  status = 301
+
+[[redirects]]
+  from = "/research/agi-asi-framework/"
+  to = "/research/space-agi-lab/"
+  status = 301
+
+[[redirects]]
+  from = "/marketing-ai-agent"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/marketing-ai-agent/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/platform-blueprint"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/platform-blueprint/"
+  to = "/"
+  status = 301
+
 [[redirects]]
   from = "/*"
   to = "/index.html"
