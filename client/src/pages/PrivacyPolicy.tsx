@@ -6,7 +6,7 @@ export function PrivacyPolicy() {
       <section className="hero-gradient rounded-2xl px-6 py-10 text-center mb-8">
         <h1 className="headline mb-3 text-white">Privacy Policy</h1>
         <p className="text-white/95">
-          OrbitalSimulatorHub — Last updated: February 2026
+          OrbitalSimulatorHub — Last updated: December 2026
         </p>
       </section>
 
@@ -45,7 +45,20 @@ export function PrivacyPolicy() {
         </section>
 
         <section>
-          <h2 className="text-lg font-bold text-slate-800 mb-2">5. Contact</h2>
+          <h2 className="text-lg font-bold text-slate-800 mb-2">5. Children and COPPA</h2>
+          <p>
+            Orbital Simulator Hub is free for everyone, including kids. You can use the simulator, daily challenge, and labs with no account. Streaks and lab progress stay in this browser.
+          </p>
+          <p className="mt-2">
+            An account is optional. Before one is created, we ask only for a birth year. If that year means you might still be under 13, we do not create an account and we do not ask for an email. We do not store the birth year.
+          </p>
+          <p className="mt-2">
+            Ages 13–17 can have an account, and it stays private: no public profile and no real name on a leaderboard. Adults can later choose a public display handle. Leaderboards show that handle, not a legal name. We do not sell children's information.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="text-lg font-bold text-slate-800 mb-2">6. Contact</h2>
           <p>
             For questions about this policy, contact us through the site or at the email provided in our footer.
           </p>

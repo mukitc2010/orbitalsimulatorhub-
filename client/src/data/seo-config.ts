@@ -1443,6 +1443,7 @@ export const SEO_CONFIGS: Record<string, SEOConfig> = {
 export const NOINDEX_PATHS = new Set<string>([
   "/quantum-space-agi/scenario",
   "/welcome",
+  "/account",
 ]);
 
 export function getSEOConfig(path: string): SEOConfig | null {

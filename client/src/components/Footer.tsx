@@ -22,6 +22,7 @@ const footerLinks = [
   { href: "/research/pmp-nmpc-autonomous-control", label: "PMP-NMPC control" },
   { href: "/marketing-ai-agent", label: "Marketing AI" },
   { href: "/guide", label: "Guide" },
+  { href: "/account", label: "Account" },
   { href: "/privacy-policy", label: "Privacy" },
 ];
 
