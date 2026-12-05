@@ -432,12 +432,13 @@
         border: 0 !important;
       }
       .site-header img { height: 36px; width: auto; }
-      .home-hero { min-height: 560px; background: #020617; }
+      .home-hero { min-height: 100vh; background: #020617; }
+      .home-hero-copy { display: flex; flex-direction: column; justify-content: flex-end; min-height: 100vh; box-sizing: border-box; padding: 2rem 1.5rem; }
       .lcp-title { max-width: 36rem; margin: 0; color: #fff; font-size: 2.25rem; font-weight: 700; line-height: 1.25; }
       .lcp-subhead, .subhead { margin: 0.5rem 0 0; color: #94a3b8; font-size: 0.95rem; line-height: 1.5; }
       .simulator-stage { width: 100%; height: 520px; min-height: 520px; box-sizing: border-box; }
       .blog-hero { aspect-ratio: 16 / 9; width: 100%; background: #0f172a; }
-      .blog-hero img { width: 100%; height: 100%; object-fit: cover; display: block; }
+      .blog-hero img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
     </style>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛸</text></svg>" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />

@@ -83,14 +83,16 @@ export function BlogPost() {
   return (
     <div className="max-w-4xl mx-auto space-y-8">
       <article className="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm">
-        <div className="p-8" style={{ minHeight: "70vh" }}>
+        <div className="p-8">
           <div className="mb-4">
             <span className="text-xs text-slate-500 uppercase tracking-wide">{post.category.replace("-", " ")}</span>
             <span className="text-slate-400 mx-2">·</span>
             <time className="text-xs text-slate-500">{new Date(post.date).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}</time>
           </div>
           <h1 className="headline mb-4">{post.title}</h1>
-          {body ? <BlogContent content={body} /> : <p className="text-slate-600">Loading article…</p>}
+          <div style={{ minHeight: "70vh" }}>
+            {body ? <BlogContent content={body} /> : <p className="text-slate-600">Loading article…</p>}
+          </div>
         {post.tags.length > 0 && (
           <div className="mt-6 pt-6 border-t border-slate-200">
             <p className="text-sm text-slate-600 mb-2">Tags:</p>

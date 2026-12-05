@@ -6,7 +6,6 @@ import { NavigationHeader } from "./components/NavigationHeader";
 import { Footer } from "./components/Footer";
 import { BlogHero } from "./components/BlogHero";
 import { SEOHead } from "./components/SEOHead";
-import { Deferred } from "./lib/defer";
 import { useNormalizedLocation } from "./lib/normalizedLocation";
 import { normalizePath } from "./lib/normalizePath";
 
@@ -115,7 +114,7 @@ function Shell() {
           </p>
         )}
         {slug ? <BlogHero slug={slug} /> : null}
-        <Suspense fallback={isSimulator ? <div className="simulator-stage rounded-xl bg-slate-950" aria-hidden="true" /> : <div className="min-h-[40vh]" />}>
+        <Suspense fallback={isSimulator ? <div className="simulator-stage rounded-xl bg-slate-950" style={{ minHeight: "120vh" }} aria-hidden="true" /> : slug ? <div style={{ minHeight: "100vh" }} /> : <div className="min-h-[40vh]" />}>
         <Switch>
           <Route path="/" component={Home} />
           <Route path="/games/space-math" component={SpaceMathGame} />
@@ -199,7 +198,7 @@ function Shell() {
         </Switch>
         </Suspense>
       </main>
-      <Deferred><Footer /></Deferred>
+      <Footer />
     </div>
   );
 }

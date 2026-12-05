@@ -18,7 +18,7 @@ export function BlogHero({ slug }: { slug: string }) {
         alt=""
         fetchPriority="high"
         decoding="async"
-        style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
+        style={{ width: "100%", height: "auto", aspectRatio: "16 / 9", objectFit: "cover", display: "block" }}
       />
     </div>
   );
