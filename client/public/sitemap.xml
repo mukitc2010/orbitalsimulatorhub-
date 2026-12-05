@@ -16,17 +16,11 @@
   <url><loc>https://www.orbitalsimulatorhub.com/space-shop</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.orbitalsimulatorhub.com/research</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://www.orbitalsimulatorhub.com/research/space-agi-lab</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://www.orbitalsimulatorhub.com/research/space-agi-roadmap</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.orbitalsimulatorhub.com/research/space-agi-math</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.orbitalsimulatorhub.com/research/space-agi-explanation</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.orbitalsimulatorhub.com/research/space-agi-doctrine</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.orbitalsimulatorhub.com/research/math-history</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.orbitalsimulatorhub.com/research/neuro-space</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.orbitalsimulatorhub.com/research/future-civilization</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://www.orbitalsimulatorhub.com/research/next-100-years</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://www.orbitalsimulatorhub.com/quantum-space-agi</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://www.orbitalsimulatorhub.com/quantum-space-agi/scenario</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
   <url><loc>https://www.orbitalsimulatorhub.com/quantum-space-agi/sim</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.orbitalsimulatorhub.com/simulator/quantum-space-agi</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.orbitalsimulatorhub.com/learn/orbital-mechanics</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.orbitalsimulatorhub.com/learn/aerospace</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://www.orbitalsimulatorhub.com/learn/lunar-geology</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
@@ -34,8 +28,6 @@
   <url><loc>https://www.orbitalsimulatorhub.com/learn/nasa-study-guide</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.orbitalsimulatorhub.com/learn/satellite-tutorial</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.orbitalsimulatorhub.com/learn/nasa-for-kids</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://www.orbitalsimulatorhub.com/learn/astronomy-for-kids</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.orbitalsimulatorhub.com/learn/nasa-for-students</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.orbitalsimulatorhub.com/learn/what-is-moon</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
   <url><loc>https://www.orbitalsimulatorhub.com/learn/how-solar-system-works</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.orbitalsimulatorhub.com/learn/how-gps-works</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
@@ -46,7 +38,6 @@
   <url><loc>https://www.orbitalsimulatorhub.com/learn/how-mars-rovers-work</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://www.orbitalsimulatorhub.com/learn/astrophysics</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
   <url><loc>https://www.orbitalsimulatorhub.com/learn/quantum-physics</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
-  <url><loc>https://www.orbitalsimulatorhub.com/learn/quantum-physics-nasa</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.orbitalsimulatorhub.com/learn/aerodynamics</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
   <url><loc>https://www.orbitalsimulatorhub.com/learn/quantum-space</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.orbitalsimulatorhub.com/learn/experiments</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>

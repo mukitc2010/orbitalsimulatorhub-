@@ -42,19 +42,13 @@ const staticPages = [
   // Research
   { loc: "/research", priority: "0.85", changefreq: "monthly" },
   { loc: "/research/space-agi-lab", priority: "0.85", changefreq: "monthly" },
-  { loc: "/research/space-agi-roadmap", priority: "0.8", changefreq: "monthly" },
-  { loc: "/research/space-agi-math", priority: "0.8", changefreq: "monthly" },
-  { loc: "/research/space-agi-explanation", priority: "0.8", changefreq: "monthly" },
-  { loc: "/research/space-agi-doctrine", priority: "0.8", changefreq: "monthly" },
+  { loc: "/research/math-history", priority: "0.8", changefreq: "monthly" },
   { loc: "/research/neuro-space", priority: "0.8", changefreq: "monthly" },
   { loc: "/research/future-civilization", priority: "0.85", changefreq: "monthly" },
   { loc: "/research/next-100-years", priority: "0.85", changefreq: "monthly" },
 
   // Simulators
-  { loc: "/quantum-space-agi", priority: "0.85", changefreq: "monthly" },
-  { loc: "/quantum-space-agi/scenario", priority: "0.75", changefreq: "monthly" },
   { loc: "/quantum-space-agi/sim", priority: "0.8", changefreq: "monthly" },
-  { loc: "/simulator/quantum-space-agi", priority: "0.8", changefreq: "monthly" },
 
   // Learn
   { loc: "/learn/orbital-mechanics", priority: "0.9", changefreq: "monthly" },
@@ -64,8 +58,6 @@ const staticPages = [
   { loc: "/learn/nasa-study-guide", priority: "0.8", changefreq: "monthly" },
   { loc: "/learn/satellite-tutorial", priority: "0.8", changefreq: "monthly" },
   { loc: "/learn/nasa-for-kids", priority: "0.85", changefreq: "monthly" },
-  { loc: "/learn/astronomy-for-kids", priority: "0.8", changefreq: "monthly" },
-  { loc: "/learn/nasa-for-students", priority: "0.8", changefreq: "monthly" },
   { loc: "/learn/what-is-moon", priority: "0.75", changefreq: "monthly" },
   { loc: "/learn/how-solar-system-works", priority: "0.8", changefreq: "monthly" },
   { loc: "/learn/how-gps-works", priority: "0.85", changefreq: "monthly" },
@@ -76,7 +68,6 @@ const staticPages = [
   { loc: "/learn/how-mars-rovers-work", priority: "0.85", changefreq: "monthly" },
   { loc: "/learn/astrophysics", priority: "0.75", changefreq: "monthly" },
   { loc: "/learn/quantum-physics", priority: "0.75", changefreq: "monthly" },
-  { loc: "/learn/quantum-physics-nasa", priority: "0.7", changefreq: "monthly" },
   { loc: "/learn/aerodynamics", priority: "0.75", changefreq: "monthly" },
   { loc: "/learn/quantum-space", priority: "0.7", changefreq: "monthly" },
   { loc: "/learn/experiments", priority: "0.7", changefreq: "monthly" },

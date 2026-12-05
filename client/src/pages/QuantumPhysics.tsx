@@ -195,70 +195,50 @@ export function QuantumPhysics() {
           </div>
         </div>
 
-        {/* NASA Applications */}
         <div>
-          <h2 className="text-2xl font-bold text-slate-800 mb-4">🚀 How NASA Uses Quantum Physics</h2>
+          <h2 className="text-2xl font-bold text-slate-800 mb-4">⏰ Atomic clocks in navigation</h2>
+          <p className="text-slate-700 mb-4">
+            GPS satellites carry atomic clocks that lock to a quantum transition. The SI second is defined by the cesium-133 hyperfine transition at 9,192,631,770 Hz.
+          </p>
+          <div className="bg-white rounded p-3 mb-3 font-mono text-sm">E = hf</div>
+          <div className="grid md:grid-cols-2 gap-4">
+            <div className="bg-slate-50 rounded-lg p-4">
+              <h3 className="font-bold text-slate-800 mb-2">GPS clocks</h3>
+              <ul className="text-sm text-slate-700 space-y-1">
+                <li>• Cesium or rubidium clocks on each satellite, with spares</li>
+                <li>• A timing error of 1 microsecond is about 300 meters of range error, because range is c × Δt</li>
+                <li>• The clocks also need the special- and general-relativity corrections used by GPS</li>
+              </ul>
+            </div>
+            <div className="bg-slate-50 rounded-lg p-4">
+              <h3 className="font-bold text-slate-800 mb-2">Deep Space Atomic Clock</h3>
+              <ul className="text-sm text-slate-700 space-y-1">
+                <li>• NASA's Deep Space Atomic Clock flew as a technology demonstration</li>
+                <li>• It is a mercury-ion trap clock, built to be more stable than the GPS rubidium clocks</li>
+                <li>• A stable onboard clock lets a spacecraft navigate with less frequent Earth tracking</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h2 className="text-2xl font-bold text-slate-800 mb-4">📡 Quantum sensors and NASA experiments</h2>
           <div className="space-y-4">
             <div className="bg-slate-50 rounded-lg p-4">
-              <h3 className="font-bold text-slate-800 mb-2">Atomic Clocks (GPS, Deep Space)</h3>
-              <p className="text-sm text-slate-700 mb-2">
-                GPS satellites use atomic clocks based on quantum transitions:
-              </p>
-              <ul className="text-xs text-slate-700 space-y-1">
-                <li>• <strong>Cesium atoms:</strong> Hyperfine transition at 9.192 GHz</li>
-                <li>• <strong>Accuracy:</strong> 1 second in 100 million years!</li>
-                <li>• <strong>Why needed:</strong> 1 microsecond error = 300 meter GPS error</li>
-                <li>• <strong>Deep space:</strong> Even more precise clocks for navigation</li>
-              </ul>
+              <h3 className="font-bold text-slate-800 mb-2">Atom interferometry</h3>
+              <p className="text-sm text-slate-700">Falling atoms interfere, and the phase shift measures acceleration. NASA's Cold Atom Lab on the ISS makes Bose-Einstein condensates in microgravity so those interferometers can be tested away from Earth's vibration.</p>
             </div>
-
             <div className="bg-slate-50 rounded-lg p-4">
-              <h3 className="font-bold text-slate-800 mb-2">Quantum Sensors</h3>
-              <p className="text-sm text-slate-700 mb-2">
-                Ultra-precise measurements using quantum effects:
-              </p>
-              <ul className="text-xs text-slate-700 space-y-1">
-                <li>• <strong>Gravimeters:</strong> Measure gravity variations (geology, resource detection)</li>
-                <li>• <strong>Magnetometers:</strong> Detect magnetic fields (planetary exploration)</li>
-                <li>• <strong>Interferometers:</strong> Measure tiny distances (LIGO for gravitational waves)</li>
-              </ul>
+              <h3 className="font-bold text-slate-800 mb-2">Gravity and magnetic mapping</h3>
+              <p className="text-sm text-slate-700">GRACE and GRACE-FO map Earth's gravity by tracking the distance between two satellites. Planetary magnetometers on missions such as MAVEN, Juno, and Cassini measure magnetic fields; some laboratory magnetometers use quantum spin precession, which is a different instrument from those flight magnetometers.</p>
             </div>
-
             <div className="bg-slate-50 rounded-lg p-4">
-              <h3 className="font-bold text-slate-800 mb-2">Quantum Communication</h3>
-              <p className="text-sm text-slate-700 mb-2">
-                Secure communication using quantum entanglement:
-              </p>
-              <ul className="text-xs text-slate-700 space-y-1">
-                <li>• <strong>Quantum key distribution:</strong> Unhackable encryption</li>
-                <li>• <strong>Future:</strong> Quantum internet for space missions</li>
-                <li>• <strong>Benefit:</strong> Any eavesdropping is detectable</li>
-              </ul>
+              <h3 className="font-bold text-slate-800 mb-2">Quantum key distribution</h3>
+              <p className="text-sm text-slate-700">QKD sends a key with single photons so eavesdropping changes the measurement statistics. NASA has tested quantum-communication hardware; it is research hardware, not the command link used by current missions.</p>
             </div>
-
             <div className="bg-slate-50 rounded-lg p-4">
-              <h3 className="font-bold text-slate-800 mb-2">Quantum Computing (Future)</h3>
-              <p className="text-sm text-slate-700 mb-2">
-                NASA researches quantum computing for:
-              </p>
-              <ul className="text-xs text-slate-700 space-y-1">
-                <li>• <strong>Mission optimization:</strong> Route planning, resource allocation</li>
-                <li>• <strong>Materials science:</strong> Design better spacecraft materials</li>
-                <li>• <strong>Climate modeling:</strong> Simulate Earth's climate</li>
-                <li>• <strong>Drug discovery:</strong> Design medicines for astronauts</li>
-              </ul>
-            </div>
-
-            <div className="bg-slate-50 rounded-lg p-4">
-              <h3 className="font-bold text-slate-800 mb-2">Quantum Imaging</h3>
-              <p className="text-sm text-slate-700 mb-2">
-                Using quantum effects for better imaging:
-              </p>
-              <ul className="text-xs text-slate-700 space-y-1">
-                <li>• <strong>Ghost imaging:</strong> Image objects with entangled photons</li>
-                <li>• <strong>Quantum radar:</strong> Detect stealth objects</li>
-                <li>• <strong>LIDAR:</strong> Precise distance measurements</li>
-              </ul>
+              <h3 className="font-bold text-slate-800 mb-2">LIGO</h3>
+              <p className="text-sm text-slate-700">LIGO is a laser interferometer. Squeezed light, a quantum optics technique, reduces noise so the detector can see smaller spacetime strains from merging black holes and neutron stars. NASA is a partner on LISA, the planned space interferometer, which is a separate mission from LIGO.</p>
             </div>
           </div>
         </div>
@@ -330,19 +310,14 @@ export function QuantumPhysics() {
             Quantum physics works alongside classical physics. Learn about orbital mechanics and how NASA combines both!
           </p>
           <div className="flex flex-wrap gap-3">
-            <Link href="/learn/quantum-physics-nasa">
+            <Link href="/learn/how-gps-works">
               <a className="px-6 py-3 rounded-xl font-bold bg-[var(--accent-cyan)] text-[#0f172a] hover:opacity-90">
-                Quantum Physics in NASA →
+                GPS and atomic clocks →
               </a>
             </Link>
             <Link href="/learn/astrophysics">
               <a className="px-6 py-3 rounded-xl font-medium border-2 border-[var(--accent-cyan)] text-[var(--accent-cyan)] hover:bg-[var(--accent-cyan)]/10">
                 Astrophysics →
-              </a>
-            </Link>
-            <Link href="/learn/how-gps-works">
-              <a className="px-6 py-3 rounded-xl font-medium border-2 border-[var(--accent-cyan)] text-[var(--accent-cyan)] hover:bg-[var(--accent-cyan)]/10">
-                GPS & Atomic Clocks →
               </a>
             </Link>
           </div>
@@ -351,8 +326,8 @@ export function QuantumPhysics() {
         <div className="text-sm text-slate-600 space-y-2">
           <p><strong>Related Topics:</strong></p>
           <div className="flex flex-wrap gap-2">
-            <Link href="/learn/quantum-physics-nasa">
-              <a className="text-[var(--accent-cyan)] hover:underline">Quantum Physics in NASA</a>
+            <Link href="/learn/how-gps-works">
+              <a className="text-[var(--accent-cyan)] hover:underline">GPS and atomic clocks</a>
             </Link>
             <span>·</span>
             <Link href="/learn/astrophysics">

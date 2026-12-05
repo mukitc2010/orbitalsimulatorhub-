@@ -96,7 +96,7 @@ export function PMPNMPCControlFramework() {
         <Link href="/research/space-agi-lab">
           <a className="px-4 py-2 rounded-lg font-medium" style={{ background: "var(--accent-cyan)", color: "#0f172a" }}>← Space-AGI Lab</a>
         </Link>
-        <Link href="/research/space-agi-math">
+        <Link href="/research/space-agi-lab">
           <a className="px-4 py-2 rounded-lg font-medium border-2" style={{ borderColor: "var(--accent-cyan)", color: "var(--text-primary)" }}>Space-AGI Mathematics</a>
         </Link>
         <Link href="/research">

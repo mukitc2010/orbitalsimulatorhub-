@@ -15,10 +15,9 @@ const footerLinks = [
   { href: "/astrobot", label: "AstroBot" },
   { href: "/learn/orbital-mechanics", label: "Orbital mechanics" },
   { href: "/research", label: "Research" },
-  { href: "/research/agi-asi-framework", label: "AGI/ASI" },
+  { href: "/research/space-agi-lab", label: "Space-AGI Lab" },
   { href: "/research/asi-astronaut-mathematics", label: "ASI Astronaut Math" },
   { href: "/research/pmp-nmpc-autonomous-control", label: "PMP-NMPC control" },
-  { href: "/marketing-ai-agent", label: "Marketing AI" },
   { href: "/guide", label: "Guide" },
   { href: "/privacy-policy", label: "Privacy" },
 ];

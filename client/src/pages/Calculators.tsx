@@ -72,7 +72,7 @@ export function Calculators() {
         {" · "}
         <Link href="/simulator" className="text-[var(--accent-cyan)] hover:underline">3D orbit simulator</Link>
         {" · "}
-        <Link href="/research/space-agi-math" className="text-[var(--accent-cyan)] hover:underline">Space-AGI Mathematics</Link>
+        <Link href="/research/space-agi-lab" className="text-[var(--accent-cyan)] hover:underline">Space-AGI Engineering Lab</Link>
       </p>
     </div>
   );

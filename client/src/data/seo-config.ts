@@ -93,34 +93,12 @@ export const SEO_CONFIGS: Record<string, SEOConfig> = {
     ogTitle: "Satellite Swarm Collision Avoidance Simulator",
     lastUpdated: "2026-12-05T00:00:00Z",
   },
-  "/quantum-space-agi/scenario": {
-    path: "/quantum-space-agi/scenario",
-    title: "Choose a Black Hole Flyby Scenario | Quantum Nav Lab",
-    description: "Pick a starting scenario for the black hole flyby sandbox: approach distance, spin and probe speed, then launch the simulation in one click.",
-    keywords: "quantum space scenario, Schwarzschild, Kerr, wormhole",
-    lastUpdated: "2026-12-05T00:00:00Z",
-  },
   "/quantum-space-agi/sim": {
     path: "/quantum-space-agi/sim",
     title: "Quantum Space AGI Simulator — Black Hole Flyby",
     description: "Quantum-assisted black hole flyby simulator. Schwarzschild, Kerr, wormhole scenarios.",
     keywords: "quantum space simulator, black hole flyby, Schwarzschild, Kerr",
     lastUpdated: "2026-02-23T00:00:00Z",
-  },
-  "/quantum-space-agi/compare": {
-    path: "/quantum-space-agi/compare",
-    title: "Compare Runs — Quantum Space AGI Lab",
-    description: "Comparison is available inside the Simulator when you run Quantum Assist.",
-    keywords: "quantum space compare, classical vs quantum",
-    lastUpdated: "2026-02-23T00:00:00Z",
-  },
-  "/simulator/quantum-space-agi": {
-    path: "/simulator/quantum-space-agi",
-    title: "Black Hole Flyby Simulator: Schwarzschild and Kerr",
-    description: "Fly a probe past a black hole in 3D and compare Schwarzschild and Kerr spacetimes with a Newtonian baseline. Educational curvature sandbox.",
-    keywords: "quantum space simulator, black hole flyby, Schwarzschild, Kerr black hole, wormhole simulator, quantum assist space, GR simulator, general relativity toy, tidal limit, event horizon, space AGI",
-    ogTitle: "Black Hole Flyby Simulator: Schwarzschild and Kerr",
-    lastUpdated: "2026-12-05T00:00:00Z",
   },
   "/play": {
     path: "/play",
@@ -207,35 +185,6 @@ export const SEO_CONFIGS: Record<string, SEOConfig> = {
     keywords: "history of orbital mechanics, conic sections orbit, Apollonius ellipse, Kepler laws, Euler method satellite, Lagrange spacecraft",
     lastUpdated: "2026-12-05T00:00:00Z",
   },
-  "/research/space-agi-math": {
-    path: "/research/space-agi-math",
-    title: "Space-AGI Mathematics — Optimal Control, MPC, LQR, Pontryagin | Orbital Simulator Hub",
-    description: "Graduate-level aerospace control: optimal control, Pontryagin's maximum principle, MPC, LQR. Space-AGI framework: knowledge-energy optimization, intelligence growth, safety-constrained cosmic optimization.",
-    keywords: "optimal control space, Pontryagin maximum principle, MPC satellites, LQR aerospace, Space-AGI mathematics, orbital control theory",
-    lastUpdated: "2026-02-23T00:00:00Z",
-  },
-  "/research/space-agi-explanation": {
-    path: "/research/space-agi-explanation",
-    title: "Space Autonomy Math Explained: MDPs, Kalman and MPC",
-    description: "The math behind autonomous spacecraft in plain English: Markov decision processes, Kalman filters, model predictive control and delayed decisions.",
-    keywords: "orbital mechanics for beginners, optimal control explained, MPC LQR explained, Pontryagin explained simply, satellite math easy, space AI for students, Space-AGI for teens, control theory for beginners, how satellites avoid collisions",
-    lastUpdated: "2026-12-05T00:00:00Z",
-  },
-  "/research/space-agi-roadmap": {
-    path: "/research/space-agi-roadmap",
-    title: "Autonomous Spacecraft Roadmap: AI Satellites to Probes",
-    description: "A roadmap for autonomous space systems: AI-run satellites, Mars mission control delays, self-repairing spacecraft, swarms and interstellar probes.",
-    keywords: "Space-AGI roadmap, AI satellites 2025, autonomous Mars missions, self-repair spacecraft, interstellar probes, space AGI future",
-    ogTitle: "Autonomous Spacecraft Roadmap: AI Satellites to Probes",
-    lastUpdated: "2026-12-05T00:00:00Z",
-  },
-  "/research/agi-asi-framework": {
-    path: "/research/agi-asi-framework",
-    title: "AGI and ASI in Space — Future AI Concepts for Autonomous Missions | Orbital Simulator Hub",
-    description: "A dedicated explainer for AGI and ASI in space, covering general autonomy, mission intelligence, and long-term visions for coordinated planetary and interplanetary systems.",
-    keywords: "AGI in space, ASI in space, artificial general intelligence space, artificial superintelligence space, future space AI, autonomous space intelligence",
-    lastUpdated: "2026-08-01T00:00:00Z",
-  },
   "/research/asi-astronaut-mathematics": {
     path: "/research/asi-astronaut-mathematics",
     title: "ASI Astronaut Mathematics — Mars Autonomous Mission Equations and AI Control Stack | Orbital Simulator Hub",
@@ -302,20 +251,6 @@ export const SEO_CONFIGS: Record<string, SEOConfig> = {
     keywords: "why dont satellites fall, how satellites work, LEO MEO GEO explained, satellite orbit explained, how GPS works, Starlink orbit altitude, ISS orbit, gravity and satellites, orbital velocity explained",
     lastUpdated: "2026-12-05T00:00:00Z",
   },
-  "/learn/astronomy-for-kids": {
-    path: "/learn/astronomy-for-kids",
-    title: "Astronomy for Kids: Planets, Moon and Stars Made Simple",
-    description: "Astronomy for kids: easy facts about the Sun, Moon, planets and stars, with size comparisons, a planet weight game and a 3D orbit to explore together.",
-    keywords: "astronomy for kids, space for kids, solar system kids, space learning kids",
-    lastUpdated: "2026-12-05T00:00:00Z",
-  },
-  "/learn/nasa-for-students": {
-    path: "/learn/nasa-for-students",
-    title: "NASA Resources for Students: Internships and Study Topics",
-    description: "NASA resources for students: core study topics, internship and career paths, and free tools for orbital mechanics, from high school to graduate level.",
-    keywords: "space for students, orbital mechanics students, space internships, space careers",
-    lastUpdated: "2026-12-05T00:00:00Z",
-  },
   "/space-news": {
     path: "/space-news",
     title: "Space News Today: Daily NASA, ESA and SpaceX Updates",
@@ -326,9 +261,9 @@ export const SEO_CONFIGS: Record<string, SEOConfig> = {
   },
   "/learn/nasa-for-kids": {
     path: "/learn/nasa-for-kids",
-    title: "NASA for Kids: Astronauts, Rockets and the Moon Landing",
-    description: "NASA for kids: who astronauts are, how rockets reach space, the Moon landing story and Mars rovers, explained simply with games and quizzes.",
-    keywords: "space for kids, astronomy for kids, space learning kids",
+    title: "Space for Kids and Students: NASA, Astronomy and Study Paths",
+    description: "One page for kids and students: what NASA and astronomy are, Moon and planet lessons, a quiz, and the study path from orbits to careers.",
+    keywords: "space for kids, astronomy for kids, NASA for students, space learning kids",
     lastUpdated: "2026-12-05T00:00:00Z",
   },
   "/ai-in-aerospace": {
@@ -449,14 +384,6 @@ export const SEO_CONFIGS: Record<string, SEOConfig> = {
     ogTitle: "AI Astronaut Robot Simulator: Build and Task a Space Robot",
     lastUpdated: "2026-12-05T00:00:00Z",
   },
-  "/quantum-space-agi": {
-    path: "/quantum-space-agi",
-    title: "Quantum Navigation Lab: Curvature-Aware Probe Guidance",
-    description: "An educational lab comparing a classical navigation baseline with curvature-aware guidance for a probe near a black hole, with a safety shield.",
-    keywords: "quantum space AGI, quantum navigation space, black hole simulator, Schwarzschild metric, Kerr black hole, wormhole simulator, quantum computing space, general relativity simulator, curvature navigation, quantum assist planner, event horizon simulation, tidal forces simulator, spacetime curvature, gravitational lensing, quantum gravity",
-    ogTitle: "Quantum Navigation Lab: Curvature-Aware Probe Guidance",
-    lastUpdated: "2026-12-05T00:00:00Z",
-  },
   "/learn/how-gps-works": {
     path: "/learn/how-gps-works",
     title: "GPS Satellites Explained: Orbit, Number and How They Work",
@@ -499,13 +426,6 @@ export const SEO_CONFIGS: Record<string, SEOConfig> = {
     keywords: "how NASA launches satellites, satellite launch process, rocket launch explained, orbit insertion, fairing separation, launch countdown, satellite clean room, launch vehicle selection, Delta V budget launch",
     lastUpdated: "2026-12-05T00:00:00Z",
   },
-  "/research/space-agi-doctrine": {
-    path: "/research/space-agi-doctrine",
-    title: "Spacecraft Autonomy Levels: From Ground Control to Onboard",
-    description: "How much a spacecraft decides for itself: ESA's E1-E4 autonomy levels, light-time limits, and real onboard autonomy from Deep Space 1 to Perseverance.",
-    keywords: "Space-AGI doctrine, autonomous space intelligence, spacecraft autonomy principles, space AI engineering, delayed communication space, self-healing spacecraft, space intelligence framework, autonomous navigation principles",
-    lastUpdated: "2026-12-05T00:00:00Z",
-  },
   "/learn/experiments": {
     path: "/learn/experiments",
     title: "Orbit Experiments for Kids: 5 Classroom Space Activities",
@@ -538,14 +458,6 @@ export const SEO_CONFIGS: Record<string, SEOConfig> = {
     lastUpdated: "2026-12-05T00:00:00Z",
   },
 
-  "/learn/quantum-physics-nasa": {
-    path: "/learn/quantum-physics-nasa",
-    title: "How NASA Uses Quantum Physics: Clocks, Sensors, Comms",
-    description: "How NASA uses quantum physics today: atomic clocks for GPS and deep-space navigation, cold-atom sensors, quantum links and early quantum computing.",
-    keywords: "nasa quantum physics",
-    ogTitle: "How NASA Uses Quantum Physics: Clocks, Sensors, Comms",
-    lastUpdated: "2026-12-05T00:00:00Z",
-  },
 
   "/learn/quantum-space": {
     path: "/learn/quantum-space",
@@ -1406,7 +1318,6 @@ export const SEO_CONFIGS: Record<string, SEOConfig> = {
 
 /** Writer QA: these routes stay in the app but must not be indexed. */
 export const NOINDEX_PATHS = new Set<string>([
-  "/quantum-space-agi/scenario",
   "/welcome",
 ]);
 
