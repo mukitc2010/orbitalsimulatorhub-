@@ -1,5 +1,6 @@
 import { loadStreak, type KeyValueStore } from "../daily/storage";
 import { completedLabIds, loadLabProgress } from "../labs/progress";
+import { journeyPoints } from "../progress/journey";
 import type { AgeBand } from "./ageGate";
 
 export interface ProgressPayload {
@@ -27,7 +28,7 @@ export function buildProgressPayload(
     .filter(([, day]) => day.solved)
     .map(([date]) => date);
   const cleanHandle = HANDLE.test(handle) ? handle : null;
-  const points = winDates.length * 25 + labs.length * 100 + badges.length * 20;
+  const points = journeyPoints(labs.length, winDates.length, badges.length);
   return {
     handle: band === "adult" ? cleanHandle : null,
     age_band: band,

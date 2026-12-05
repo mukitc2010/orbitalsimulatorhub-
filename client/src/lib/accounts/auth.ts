@@ -1,5 +1,9 @@
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 import { accountsEnabled, readAccountEnv } from "./config";
+import { loadStreak } from "../daily/storage";
+import { loadLabProgress } from "../labs/progress";
+import { awardBadges } from "../progress/journey";
+import { localDateKey } from "../daily/streak";
 import { buildProgressPayload } from "./sync";
 import type { AgeBand } from "./ageGate";
 
@@ -33,7 +37,8 @@ export async function syncSignedInProgress(
 ): Promise<void> {
   const supabase = accountClient();
   if (!supabase) return;
-  const payload = buildProgressPayload(band, handle, localStorage, [], publish);
+  const badges = awardBadges(loadLabProgress(localStorage), loadStreak(localStorage), localDateKey(new Date())).map((badge) => badge.id);
+  const payload = buildProgressPayload(band, handle, localStorage, badges, publish);
   const { error } = await supabase.rpc("sync_learner_progress", { payload });
   if (error) throw new Error("offline");
 }
