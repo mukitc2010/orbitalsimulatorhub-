@@ -463,6 +463,13 @@ export const SEO_CONFIGS: Record<string, SEOConfig> = {
     keywords: "how GPS works, GPS satellite trilateration, GPS atomic clock, GPS relativistic correction, satellite navigation, GPS accuracy, 31 GPS satellites, MEO orbit GPS, GPS signal travel time, how does GPS calculate position",
     lastUpdated: "2026-04-04T00:00:00Z",
   },
+  "/learn/quantum-physics-nasa": {
+    path: "/learn/quantum-physics-nasa",
+    title: "Quantum Physics in NASA Programs | Clocks, Sensors, and Navigation",
+    description: "How NASA uses quantum physics: atomic clocks, cold-atom sensors, and why a clock error becomes a navigation error. Educational notes, not a flight system.",
+    keywords: "NASA quantum physics, atomic clocks in space, quantum sensors NASA, clock error navigation",
+    lastUpdated: "2026-12-05T00:00:00Z",
+  },
   "/learn/how-iss-works": {
     path: "/learn/how-iss-works",
     title: "How the ISS Works — International Space Station Science & Operations | Orbital Simulator Hub",

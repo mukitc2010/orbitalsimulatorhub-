@@ -1,4 +1,5 @@
 import { Link } from "wouter";
+import { LagrangeSim } from "../components/simulators/LagrangeSim";
 
 const EARTH_RADIUS_KM = 6371;
 const MU_KM3_S2 = 398600.4418;
@@ -7,7 +8,10 @@ export function AerospaceReference() {
   return (
     <div className="max-w-4xl mx-auto space-y-12">
       <div>
-        <h1 className="headline">Aerospace & NASA reference</h1>
+        <h1 className="headline">Aerospace Reference: Newton&apos;s Laws, Orbit Formulas and NASA Data</h1>
+        <p className="text-slate-700 mt-3">
+          This page collects the equations behind spaceflight in one place: Newton&apos;s laws, gravity, circular and elliptical orbit speed, orbital period and Kepler&apos;s laws, plus real NASA numbers for the ISS, Apollo and Mars rovers. Every worked example can be checked in the <Link href="/simulator" className="text-[var(--accent-cyan)] hover:underline">free Orbit Bench simulator</Link> or with the <Link href="/calculators" className="text-[var(--accent-cyan)] hover:underline">orbit calculators</Link>.
+        </p>
         <p className="subhead">
           One-page reference for NASA, Newton&apos;s laws, orbital mechanics, algorithms, rovers, and real-life calculations. For students, scientists, and researchers.
         </p>
@@ -33,7 +37,7 @@ export function AerospaceReference() {
             <strong>Mars rovers (e.g. Curiosity, Perseverance):</strong> Robotic missions to Mars. Launched from Earth using rockets; travel and landing use the same physics (gravity, orbits, thrust).
           </li>
           <li>
-            <strong>James Webb Space Telescope (JWST):</strong> At the Sun–Earth L2 point. Observes the oldest light in the universe; placement and station-keeping use orbital mechanics.
+            <strong>James Webb Space Telescope (JWST):</strong> At the Sun–Earth L2 point. Observes the oldest light in the universe; placement and station-keeping use orbital mechanics. The Earth–Moon Lagrange demo below is the same kind of balance, scaled to the Moon instead of the Sun.
           </li>
           <li>
             <strong>GPS satellites:</strong> In Medium Earth Orbit (MEO), ~20,200 km. Period ~12 hours. Used for navigation and timing worldwide.
@@ -47,6 +51,8 @@ export function AerospaceReference() {
         </p>
       </section>
 
+      <LagrangeSim />
+
       {/* Rovers & real mission data */}
       <section id="rovers" className="scroll-mt-6 rounded-xl border-2 border-[var(--accent-gold)]/50 bg-white p-6 shadow-sm">
         <h2 className="text-xl font-bold text-slate-800 mb-4">Rovers & real mission data</h2>
@@ -58,7 +64,7 @@ export function AerospaceReference() {
             <h3 className="font-bold text-slate-800 mb-2">International Space Station (ISS)</h3>
             <ul className="text-slate-700 space-y-1 list-none pl-0">
               <li><strong>Orbit:</strong> LEO, nominal altitude ~408 km (semi-major axis a ≈ 6779 km)</li>
-              <li><strong>Orbital period:</strong> T = 2π√(a³/μ) ≈ 92.7 min</li>
+              <li><strong>Orbital period:</strong> T = 2π√(a³/μ). With a mean radius of 6,371 km, a ≈ 6,779 km gives about 92.6 min. With the WGS-84 equator (6,378.137 km) plus 408 km, the same formula gives about 92.7 min.</li>
               <li><strong>Orbital speed:</strong> v = √(μ/r) ≈ 7.66 km/s</li>
               <li><strong>Inclination:</strong> ~51.6° (enables launches from Baikonur and Florida)</li>
             </ul>

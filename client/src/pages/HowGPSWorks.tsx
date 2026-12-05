@@ -4,9 +4,9 @@ export function HowGPSWorks() {
   return (
     <div className="max-w-4xl mx-auto space-y-8">
       <div>
-        <h1 className="headline">How GPS Works</h1>
+        <h1 className="headline">GPS Satellites: How They Orbit and How GPS Finds You</h1>
         <p className="subhead">
-          Learn how GPS satellites help you navigate anywhere on Earth. Discover the science behind trilateration, atomic clocks, and the GPS constellation.
+          GPS satellites orbit Earth at about 20,200 km in medium Earth orbit, travelling at roughly 3.87 km/s. Each circles the planet in about 11 hours 58 minutes. The design uses 24 satellites in six planes tilted 55°, and the constellation has flown about 31–32 operational satellites for years. Checked 5 December 2026; see NAVCEN for today&apos;s count.
         </p>
       </div>
 
@@ -26,9 +26,9 @@ export function HowGPSWorks() {
           <div className="bg-slate-50 rounded-lg p-5 mb-4">
             <h3 className="font-bold text-slate-800 mb-3">How Many Satellites?</h3>
             <ul className="space-y-2 text-slate-700">
-              <li><strong>24 active satellites</strong> (plus spares)</li>
+              <li><strong>At least 24 satellites</strong> (about 31–32 flown, plus residual spares). The US commits to 24 operational; GPS.gov counted 31 on 3 July 2023.</li>
               <li><strong>Orbit:</strong> Medium Earth Orbit (MEO) at ~20,200 km altitude</li>
-              <li><strong>Orbital period:</strong> ~12 hours</li>
+              <li><strong>Orbital period:</strong> about 11 h 58 min (half a sidereal day, often rounded to 12 hours)</li>
               <li><strong>Arrangement:</strong> 6 orbital planes, 4 satellites per plane</li>
             </ul>
           </div>
@@ -43,7 +43,7 @@ export function HowGPSWorks() {
         <div>
           <h2 className="text-2xl font-bold text-slate-800 mb-4">⏰ Atomic Clocks</h2>
           <p className="text-slate-700 mb-4">
-            Each GPS satellite has multiple atomic clocks that are incredibly accurate. These clocks are so precise they lose less than 1 second in 100 million years!
+            GPS satellites carry rubidium and caesium atomic clocks. The system delivers time to about 10 nanoseconds. Because the satellites move quickly, the clocks run about 7 microseconds per day slow (special relativity). Because gravity is weaker at 20,200 km, they run about 45 microseconds per day fast (general relativity). The net is about 38 microseconds per day fast. Left uncorrected, position error would grow by roughly 10 km per day, so the clocks are adjusted before launch.
           </p>
           <div className="bg-slate-50 rounded-lg p-5 mb-4">
             <h3 className="font-bold text-slate-800 mb-3">Why Atomic Clocks Matter</h3>
@@ -151,42 +151,28 @@ export function HowGPSWorks() {
             Explore GPS satellites and orbits in our interactive tools:
           </p>
           <div className="flex flex-wrap gap-3">
-            <Link href="/simulator">
-              <a className="px-4 py-2 rounded-lg font-medium bg-[var(--accent-cyan)] text-[#0f172a] hover:opacity-90">
+            <Link href="/simulator" className="px-4 py-2 rounded-lg font-medium bg-[var(--accent-cyan)] text-[#0f172a] hover:opacity-90">
                 Add MEO Satellite →
-              </a>
-            </Link>
-            <Link href="/satellites">
-              <a className="px-4 py-2 rounded-lg font-medium border-2 border-[var(--accent-cyan)] text-[var(--accent-cyan)] hover:bg-[var(--accent-cyan)]/10">
+              </Link>
+            <Link href="/satellites" className="px-4 py-2 rounded-lg font-medium border-2 border-[var(--accent-cyan)] text-[var(--accent-cyan)] hover:bg-[var(--accent-cyan)]/10">
                 GPS Satellite Data →
-              </a>
-            </Link>
-            <Link href="/calculators">
-              <a className="px-4 py-2 rounded-lg font-medium border-2 border-[var(--accent-cyan)] text-[var(--accent-cyan)] hover:bg-[var(--accent-cyan)]/10">
+              </Link>
+            <Link href="/calculators" className="px-4 py-2 rounded-lg font-medium border-2 border-[var(--accent-cyan)] text-[var(--accent-cyan)] hover:bg-[var(--accent-cyan)]/10">
                 Orbit Calculator →
-              </a>
-            </Link>
+              </Link>
           </div>
         </div>
 
         <div className="text-sm text-slate-600 space-y-2">
           <p><strong>Related Topics:</strong></p>
           <div className="flex flex-wrap gap-2">
-            <Link href="/satellites">
-              <a className="text-[var(--accent-cyan)] hover:underline">Real Satellite Orbits</a>
-            </Link>
+            <Link href="/satellites" className="text-[var(--accent-cyan)] hover:underline">Real Satellite Orbits</Link>
             <span>·</span>
-            <Link href="/learn/orbital-mechanics">
-              <a className="text-[var(--accent-cyan)] hover:underline">Orbital Mechanics</a>
-            </Link>
+            <Link href="/learn/orbital-mechanics" className="text-[var(--accent-cyan)] hover:underline">Orbital Mechanics</Link>
             <span>·</span>
-            <Link href="/simulator">
-              <a className="text-[var(--accent-cyan)] hover:underline">3D Simulator</a>
-            </Link>
+            <Link href="/simulator" className="text-[var(--accent-cyan)] hover:underline">3D Simulator</Link>
             <span>·</span>
-            <Link href="/learn/how-starlink-works">
-              <a className="text-[var(--accent-cyan)] hover:underline">How Starlink Works</a>
-            </Link>
+            <Link href="/learn/how-starlink-works" className="text-[var(--accent-cyan)] hover:underline">How Starlink Works</Link>
           </div>
         </div>
       </section>

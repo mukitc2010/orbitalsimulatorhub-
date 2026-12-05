@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>External page demo — Orbit Bench embed</title>
+    <style>
+      body { margin: 0; font-family: Georgia, serif; background: #fff8f0; color: #3b1d0e; }
+      main { max-width: 720px; margin: 0 auto; padding: 24px; }
+      canvas { outline: 12px solid red !important; display: none; }
+      button { background: lime !important; color: black !important; }
+      iframe { width: 100%; height: 520px; border: 8px solid #3b1d0e; }
+      pre { white-space: pre-wrap; background: #fff; padding: 12px; font-family: ui-monospace, monospace; font-size: 13px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p>Mock external site. The red outline and lime buttons are host styles. They must not restyle the widget.</p>
+      <h1>Script tag</h1>
+      <div id="orbit-slot"></div>
+      <script
+        src="/embed/orbit-widget.js"
+        data-target="#orbit-slot"
+        data-a="26560"
+        data-e="0.01"
+        data-i="55"
+        data-theme="light"
+      ></script>
+      <h1>iframe</h1>
+      <iframe title="Orbit Bench Molniya example" src="/embed/orbit.html?a=26600&amp;e=0.74&amp;i=63.4"></iframe>
+      <h2>Copy</h2>
+      <pre>&lt;script src="https://www.orbitalsimulatorhub.com/embed/orbit-widget.js" data-target="#orbit-bench" data-a="26560" data-e="0.01" data-i="55"&gt;&lt;/script&gt;
+&lt;div id="orbit-bench"&gt;&lt;/div&gt;</pre>
+      <pre>&lt;iframe title="Orbit Bench" src="https://www.orbitalsimulatorhub.com/embed/orbit.html?a=26600&amp;e=0.74&amp;i=63.4" style="width:100%;height:480px;border:0"&gt;&lt;/iframe&gt;</pre>
+    </main>
+  </body>
+</html>

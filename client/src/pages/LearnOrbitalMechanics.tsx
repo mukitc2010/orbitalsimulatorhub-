@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link } from "wouter";
+import { KeplerOrbitSim } from "../components/simulators/KeplerOrbitSim";
 
 const TABS = ["kids", "beginner", "engineer"] as const;
 
@@ -47,6 +48,8 @@ export function LearnOrbitalMechanics() {
           Learn why satellites orbit Earth, how gravity and velocity work in space, and how we predict motion. Pick your level below.
         </p>
       </div>
+
+      <KeplerOrbitSim title="Keplerian orbit: adjust the elements" />
 
       <div className="flex flex-wrap gap-2 border-b border-slate-200 pb-2">
         {TABS.map((t) => (
