@@ -3,6 +3,7 @@
  * This file stores SEO meta tags for each page
  * Can be updated via API for n8n automation
  */
+import { normalizePath } from "../lib/normalizePath";
 
 
 
@@ -522,7 +523,7 @@ export const SEO_CONFIGS: Record<string, SEOConfig> = {
 };
 
 export function getSEOConfig(path: string): SEOConfig | null {
-  const cleanPath = path.split('#')[0];
+  const cleanPath = normalizePath(path);
   if (SEO_CONFIGS[cleanPath]) return SEO_CONFIGS[cleanPath];
 
   const astronautMatch = cleanPath.match(/^\/astronauts\/(.+)$/);
@@ -610,7 +611,7 @@ export function getSEOConfig(path: string): SEOConfig | null {
 }
 
 export function updateSEOConfig(path: string, config: Partial<SEOConfig>): void {
-  const cleanPath = path.split('#')[0];
+  const cleanPath = normalizePath(path);
   if (SEO_CONFIGS[cleanPath]) {
     SEO_CONFIGS[cleanPath] = {
       ...SEO_CONFIGS[cleanPath],

@@ -37,7 +37,7 @@ if (!rootEl) {
         </ErrorBoundary>
       </StrictMode>
     );
-    document.getElementById("seo-static")?.setAttribute("hidden", "hidden");
+    document.getElementById("seo-static")?.remove();
   } catch (err) {
     rootEl.innerHTML = `<div style="padding:20px;font-family:sans-serif;white-space:pre-wrap">App failed to load: ${err instanceof Error ? err.message : String(err)}</div>`;
   }

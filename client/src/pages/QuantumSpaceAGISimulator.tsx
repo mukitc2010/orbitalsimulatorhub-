@@ -64,7 +64,7 @@ export function QuantumSpaceAGISimulator() {
 
   return (
     <main className="mx-auto max-w-7xl p-6">
-      <div className="text-2xl font-bold">Simulator</div>
+      <h1 className="text-2xl font-bold">Simulator</h1>
       <div className="mt-1 text-sm opacity-70">
         Curvature-aware navigation sandbox with Safety Shield + simulated Quantum Assist.
       </div>

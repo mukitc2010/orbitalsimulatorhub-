@@ -26,9 +26,10 @@ function updateSEOConfig(updates: z.infer<typeof seoConfigSchema>): { success: b
   try {
     let content = fs.readFileSync(SEO_CONFIG_FILE, "utf-8");
     const { path: pagePath, ...seoFields } = updates;
-    
-    // Find the SEO_CONFIGS entry for this path
-    const pathKey = pagePath.split('#')[0]; // Remove hash fragments
+
+    // Same key as client/src/lib/normalizePath.ts: strip a trailing slash, keep "/".
+    const rawKey = pagePath.split("?")[0].split("#")[0];
+    const pathKey = rawKey.length > 1 && rawKey.endsWith("/") ? rawKey.replace(/\/+$/, "") || "/" : rawKey || "/";
     const configRegex = new RegExp(
       `"${pathKey.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}":\\s*{([\\s\\S]*?)}`,
       "g"
@@ -62,8 +63,6 @@ function updateSEOConfig(updates: z.infer<typeof seoConfigSchema>): { success: b
       content = content.slice(0, beforeClosing) + newConfig + "\n" + content.slice(beforeClosing);
     } else {
       // Update existing config
-      const pathKey = pagePath.split('#')[0];
-      
       // Update title if provided
       if (seoFields.title) {
         const titleRegex = new RegExp(

@@ -11,7 +11,7 @@ export function QuantumSpaceAGIScenario() {
   return (
     <main className="mx-auto max-w-5xl p-6">
       <div className="flex items-center justify-between">
-        <div className="text-2xl font-bold">Choose Scenario</div>
+        <h1 className="text-2xl font-bold">Choose Scenario</h1>
         <Link href="/quantum-space-agi/sim" className="rounded-2xl border border-white/15 px-4 py-2 hover:border-white/30 transition">
           Continue →
         </Link>
