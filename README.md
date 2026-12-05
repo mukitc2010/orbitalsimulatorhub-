@@ -38,6 +38,8 @@ NODE_ENV=development
 
 If `DATABASE_URL` is not set, the app still runs; satellite/ground-station persistence will use in-memory behavior when the DB is unavailable.
 
+Daily streaks and lab completion stay in the browser. To turn on the optional handle leaderboard or magic-link accounts, set `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, and `VITE_DAILY_LEADERBOARD=true` or `VITE_ACCOUNTS_ENABLED=true`. Use the anon key only. Apply `supabase/migrations/004_learner_progress.sql` (and `005` for accounts) in the Supabase SQL editor. Without those variables the pages still work and the leaderboard stays hidden.
+
 ### Database (optional)
 
 ```bash

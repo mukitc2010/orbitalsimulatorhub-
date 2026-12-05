@@ -48,6 +48,29 @@ export function hohmannDeltaV(r1: number, r2: number) {
     Math.sqrt(MU * (2 / r2 - 1 / a))
   );
 }
+
+/** Signed Hohmann burns and half-ellipse coast time. μ defaults to Earth. Pass SOLAR_MU for a solar transfer. Outward transfers (r2 > r1) match hohmannDeltaV. */
+export function hohmannBurns(r1: number, r2: number, mu = MU) {
+  if (!(r1 > 0) || !(r2 > 0) || !(mu > 0)) throw new Error("Radii and μ must be positive.");
+  const semiMajorKm = (r1 + r2) / 2;
+  const circular = (radius: number) => Math.sqrt(mu / radius);
+  const dv1KmS = Math.sqrt(mu * (2 / r1 - 1 / semiMajorKm)) - circular(r1);
+  const dv2KmS = circular(r2) - Math.sqrt(mu * (2 / r2 - 1 / semiMajorKm));
+  return {
+    semiMajorKm,
+    dv1KmS,
+    dv2KmS,
+    totalKmS: dv1KmS + dv2KmS,
+    tofSeconds: Math.PI * Math.sqrt(semiMajorKm ** 3 / mu),
+  };
+}
+
+/** First draw of the same mixer generateMissions uses, mapped onto a bank length. */
+export function pickFromSeed(seed: string, length: number): number {
+  if (!validChallenge(seed)) throw new Error("Invalid challenge code");
+  if (!Number.isInteger(length) || length < 1) throw new Error("Length must be a positive integer");
+  return Math.floor(seeded(seed)() * length);
+}
 export function parseNumericAnswer(text: string): number | null {
   const trimmed = text.trim();
   if (trimmed.includes(",") &&
