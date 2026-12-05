@@ -3,6 +3,7 @@ import { BLOG_POSTS, type BlogPost } from "../data/blogPosts";
 import { isCurrentNews, newsDateInNewYork } from "../data/freshNews";
 import { getBlogImage, handleImageError } from "../data/blogImages";
 import { ShareBar } from "../components/ShareBar";
+import { blogPostHref } from "../lib/blogHref";
 
 const CATEGORIES: { id: BlogPost["category"]; label: string; emoji: string }[] = [
   { id: "space-agi", label: "Space AGI", emoji: "🧠" },
@@ -51,7 +52,7 @@ export function Blog() {
         <h2 className="text-xl font-bold mb-4" style={{ color: "var(--text-primary)" }}>Latest articles</h2>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {recent.map((post) => (
-            <Link key={post.slug} href={`/blog/${post.slug}`}>
+            <Link key={post.slug} href={blogPostHref(post.slug)}>
               <a className="post-card block rounded-xl border-2 overflow-hidden transition hover:shadow-lg hover:scale-[1.01]" style={{ background: "var(--bg-card)", borderColor: "var(--border-color)" }}>
                 <div className="aspect-video w-full" style={{ background: "linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0ea5e9 100%)" }}>
                   <img

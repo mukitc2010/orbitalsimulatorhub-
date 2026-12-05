@@ -26,7 +26,7 @@ export function NASAStudyGuide() {
           <li><Link href="/learn/how-iss-works"><a className="text-[var(--accent-cyan)] hover:underline font-medium">International Space Station</a></Link> — Orbit, life support, science, crew vehicles.</li>
           <li><Link href="/learn/how-mars-rovers-work"><a className="text-[var(--accent-cyan)] hover:underline font-medium">Mars rovers</a></Link> — Curiosity, Perseverance, landing, navigation, instruments.</li>
           <li><Link href="/learn/how-gps-works"><a className="text-[var(--accent-cyan)] hover:underline font-medium">GPS &amp; navigation</a></Link> — Atomic clocks, trilateration, satellite constellations.</li>
-          <li><Link href="/ai-in-aerospace"><a className="text-[var(--accent-cyan)] hover:underline font-medium">AI in aerospace</a></Link> — Autonomous rovers, mission planning, satellite operations.</li>
+          <li><Link href="/ai-in-space"><a className="text-[var(--accent-cyan)] hover:underline font-medium">AI in aerospace</a></Link> — Autonomous rovers, mission planning, satellite operations.</li>
         </ul>
       </div>
 

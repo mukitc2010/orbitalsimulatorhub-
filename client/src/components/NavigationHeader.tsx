@@ -34,7 +34,7 @@ const BLOG_SUBNAV = [
   { path: "/recommended-books", label: "Books", title: "Recommended space & aerospace books" },
   { path: "/space-shop", label: "Space Shop", title: "NASA t-shirts, toys, books — verified Amazon" },
   { path: "/learn/aerospace", label: "Aerospace", title: "Aerospace reference for students and researchers" },
-  { path: "/ai-in-aerospace", label: "AI in Space", title: "How AI is transforming aerospace and space exploration" },
+  { path: "/ai-in-space", label: "AI in Space", title: "How AI is transforming aerospace and space exploration" },
   { path: "/research", label: "Research", title: "NASA, Newton, orbital mechanics — for students and PhD researchers" },
 ];
 
@@ -81,7 +81,7 @@ type SubnavItem = { path: string; label: string; title: string };
 function isBlogItemActive(location: string, path: string) {
   if (path === "/blog") return location === "/blog" || location.startsWith("/blog/");
   if (path === "/learn/aerospace") return location.startsWith("/learn/aerospace");
-  if (path === "/ai-in-aerospace") return location === "/ai-in-aerospace" || location === "/ai-in-space";
+  if (path === "/ai-in-space") return location === "/ai-in-aerospace" || location === "/ai-in-space";
   if (path === "/research") return location === "/research" || (location.startsWith("/research/") && !isSpaceAgiActive(location));
   return location === path;
 }

@@ -1,6 +1,7 @@
 import { Link } from "wouter";
 import { BLOG_POSTS } from "../data/blogPosts";
 import { isCurrentNews, newsDateInNewYork } from "../data/freshNews";
+import { blogPostHref } from "../lib/blogHref";
 
 /**
  * Space news landing page — targets "space news" keyword.
@@ -30,7 +31,7 @@ export function SpaceNews() {
         {recent.length === 0 && <p style={{ color: "var(--text-secondary)" }}>No planet headlines from the last two days yet. The morning desk adds a new roundup and removes anything two days old.</p>}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
           {recent.map((post) => (
-            <Link key={post.slug} href={`/blog/${post.slug}`}>
+            <Link key={post.slug} href={blogPostHref(post.slug)}>
               <a className="block p-5 rounded-xl border-2 transition hover:shadow-lg hover:scale-[1.01]" style={{ background: "var(--bg-card)", borderColor: "var(--border-color)" }}>
                 <span className="text-xs font-medium uppercase tracking-wide" style={{ color: "var(--accent-cyan)" }}>{post.category.replace("-", " ")}</span>
                 <h3 className="font-bold mt-1 mb-2" style={{ color: "var(--text-primary)" }}>{post.title}</h3>

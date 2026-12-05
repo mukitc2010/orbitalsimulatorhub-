@@ -49,7 +49,7 @@
 | lunar geology | /learn/lunar-geology |
 | Mars rover | /learn/how-mars-rovers-work |
 | SpaceX landing | /learn/how-spacex-lands-rockets |
-| AI in space | /ai-in-aerospace |
+| AI in space | /ai-in-space |
 | quantum physics space | /learn/quantum-space |
 
 ---

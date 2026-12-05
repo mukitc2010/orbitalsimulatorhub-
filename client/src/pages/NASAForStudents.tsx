@@ -23,7 +23,7 @@ export function NASAForStudents() {
           <li><Link href="/learn/orbital-mechanics"><a className="text-[var(--accent-cyan)] hover:underline font-medium">Orbital mechanics</a></Link> — How satellites and spacecraft move; essential for mission design.</li>
           <li><Link href="/learn/nasa-study-guide"><a className="text-[var(--accent-cyan)] hover:underline font-medium">NASA study guide</a></Link> — Missions, timeline, key concepts.</li>
           <li><Link href="/learn/how-satellites-work"><a className="text-[var(--accent-cyan)] hover:underline font-medium">How satellites work</a></Link> — LEO, MEO, GEO; GPS, ISS, Starlink.</li>
-          <li><Link href="/ai-in-aerospace"><a className="text-[var(--accent-cyan)] hover:underline font-medium">AI in aerospace</a></Link> — How NASA uses AI for rovers, navigation, and science.</li>
+          <li><Link href="/ai-in-space"><a className="text-[var(--accent-cyan)] hover:underline font-medium">AI in aerospace</a></Link> — How NASA uses AI for rovers, navigation, and science.</li>
           <li><Link href="/learn/quantum-space"><a className="text-[var(--accent-cyan)] hover:underline font-medium">Quantum physics &amp; space</a></Link> — Atomic clocks, sensors, future tech.</li>
           <li><Link href="/research"><a className="text-[var(--accent-cyan)] hover:underline font-medium">Research hub</a></Link> — References, algorithms, real data for advanced students.</li>
         </ul>

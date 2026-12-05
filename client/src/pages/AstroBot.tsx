@@ -394,7 +394,7 @@ Building your personalized space study plan — ${difficulty} level.
 - Astronaut training + ISS life → /astronauts
 - Lunar geology + Apollo missions → /learn/lunar-geology
 - Planet explorer + solar system → /planets
-- AI in aerospace → /ai-in-aerospace
+- AI in aerospace → /ai-in-space
 - Research hub for PhD level → /research
 
 **Recommended tools:**
@@ -604,7 +604,7 @@ Go to [/planets](/planets) — every planet has its own page with real mission d
 - GRACE satellite pair: AI detected groundwater changes from orbit
 
 🎯 **Try This:**
-Read more at [/ai-in-aerospace](/ai-in-aerospace)
+Read more at [/ai-in-space](/ai-in-space)
 
 *Want a quiz on AI in space? Or want to explore specific missions?*`;
   }

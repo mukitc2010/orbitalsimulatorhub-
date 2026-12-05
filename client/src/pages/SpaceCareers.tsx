@@ -92,7 +92,7 @@ export function SpaceCareers() {
           <strong>Learn more:</strong>{" "}
           <Link href="/learn/aerospace"><a className="text-[var(--accent-cyan)] hover:underline">Aerospace reference</a></Link>
           {" · "}
-          <Link href="/ai-in-aerospace"><a className="text-[var(--accent-cyan)] hover:underline">AI in Aerospace</a></Link>
+          <Link href="/ai-in-space"><a className="text-[var(--accent-cyan)] hover:underline">AI in Aerospace</a></Link>
           {" · "}
           <Link href="/research"><a className="text-[var(--accent-cyan)] hover:underline">Research hub</a></Link>
           {" · "}

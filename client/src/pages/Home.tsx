@@ -5,6 +5,7 @@ import { ShareBar } from "../components/ShareBar";
 import { EARTH_RADIUS_KM, MU_EARTH_KM3_S2 } from "../../../shared/const";
 import { HOME_FEED } from "../data/homeFeed";
 import { getBlogImage } from "../data/blogImages";
+import { blogPostHref } from "../lib/blogHref";
 
 const HomeSpaceScene = lazy(() => import("../components/HomeSpaceScene").then((module) => ({ default: module.HomeSpaceScene })));
 
@@ -13,7 +14,7 @@ const FEATURES = [
   { href: "/simulator/ai-astronaut-robot", icon: "🤖", title: "AI Robot Lab", desc: "Build and train AI space robots. Humanoid, rover, vision AI.", color: "purple" },
   { href: "/astrobot", icon: "🤖", title: "AstroBot", desc: "Your AI Space Professor. Orbital mechanics, satellites, missions.", color: "gold" },
   { href: "/learn/orbital-mechanics", icon: "🧠", title: "Orbital Mechanics", desc: "Master orbits, escape velocity, Hohmann transfer.", color: "cyan" },
-  { href: "/ai-in-aerospace", icon: "🚀", title: "AI in Space", desc: "Autonomous spacecraft, Mars rover AI, Space AGI.", color: "pink" },
+  { href: "/ai-in-space", icon: "🚀", title: "AI in Space", desc: "Autonomous spacecraft, Mars rover AI, Space AGI.", color: "pink" },
   { href: "/research/space-agi-lab", icon: "🔬", title: "Space-AGI Lab", desc: "5 pillars, humanoid robotics, multi-gravity AGI, live swarm simulator.", color: "cyan" },
   { href: "/marketing-ai-agent", icon: "📣", title: "Marketing AI Agent", desc: "Launch campaigns, content strategy, brand messaging, and growth ideas.", color: "pink" },
 ];
@@ -42,7 +43,7 @@ const LATEST_POSTS = HOME_FEED;
 // Build dynamic updates: latest 3 blog posts first, then featured research, then static links
 function getTodaysUpdates() {
   const latest = LATEST_POSTS.slice(0, 3).map((p) => ({
-    href: `/blog/${p.slug}`,
+    href: blogPostHref(p.slug),
     label: `🆕 ${p.title.length > 45 ? p.title.slice(0, 42) + "…" : p.title}`,
     desc: p.excerpt.slice(0, 80) + (p.excerpt.length > 80 ? "…" : ""),
     isNew: true,
@@ -70,7 +71,7 @@ const EXPLORE_BY_TOPIC = [
   { href: "/research/space-agi-math", icon: "🧮", title: "Space-AGI Math" },
   { href: "/research/asi-astronaut-mathematics", icon: "🛰", title: "ASI Astronaut Math" },
   { href: "/learn/quantum-space", icon: "⚛", title: "Quantum & Space" },
-  { href: "/ai-in-aerospace", icon: "🤖", title: "AI in Aerospace" },
+  { href: "/ai-in-space", icon: "🤖", title: "AI in Aerospace" },
   { href: "/learn/orbital-mechanics", icon: "🌌", title: "Orbital mechanics" },
   { href: "/formulas-library", icon: "🧮", title: "Formulas & calculators" },
   { href: "/calculators", icon: "📐", title: "Orbit calculator" },
@@ -173,7 +174,7 @@ export function Home() {
         </section>
         {latestPost && (
           <section className="mb-6 animate-fade-in-up">
-            <Link href={`/blog/${latestPost.slug}`}>
+            <Link href={blogPostHref(latestPost.slug)}>
               <a className="block rounded-2xl border overflow-hidden transition hover:opacity-95" style={{ background: "rgba(0,217,255,0.08)", borderColor: "rgba(0,217,255,0.35)" }}>
                 <div className="flex flex-col sm:flex-row">
                   <div className="sm:w-2/5 min-h-[160px] sm:min-h-[200px] relative">
@@ -288,7 +289,7 @@ export function Home() {
           </p>
           <div className="grid gap-3 md:grid-cols-3">
             {latestResearch.map((post) => (
-              <Link key={post.slug} href={`/blog/${post.slug}`}>
+              <Link key={post.slug} href={blogPostHref(post.slug)}>
                 <a className="block rounded-xl p-4 transition hover:opacity-95" style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.08)" }}>
                   <div className="text-[11px] font-semibold uppercase tracking-wider mb-2" style={{ color: "var(--accent-cyan)" }}>
                     {new Date(post.date).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" })}
@@ -426,7 +427,7 @@ export function Home() {
             <span className="text-xs font-medium" style={{ color: "var(--accent-cyan)" }}>Learn more →</span>
           </a>
         </Link>
-          <Link href="/ai-in-aerospace">
+          <Link href="/ai-in-space">
             <a className="home-card block rounded-xl p-4">
             <h3 className="text-sm font-bold uppercase tracking-wider mb-2" style={{ color: "var(--accent-pink)" }}>🚀 #1 AI + Space Platform</h3>
             <p className="text-sm mb-2" style={{ color: "var(--text-primary)" }}>AI controls satellites • Autonomous spacecraft • Mars rover AI • Space AGI</p>
@@ -517,7 +518,7 @@ export function Home() {
           {LATEST_POSTS.slice(0, 6).map((post, i) => {
             const isNewest = i === 0;
             return (
-              <Link key={post.slug} href={`/blog/${post.slug}`}>
+              <Link key={post.slug} href={blogPostHref(post.slug)}>
                 <a className="block rounded-xl border-2 overflow-hidden transition hover:shadow-lg hover:scale-[1.02] relative" style={{ background: isNewest ? "rgba(0,217,255,0.06)" : "var(--bg-surface)", borderColor: isNewest ? "var(--accent-cyan)" : "var(--border-color)" }}>
                   {isNewest && <span className="absolute top-2 left-2 z-10 text-xs font-bold px-2 py-0.5 rounded" style={{ background: "var(--accent-cyan)", color: "#0f172a" }}>LATEST</span>}
                   <div className="aspect-video w-full bg-slate-200">
@@ -568,7 +569,7 @@ export function Home() {
           <Link href="/research/space-agi-math"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>Space-AGI Math</a></Link>
           <Link href="/formulas-library"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>Orbital formulas</a></Link>
           <Link href="/learn/quantum-space"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>Quantum computing</a></Link>
-          <Link href="/ai-in-aerospace"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>AI in space</a></Link>
+          <Link href="/ai-in-space"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>AI in space</a></Link>
           <Link href="/research/future-civilization"><a className="px-2 py-1 rounded text-sm" style={{ background: "var(--bg-surface)", color: "var(--text-primary)" }}>Future tech</a></Link>
         </div>
       </section>

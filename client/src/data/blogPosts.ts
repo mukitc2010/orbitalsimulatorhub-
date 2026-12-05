@@ -800,7 +800,7 @@ Quantum tech will enable:
 - Quantum internet
 - Ultra-secure communication
 
-Dive deeper in our [Quantum physics & space](/learn/quantum-space) page and [AI in aerospace](/ai-in-aerospace) for how AI and quantum tech shape the future of space.`,
+Dive deeper in our [Quantum physics & space](/learn/quantum-space) page and [AI in aerospace](/ai-in-space) for how AI and quantum tech shape the future of space.`,
     category: "astronomy-lessons",
     date: "2026-02-17",
     tags: ["quantum physics", "satellites", "atomic clocks", "GPS", "quantum sensors"],
@@ -1816,7 +1816,7 @@ AI-based astronaut robots are not a distant dream—they are the engineering imp
 
 - [AI Astronaut Robot Simulator](/simulator/ai-astronaut-robot) — Build and train your space robot
 - [Space-AGI Lab](/research/space-agi-lab) — 5 pillars of autonomous space intelligence
-- [AI in Aerospace](/ai-in-aerospace) — How AI transforms space missions`,
+- [AI in Aerospace](/ai-in-space) — How AI transforms space missions`,
     category: "space-agi",
     date: "2026-03-05",
     tags: ["AI astronaut robots", "Space robotics", "AGI", "NASA", "computer vision", "humanoid robots"],
@@ -6567,7 +6567,7 @@ Building neuro-symbolic systems for space requires:
 
 Neuro-symbolic AI represents the most credible path toward both artificial general intelligence and autonomous space systems. By combining the best of both paradigms, we get systems that can perceive like a neural network and reason like a scientist.
 
-**Explore AI in space at our [AI in Aerospace](/ai-in-aerospace) hub and try the [Space-AGI Engineering Lab](/research/space-agi-lab).**
+**Explore AI in space at our [AI in Aerospace](/ai-in-space) hub and try the [Space-AGI Engineering Lab](/research/space-agi-lab).**
 
 **Recommended Reading:**
 - [Artificial Intelligence: A Modern Approach](https://www.amazon.com/dp/0134610997?tag=hubdepot-20)
@@ -6893,7 +6893,7 @@ As spacecraft AI grows more capable, the alignment challenge intensifies. The re
 
 AGI alignment isn't just a philosophical concern — it's an engineering requirement for autonomous space systems. Every autonomous spacecraft needs provably safe behavior boundaries, runtime monitoring, and graceful degradation. Getting alignment right is the difference between a successful Mars mission and a very expensive piece of space debris.
 
-**Explore AI safety in our [Space-AGI Engineering Lab](/research/space-agi-lab) and learn about [AI in Aerospace](/ai-in-aerospace).**
+**Explore AI safety in our [Space-AGI Engineering Lab](/research/space-agi-lab) and learn about [AI in Aerospace](/ai-in-space).**
 
 **Recommended Reading:**
 - [The Alignment Problem](https://www.amazon.com/dp/0393635821?tag=hubdepot-20)

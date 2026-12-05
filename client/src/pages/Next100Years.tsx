@@ -49,7 +49,7 @@ export function Next100Years() {
       <section className="rounded-xl border-2 border-slate-200 bg-white p-6 shadow-sm">
         <h2 className="text-xl font-bold text-slate-800 mb-4">Key Technologies</h2>
         <ul className="list-disc pl-6 space-y-1 text-slate-700">
-          <li>Autonomous spacecraft &amp; AI (see <Link href="/ai-in-aerospace"><a className="text-[var(--accent-cyan)] hover:underline">AI in Aerospace</a></Link>)</li>
+          <li>Autonomous spacecraft &amp; AI (see <Link href="/ai-in-space"><a className="text-[var(--accent-cyan)] hover:underline">AI in Aerospace</a></Link>)</li>
           <li>Quantum navigation &amp; communication (<Link href="/learn/quantum-space"><a className="text-[var(--accent-cyan)] hover:underline">Quantum Space</a></Link>)</li>
           <li>Nuclear propulsion</li>
           <li>In-situ resource utilization</li>

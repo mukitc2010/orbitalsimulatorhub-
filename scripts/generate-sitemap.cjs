@@ -92,7 +92,6 @@ const staticPages = [
   { loc: "/missions/timeline", priority: "0.75", changefreq: "monthly" },
 
   // Other
-  { loc: "/ai-in-aerospace", priority: "0.85", changefreq: "weekly" },
   { loc: "/ai-in-space", priority: "0.85", changefreq: "weekly" },
   { loc: "/space-quiz", priority: "0.75", changefreq: "monthly" },
   { loc: "/quiz/orbital-mechanics", priority: "0.7", changefreq: "monthly" },
@@ -169,11 +168,16 @@ for (const m of missions) {
   xml += `  <url><loc>${SITE}/missions/${m}</loc><lastmod>${TODAY}</lastmod><changefreq>monthly</changefreq><priority>${pri}</priority></url>\n`;
 }
 
+// Blog URLs that 301 elsewhere. Only the target pages stay in the sitemap.
+const SITEMAP_EXCLUDED_SLUGS = new Set([
+  "leo-vs-meo-vs-geo-complete-comparison-chart",
+]);
+
 // ALL blog posts
 xml += `\n  <!-- ALL ${posts.length} BLOG POSTS -->\n`;
 const seen = new Set();
 for (const p of posts) {
-  if (seen.has(p.slug)) continue;
+  if (seen.has(p.slug) || SITEMAP_EXCLUDED_SLUGS.has(p.slug)) continue;
   seen.add(p.slug);
   xml += `  <url><loc>${SITE}/blog/${p.slug}</loc><lastmod>${p.date}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>\n`;
 }

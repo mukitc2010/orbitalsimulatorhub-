@@ -66,7 +66,7 @@ export function SpaceAGIDoctrine() {
         <Link href="/research">
           <a className="px-4 py-2 rounded-lg bg-[var(--accent-cyan)]/20 text-slate-800 font-medium hover:bg-[var(--accent-cyan)]/30">Research Hub</a>
         </Link>
-        <Link href="/ai-in-aerospace">
+        <Link href="/ai-in-space">
           <a className="px-4 py-2 rounded-lg bg-[var(--accent-cyan)]/20 text-slate-800 font-medium hover:bg-[var(--accent-cyan)]/30">AI in Aerospace</a>
         </Link>
         <Link href="/simulator">

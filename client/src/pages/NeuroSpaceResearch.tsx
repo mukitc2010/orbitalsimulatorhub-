@@ -211,7 +211,7 @@ export function NeuroSpaceResearch() {
           <Link href="/simulator"><a className="px-4 py-2 rounded-lg bg-white border border-slate-200 text-slate-800 font-medium text-sm hover:border-[var(--accent-cyan)]">3D Orbit Simulator</a></Link>
           <Link href="/learn/orbital-mechanics"><a className="px-4 py-2 rounded-lg bg-white border border-slate-200 text-slate-800 font-medium text-sm hover:border-[var(--accent-cyan)]">Orbital Mechanics</a></Link>
           <Link href="/learn/quantum-space"><a className="px-4 py-2 rounded-lg bg-white border border-slate-200 text-slate-800 font-medium text-sm hover:border-[var(--accent-cyan)]">Quantum & Space</a></Link>
-          <Link href="/ai-in-aerospace"><a className="px-4 py-2 rounded-lg bg-white border border-slate-200 text-slate-800 font-medium text-sm hover:border-[var(--accent-cyan)]">AI in Aerospace</a></Link>
+          <Link href="/ai-in-space"><a className="px-4 py-2 rounded-lg bg-white border border-slate-200 text-slate-800 font-medium text-sm hover:border-[var(--accent-cyan)]">AI in Aerospace</a></Link>
           <Link href="/formulas-library"><a className="px-4 py-2 rounded-lg bg-white border border-slate-200 text-slate-800 font-medium text-sm hover:border-[var(--accent-cyan)]">Formulas Library</a></Link>
           <Link href="/research"><a className="px-4 py-2 rounded-lg bg-white border border-slate-200 text-slate-800 font-medium text-sm hover:border-[var(--accent-cyan)]">Research Hub</a></Link>
         </div>

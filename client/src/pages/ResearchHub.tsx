@@ -65,7 +65,7 @@ const CATEGORIES = [
       { href: "/research/future-civilization", label: "Future of Space Civilization", summary: "From Earth orbit to interstellar — humanity's next chapter." },
       { href: "/research/next-100-years", label: "Next 100 Years of Humanity", summary: "Strategic roadmap 2025–2125 for space exploration." },
       { href: "/research/neuro-space", label: "Neuro-Space & Light-Speed", summary: "Autonomous spacecraft, relativistic limits, future doctrine." },
-      { href: "/ai-in-aerospace", label: "AI in Aerospace", summary: "Autonomous spacecraft, Mars AI, mission planning." },
+      { href: "/ai-in-space", label: "AI in Aerospace", summary: "Autonomous spacecraft, Mars AI, mission planning." },
     ],
   },
   {
