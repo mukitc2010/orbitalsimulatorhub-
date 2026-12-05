@@ -13,7 +13,7 @@
     "dev:api": "node --import tsx server/_core/api-only.ts",
     "dev:swarm": "cd space-agi-swarm-backend && .venv/Scripts/python -m uvicorn main:app --reload --port 8000",
     "build": "tsc -p tsconfig.server.json && vite build",
-    "build:client": "npm run generate:rss && vite build && node -e \"import('fs').then(fs => fs.copyFileSync('dist/index.html','dist/404.html'))\"",
+    "build:client": "npm run generate:rss && node --import tsx scripts/generate-sitemap.ts && vite build && vite build --config vite.embed.config.ts && node --import tsx scripts/prerender.ts && node scripts/verify-prerender.mjs && node -e \"import('fs').then(fs => fs.copyFileSync('dist/index.html','dist/404.html'))\"",
     "deploy": "vercel --prod",
     "deploy:preview": "vercel",
     "generate:rss": "node scripts/generate-rss.js",

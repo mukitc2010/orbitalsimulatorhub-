@@ -5,6 +5,8 @@ import { Route, Switch } from "wouter";
 import { NavigationHeader } from "./components/NavigationHeader";
 import { Footer } from "./components/Footer";
 import { SEOHead } from "./components/SEOHead";
+import { TOPIC_PATHS } from "./data/topicArticles";
+import { TopicArticle } from "./pages/TopicArticle";
 
 
 const SpaceMathGame = lazy(() => import("./pages/SpaceMathGame").then((m) => ({ default: m.SpaceMathGame })));
@@ -184,6 +186,9 @@ function App() {
           <Route path="/astronauts/:slug" component={AstronautProfile} />
           <Route path="/planets" component={PlanetHub} />
           <Route path="/planets/:slug" component={PlanetDetail} />
+          {TOPIC_PATHS.map((topicPath) => (
+            <Route key={topicPath} path={topicPath} component={TopicArticle} />
+          ))}
           <Route component={NotFound} />
         </Switch>
         </Suspense>

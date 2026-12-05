@@ -1,6 +1,7 @@
 import { Link } from "wouter";
 import { AnimatedSolarSystem3D } from "../components/AnimatedSolarSystem3D";
 import { SolarSystemLesson } from "../components/SolarSystemLesson";
+import { HohmannTransferSim } from "../components/simulators/HohmannTransferSim";
 
 export function HowSolarSystemWorks() {
   return (
@@ -232,6 +233,7 @@ export function HowSolarSystemWorks() {
         {/* Hohmann Transfer */}
         <div>
           <h2 className="text-2xl font-bold text-slate-800 mb-4">🔄 Hohmann Transfer Orbits</h2>
+          <HohmannTransferSim title="Earth-orbit Hohmann: the same two-burn ellipse" />
           <p className="text-slate-700 mb-4">
             NASA uses Hohmann transfer orbits to efficiently move spacecraft between planets. This is the most fuel-efficient way to travel!
           </p>

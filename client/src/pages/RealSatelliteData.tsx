@@ -1,4 +1,5 @@
 import { Link } from "wouter";
+import { GroundTrackSim } from "../components/simulators/GroundTrackSim";
 
 export function RealSatelliteData() {
   return (
@@ -9,6 +10,8 @@ export function RealSatelliteData() {
           Real data for the International Space Station, Starlink, GPS satellites, and weather satellites. Altitude, speed, orbital period, and what each is used for.
         </p>
       </div>
+
+      <GroundTrackSim title="Where those satellites fly over Earth" />
 
       <section className="rounded-xl border-2 border-[var(--accent-cyan)]/50 bg-white p-6 shadow-sm">
         <h2 className="text-xl font-bold text-slate-800 mb-4">International Space Station (ISS)</h2>

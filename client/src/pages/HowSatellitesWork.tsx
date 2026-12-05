@@ -1,4 +1,5 @@
 import { Link } from "wouter";
+import { GroundTrackSim } from "../components/simulators/GroundTrackSim";
 
 export function HowSatellitesWork() {
   return (
@@ -9,6 +10,8 @@ export function HowSatellitesWork() {
           Satellites orbit Earth (or other bodies) and provide communications, navigation, weather data, and science. Learn how they stay in orbit, what types exist, and how we use them.
         </p>
       </div>
+
+      <GroundTrackSim title="Coverage from altitude and elevation" initialAltitudeKm={550} initialInclinationDeg={53} initialMinElevationDeg={25} />
 
       <div className="rounded-xl bg-slate-50 border border-slate-200 p-6 space-y-4">
         <h2 className="text-xl font-bold text-slate-800">Why don&apos;t satellites fall?</h2>

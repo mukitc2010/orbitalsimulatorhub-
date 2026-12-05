@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 import { useLocation } from "wouter";
 import { getSEOConfig } from "../data/seo-config";
+import { canonicalUrl, getRouteMeta } from "../seo/routeMeta";
 
 const DEFAULT_TITLE = "Orbital Mechanics Simulator — Free 3D Satellite Orbit Simulator | NASA & Space Study";
 const DEFAULT_DESCRIPTION = "Free orbital mechanics simulator: 3D satellite orbits, AI swarm collision avoidance, 110+ space articles, 500+ astronaut profiles, planet explorer, NASA missions, Space AGI research. ISS 7.66 km/s, Starlink, Mars. No signup.";
@@ -49,19 +50,29 @@ export function SEOHead() {
     let cancel = false;
 
     void (async () => {
-      let config = getSEOConfig(cleanPath);
-      if (cleanPath.startsWith("/blog/") && !cleanPath.startsWith("/blog/category/")) {
+      let routeMeta = getRouteMeta(cleanPath);
+      if (!routeMeta && cleanPath.startsWith("/blog/") && !cleanPath.startsWith("/blog/category/")) {
         const { blogPostSEO } = await import("../data/blogSeo");
-        config = blogPostSEO(cleanPath) ?? config;
+        const blog = blogPostSEO(cleanPath);
+        if (blog) {
+          routeMeta = {
+            path: cleanPath,
+            title: blog.title,
+            description: blog.description,
+            h1: (blog.ogTitle || blog.title).split(/\s[|–—-]\s/)[0].trim(),
+          };
+        }
       }
+      const config = getSEOConfig(cleanPath);
       if (cancel) return;
 
-      const title = config?.title ?? DEFAULT_TITLE;
-      const description = config?.description ?? DEFAULT_DESCRIPTION;
-      const keywords = config?.keywords ?? "";
-      const ogTitle = config?.ogTitle ?? config?.title ?? title;
-      const ogDescription = config?.ogDescription ?? config?.description ?? description;
-      const fullUrl = `${SITE_URL}${cleanPath || "/"}`;
+      const isHome = cleanPath === "/";
+      const title = routeMeta?.title ?? (isHome ? DEFAULT_TITLE : "Page not found | Orbit Bench");
+      const description = routeMeta?.description ?? (isHome ? DEFAULT_DESCRIPTION : "This address is not a lesson on Orbital Simulator Hub.");
+      const keywords = isHome || config ? (config?.keywords ?? "") : "";
+      const ogTitle = routeMeta?.title ?? title;
+      const ogDescription = routeMeta?.description ?? description;
+      const fullUrl = canonicalUrl(cleanPath);
 
       document.title = title;
       prevTitle.current = title;
@@ -84,6 +95,9 @@ export function SEOHead() {
       setMeta("twitter:image", OG_IMAGE);
 
       setLink("canonical", fullUrl);
+      document.querySelectorAll('link[rel="alternate"][hreflang]').forEach((node) => {
+        (node as HTMLLinkElement).href = fullUrl;
+      });
 
       setJsonLd("seo-website", {
         "@context": "https://schema.org",

@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link } from "wouter";
 import { FAQSchema } from "../components/FAQSchema";
+import { HohmannTransferSim } from "../components/simulators/HohmannTransferSim";
 
 const MU_KM = 398600.4418;
 const R_EARTH_KM = 6371;
@@ -48,6 +49,8 @@ export function Calculators() {
         <p className="text-sm text-slate-600 mb-4">Minimum speed needed to escape a planet&apos;s gravity. Choose planet, enter altitude.</p>
         <EscapeCalcPlanet />
       </section>
+
+      <HohmannTransferSim />
 
       <section className="rounded-xl border-2 border-[var(--accent-cyan)]/50 bg-white p-6 shadow-sm">
         <h2 className="text-xl font-bold text-slate-800 mb-2">🚀 Hohmann transfer calculator</h2>

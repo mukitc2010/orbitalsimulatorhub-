@@ -1,4 +1,5 @@
 import { Link } from "wouter";
+import { KeplerOrbitSim } from "../components/simulators/KeplerOrbitSim";
 
 interface OrbitComparison {
   name: string;
@@ -53,6 +54,8 @@ export function CompareOrbits() {
           Side-by-side comparison of Low Earth Orbit, Medium Earth Orbit, and Geostationary Orbit. See the differences in altitude, speed, period, and uses.
         </p>
       </div>
+
+      <KeplerOrbitSim title="Same physics as the table: LEO, MEO, and GEO" initialAltitudeKm={400} initialInclinationDeg={51.6} />
 
       <div className="rounded-xl bg-blue-50 border-2 border-blue-200 p-4 mb-6">
         <p className="text-sm text-slate-700">
