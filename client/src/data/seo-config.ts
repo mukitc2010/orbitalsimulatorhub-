@@ -1429,6 +1429,20 @@ export const SEO_CONFIGS: Record<string, SEOConfig> = {
     keywords: "Hohmann transfer delta-v, Earth Mars porkchop",
     lastUpdated: "2026-12-05T00:00:00Z",
   },
+  "/community": {
+    path: "/community",
+    title: "Community | Orbital Simulator Hub",
+    description: "Free space-learning topics on Orbital Simulator Hub. No separate app and no account required.",
+    keywords: "space community, orbital mechanics students",
+    lastUpdated: "2026-12-05T00:00:00Z",
+  },
+  "/community/guidelines": {
+    path: "/community/guidelines",
+    title: "Community Guidelines | Orbital Simulator Hub",
+    description: "Kind, on-topic, and safe for students. No real names on the public board.",
+    keywords: "community guidelines, kids space site",
+    lastUpdated: "2026-12-05T00:00:00Z",
+  },
   "/labs/slingshot": {
     path: "/labs/slingshot",
     title: "Gravity Slingshot Lab | Orbital Simulator Hub",

@@ -90,6 +90,8 @@ const MarketingAIAgent = lazy(() => import("./pages/MarketingAIAgent").then((m) 
 const Welcome = lazy(() => import("./pages/Welcome").then((m) => ({ default: m.Welcome })));
 const PrivacyPolicy = lazy(() => import("./pages/PrivacyPolicy").then((m) => ({ default: m.PrivacyPolicy })));
 const Account = lazy(() => import("./pages/Account").then((m) => ({ default: m.Account })));
+const CommunityPage = lazy(() => import("./pages/Community").then((m) => ({ default: m.Community })));
+const CommunityGuidelines = lazy(() => import("./pages/Community").then((m) => ({ default: m.CommunityGuidelines })));
 const DailyChallenge = lazy(() => import("./pages/DailyChallenge").then((m) => ({ default: m.DailyChallenge })));
 const Labs = lazy(() => import("./pages/Labs").then((m) => ({ default: m.Labs })));
 const LaunchLab = lazy(() => import("./pages/LaunchLab").then((m) => ({ default: m.LaunchLab })));
@@ -150,6 +152,8 @@ function App() {
           <Route path="/welcome" component={Welcome} />
           <Route path="/privacy-policy" component={PrivacyPolicy} />
           <Route path="/account" component={Account} />
+          <Route path="/community/guidelines" component={CommunityGuidelines} />
+          <Route path="/community" component={CommunityPage} />
           <Route path="/learn/aerospace" component={AerospaceReference} />
           <Route path="/formulas-library" component={FormulaLibrary} />
           <Route path="/satellites" component={RealSatelliteData} />
