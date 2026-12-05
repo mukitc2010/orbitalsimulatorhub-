@@ -3,6 +3,7 @@ import { Link, useRoute } from "wouter";
 import { getPostBySlug, getRecentPosts } from "../data/blogPosts";
 import { BlogContent } from "../components/BlogContent";
 import { getBlogImage, handleImageError } from "../data/blogImages";
+import { SEO_CONFIGS } from "../data/seo-config";
 import { ShareBar } from "../components/ShareBar";
 
 const SITE_NAME = "Orbital Simulator Hub";
@@ -17,9 +18,10 @@ export function BlogPost() {
     if (!post) return;
     const prevTitle = document.title;
     const prevDesc = document.querySelector('meta[name="description"]')?.getAttribute("content") ?? "";
-    document.title = `${post.title} | ${SITE_NAME}`;
+    const mapped = SEO_CONFIGS[`/blog/${post.slug}`];
+    document.title = mapped?.title ?? `${post.title} | ${SITE_NAME}`;
     const descEl = document.querySelector('meta[name="description"]') as HTMLMetaElement | null;
-    if (descEl) descEl.content = post.excerpt;
+    if (descEl) descEl.content = mapped?.description ?? post.excerpt;
 
     // Article/NewsArticle schema for rich results & AI citation
     const isNews = post.category === "nasa-news";

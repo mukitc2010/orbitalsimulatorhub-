@@ -1,10 +1,13 @@
 import { normalizePath } from "../lib/normalizePath";
 import { getPostBySlug } from "./blogPosts";
-import type { SEOConfig } from "./seo-config";
+import { SEO_CONFIGS, type SEOConfig } from "./seo-config";
 
 export function blogPostSEO(cleanPath: string): SEOConfig | null {
   const path = normalizePath(cleanPath);
-  const slug = path.replace(/^\/blog\//, "").replace(/\/+$/, "");
+  const mapped = SEO_CONFIGS[path];
+  if (mapped) return mapped;
+  let slug = path.replace(/^\/blog\//, "");
+  while (slug.endsWith("/")) slug = slug.slice(0, -1);
   const post = getPostBySlug(slug);
   if (!post) return null;
   return {
