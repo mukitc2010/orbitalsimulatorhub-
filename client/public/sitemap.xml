@@ -66,6 +66,11 @@
   <url><loc>https://www.orbitalsimulatorhub.com/play</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.orbitalsimulatorhub.com/welcome</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.orbitalsimulatorhub.com/privacy-policy</loc><lastmod>2026-12-05</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://www.orbitalsimulatorhub.com/daily</loc><lastmod>2026-12-05</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.orbitalsimulatorhub.com/labs</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.orbitalsimulatorhub.com/labs/launch</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.orbitalsimulatorhub.com/labs/hohmann</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.orbitalsimulatorhub.com/labs/slingshot</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
   <!-- BLOG CATEGORIES -->
   <url><loc>https://www.orbitalsimulatorhub.com/blog/category/space-agi</loc><lastmod>2026-12-05</lastmod><changefreq>daily</changefreq><priority>0.85</priority></url>

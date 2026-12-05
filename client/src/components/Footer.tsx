@@ -7,6 +7,8 @@ const footerLinks = [
   { href: "/learn/nasa-for-kids", label: "Space for kids" },
   { href: "/ai-in-space", label: "AI in space" },
   { href: "/learn/satellite-tutorial", label: "Satellite tutorial" },
+  { href: "/daily", label: "Daily challenge" },
+  { href: "/labs", label: "Labs" },
   { href: "/space-quiz", label: "Space quiz" },
   { href: "/simulator", label: "Simulator" },
   { href: "/blog", label: "Blog" },

@@ -89,6 +89,11 @@ const Next100Years = lazy(() => import("./pages/Next100Years").then((m) => ({ de
 const MarketingAIAgent = lazy(() => import("./pages/MarketingAIAgent").then((m) => ({ default: m.MarketingAIAgent })));
 const Welcome = lazy(() => import("./pages/Welcome").then((m) => ({ default: m.Welcome })));
 const PrivacyPolicy = lazy(() => import("./pages/PrivacyPolicy").then((m) => ({ default: m.PrivacyPolicy })));
+const DailyChallenge = lazy(() => import("./pages/DailyChallenge").then((m) => ({ default: m.DailyChallenge })));
+const Labs = lazy(() => import("./pages/Labs").then((m) => ({ default: m.Labs })));
+const LaunchLab = lazy(() => import("./pages/LaunchLab").then((m) => ({ default: m.LaunchLab })));
+const HohmannLab = lazy(() => import("./pages/HohmannLab").then((m) => ({ default: m.HohmannLab })));
+const SlingshotLab = lazy(() => import("./pages/SlingshotLab").then((m) => ({ default: m.SlingshotLab })));
 
 function App() {
   return (
@@ -104,6 +109,11 @@ function App() {
         <Switch>
           <Route path="/" component={Home} />
           <Route path="/games/space-math" component={SpaceMathGame} />
+          <Route path="/daily" component={DailyChallenge} />
+          <Route path="/labs/launch" component={LaunchLab} />
+          <Route path="/labs/hohmann" component={HohmannLab} />
+          <Route path="/labs/slingshot" component={SlingshotLab} />
+          <Route path="/labs" component={Labs} />
           <Route path="/play" component={PlayLearn} />
           <Route path="/simulator" component={Simulator} />
           <Route path="/simulator/mission-control" component={OrbitMissionControl} />

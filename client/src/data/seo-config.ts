@@ -1401,6 +1401,41 @@ export const SEO_CONFIGS: Record<string, SEOConfig> = {
     ogTitle: "Why Don't Satellites Fall? Orbital Speed vs Gravity",
     lastUpdated: "2026-12-05T00:00:00Z",
   },
+  "/daily": {
+    path: "/daily",
+    title: "Daily Space Challenge | Orbital Simulator Hub",
+    description: "One free orbit puzzle a day. Local streak, spoiler-free share grid, no account required.",
+    keywords: "daily space challenge, orbit puzzle, free orbital mechanics practice",
+    lastUpdated: "2026-12-05T00:00:00Z",
+  },
+  "/labs": {
+    path: "/labs",
+    title: "Guided Orbit Labs | Orbital Simulator Hub",
+    description: "Free labs for circular orbit speed, escape speed, Hohmann transfers, and gravity assists.",
+    keywords: "orbit lab, Hohmann transfer lab, gravity assist lesson, escape velocity",
+    lastUpdated: "2026-12-05T00:00:00Z",
+  },
+  "/labs/launch": {
+    path: "/labs/launch",
+    title: "Launch Lab | Orbital Simulator Hub",
+    description: "Match circular speed and escape speed with live orbital telemetry. Free, in the browser.",
+    keywords: "circular orbit velocity, escape velocity lab",
+    lastUpdated: "2026-12-05T00:00:00Z",
+  },
+  "/labs/hohmann": {
+    path: "/labs/hohmann",
+    title: "Hohmann Transfer Lab | Orbital Simulator Hub",
+    description: "Compute both Hohmann burns and the coast time, then read an Earth–Mars porkchop plot.",
+    keywords: "Hohmann transfer delta-v, Earth Mars porkchop",
+    lastUpdated: "2026-12-05T00:00:00Z",
+  },
+  "/labs/slingshot": {
+    path: "/labs/slingshot",
+    title: "Gravity Slingshot Lab | Orbital Simulator Hub",
+    description: "See how a planetary flyby changes heliocentric speed. Free gravity-assist lab.",
+    keywords: "gravity assist, slingshot velocity gain",
+    lastUpdated: "2026-12-05T00:00:00Z",
+  },
 
 };
 

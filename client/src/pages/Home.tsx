@@ -20,6 +20,8 @@ const FEATURES = [
 ];
 
 const QUICK_LINKS = [
+  { href: "/daily", label: "Daily challenge" },
+  { href: "/labs", label: "Guided labs" },
   { href: "/astronauts", label: "Astronauts" },
   { href: "/planets", label: "Planets" },
   { href: "/missions", label: "Missions" },

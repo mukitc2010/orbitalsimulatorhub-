@@ -144,6 +144,8 @@ export function NavigationHeader() {
         <nav className="flex flex-wrap gap-1 items-center" aria-label="Primary">
           <NavLink path="/" label="Home" title={NAV[0].title} location={location} />
           <NavLink path="/games/space-math" label="Orbit Score" title={NAV[1].title} location={location} />
+          <NavLink path="/daily" label="Daily" title="Daily Space Challenge — one free orbit puzzle, local streak" location={location} />
+          <NavLink path="/labs" label="Labs" title="Guided labs — launch, Hohmann, and gravity assist" location={location} />
           <NavLink path="/planets" label="Planets" title={NAV[2].title} location={location} />
           <NavMenu
             label="Simulator"
