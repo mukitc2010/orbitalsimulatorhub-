@@ -1,7 +1,7 @@
 /**
  * Expanded AstroBot Knowledge Base
  * Covers all website topics: NASA, Newton, Quantum Physics, Astrophysics, Orbital Mechanics
- * Auto-updated via n8n with AI-generated topics
+ * Extra AstroBot reference notes.
  */
 
 export interface AstroBotKnowledge {

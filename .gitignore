@@ -7,7 +7,6 @@ node_modules/
 dist/
 client/dist/
 build/
-community/.next/
 *.tsbuildinfo
 
 # Environment

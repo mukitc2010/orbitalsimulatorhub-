@@ -1,5 +1,5 @@
 /**
- * Research Content API endpoints for n8n automation
+ * Research content API endpoints.
  * REST API endpoints to add research content for PhD students and researchers
  */
 import express from "express";

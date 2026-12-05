@@ -1,5 +1,5 @@
 /**
- * Blog API endpoints for n8n automation
+ * Blog API endpoints for adding posts to the canonical JSON file.
  * REST API endpoints to add blog posts programmatically
  */
 import express from "express";

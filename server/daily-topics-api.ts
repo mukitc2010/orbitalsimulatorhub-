@@ -1,5 +1,5 @@
 /**
- * Daily Topics API endpoints for n8n automation
+ * Daily topic API endpoints.
  * REST API endpoints to add daily featured topics
  */
 import express from "express";

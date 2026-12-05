@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Automated Blog Posting Script
- * Can be called by n8n or run manually
+ * Run manually. Skips a topic that already has a canonical post.
  * 
  * Usage:
  *   node scripts/auto-post-blog.js --category nasa-news --title "Your Title"

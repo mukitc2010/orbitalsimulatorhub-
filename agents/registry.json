@@ -55,22 +55,22 @@
       "id": "platform",
       "group": "product",
       "charter": "agents/roles/platform.md",
-      "owns": ["server/**", "api/**", "drizzle/**", "space-agi-swarm-backend/**", "n8n/**"],
+      "owns": ["server/**", "api/**", "drizzle/**", "space-agi-swarm-backend/**"],
       "checks": ["npm run test:run", "npm run build"]
     },
     {
       "id": "community",
       "group": "product",
       "charter": "agents/roles/community.md",
-      "owns": ["community/app/**", "community/components/**", "community/lib/**", "community/supabase/**", "community/middleware.ts"],
-      "checks": ["npm run build --prefix community"]
+      "owns": ["supabase/migrations/**"],
+      "checks": ["npm run test:run"]
     },
     {
       "id": "astronaut-robot",
       "group": "product",
       "charter": "agents/roles/astronaut-robot.md",
-      "owns": ["ai-astronaut-simulator/**", "client/src/components/RobotSimulationScene.tsx", "client/src/components/RobotSimulationScene.css", "client/src/pages/AIAstronautRobotSimulator.tsx"],
-      "checks": ["npm run build", "npm run build --prefix ai-astronaut-simulator"]
+      "owns": ["client/src/components/RobotSimulationScene.tsx", "client/src/components/RobotSimulationScene.css", "client/src/pages/AIAstronautRobotSimulator.tsx"],
+      "checks": ["npm run build"]
     },
     {
       "id": "quality-security",

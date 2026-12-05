@@ -1,5 +1,5 @@
 /**
- * AstroBot Knowledge API endpoints for n8n automation
+ * AstroBot knowledge API endpoints.
  * REST API endpoints to update AstroBot's knowledge base
  * + AstroBot AGI Chat endpoint
  */

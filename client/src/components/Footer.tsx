@@ -48,15 +48,6 @@ export function Footer() {
               {label}
             </Link>
           ))}
-          <a
-            href={import.meta.env.VITE_COMMUNITY_URL || "http://localhost:3001"}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-medium transition"
-            style={{ color: "var(--text-secondary)" }}
-          >
-            Community
-          </a>
         </div>
         <p className="mt-2 text-center text-sm font-medium" style={{ color: "var(--text-secondary)" }}>
           PhD researchers:{" "}

@@ -1,5 +1,5 @@
 /**
- * SEO API endpoints for n8n automation
+ * SEO API endpoints.
  * REST API endpoints to update SEO meta tags for pages
  */
 import express from "express";

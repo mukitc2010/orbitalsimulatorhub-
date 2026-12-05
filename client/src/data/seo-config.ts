@@ -1,7 +1,7 @@
 /**
  * SEO Configuration for Pages
  * This file stores SEO meta tags for each page
- * Can be updated via API for n8n automation
+ * Page titles and descriptions for the public site.
  */
 import { normalizePath } from "../lib/normalizePath";
 
