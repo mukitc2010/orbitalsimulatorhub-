@@ -1,4 +1,4 @@
-import { useLayoutEffect, useRef } from "react";
+import { useEffect, useRef } from "react";
 import { useLocation } from "wouter";
 import { normalizePath } from "../lib/normalizePath";
 
@@ -41,7 +41,7 @@ export function SEOHead() {
   const cleanPath = normalizePath(path);
   const prevTitle = useRef(document.title);
 
-  useLayoutEffect(() => {
+  useEffect(() => {
     let cancel = false;
 
     const apply = (config: { title?: string; description?: string; keywords?: string; ogTitle?: string; ogDescription?: string } | null, noindexPaths: Set<string>) => {
@@ -81,6 +81,7 @@ export function SEOHead() {
       else document.querySelector('link[rel="canonical"]')?.remove();
     };
 
+    const run = () => {
     void import("../data/seo-config").then(({ getSEOConfig, NOINDEX_PATHS }) => {
       if (cancel) return;
       apply(getSEOConfig(cleanPath), NOINDEX_PATHS);
@@ -91,6 +92,16 @@ export function SEOHead() {
         });
       }
     });
+    };
+    if (typeof requestIdleCallback === "function") {
+      const id = requestIdleCallback(run, { timeout: 1500 });
+      return () => {
+        cancel = true;
+        cancelIdleCallback(id);
+        document.title = prevTitle.current;
+      };
+    }
+    run();
 
     return () => {
       cancel = true;

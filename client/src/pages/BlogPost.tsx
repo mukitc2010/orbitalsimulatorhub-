@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useRoute } from "wouter";
 import { getPostBySlug, getRecentPosts, loadPostBody } from "../data/blogPosts";
 import { BlogContent } from "../components/BlogContent";
-import { getBlogImage, handleImageError } from "../data/blogImages";
+import { getBlogImage } from "../data/blogImages";
 import { SEO_CONFIGS } from "../data/seo-config";
 import { ShareBar } from "../components/ShareBar";
 import { blogPostHref } from "../lib/blogHref";
@@ -80,15 +80,10 @@ export function BlogPost() {
     );
   }
 
-  const imageUrl = getBlogImage(post);
-
   return (
     <div className="max-w-4xl mx-auto space-y-8">
       <article className="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm">
-        <div className="aspect-video w-full" style={{ background: "linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0ea5e9 100%)" }}>
-          <img src={imageUrl} alt={post.title} className="w-full h-full object-cover" onError={handleImageError} />
-        </div>
-        <div className="p-8">
+        <div className="p-8" style={{ minHeight: "70vh" }}>
           <div className="mb-4">
             <span className="text-xs text-slate-500 uppercase tracking-wide">{post.category.replace("-", " ")}</span>
             <span className="text-slate-400 mx-2">·</span>

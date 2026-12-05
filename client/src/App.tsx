@@ -1,11 +1,14 @@
 import { lazy, Suspense } from "react";
 import { Home } from "./pages/Home";
 import { NotFound } from "./pages/NotFound";
-import { Route, Router, Switch } from "wouter";
+import { Link, Route, Router, Switch, useLocation } from "wouter";
 import { NavigationHeader } from "./components/NavigationHeader";
 import { Footer } from "./components/Footer";
+import { BlogHero } from "./components/BlogHero";
 import { SEOHead } from "./components/SEOHead";
+import { Deferred } from "./lib/defer";
 import { useNormalizedLocation } from "./lib/normalizedLocation";
+import { normalizePath } from "./lib/normalizePath";
 
 
 const SpaceMathGame = lazy(() => import("./pages/SpaceMathGame").then((m) => ({ default: m.SpaceMathGame })));
@@ -85,9 +88,20 @@ const LaunchLab = lazy(() => import("./pages/LaunchLab").then((m) => ({ default:
 const HohmannLab = lazy(() => import("./pages/HohmannLab").then((m) => ({ default: m.HohmannLab })));
 const SlingshotLab = lazy(() => import("./pages/SlingshotLab").then((m) => ({ default: m.SlingshotLab })));
 
-function App() {
+function blogSlug(path: string): string {
+  const clean = normalizePath(path);
+  if (!clean.startsWith("/blog/")) return "";
+  const slug = clean.slice("/blog/".length);
+  if (!slug || slug.startsWith("category/") || slug.includes("/")) return "";
+  return slug;
+}
+
+function Shell() {
+  const [path] = useLocation();
+  const clean = normalizePath(path);
+  const slug = blogSlug(path);
+  const isSimulator = clean === "/simulator";
   return (
-    <Router hook={useNormalizedLocation}>
     <div className="app-shell min-h-screen blueprint-bg flex flex-col">
       <div className="ambient-orb ambient-orb-1" />
       <div className="ambient-orb ambient-orb-2" />
@@ -95,7 +109,13 @@ function App() {
       <SEOHead />
       <NavigationHeader />
       <main className="container mx-auto px-4 py-6 max-w-7xl flex-1 relative">
-        <Suspense fallback={<div className="min-h-[40vh]" />}>
+        {isSimulator && (
+          <p className="subhead lcp-subhead">
+            Orbit Simulator: add LEO, MEO, GEO satellites and watch real physics. <Link href="/simulator/swarm"><span className="text-[var(--accent-cyan)] font-medium hover:underline">Swarm Simulator</span></Link>: AI collision avoidance with 500+ satellites. <Link href="/simulator/ai-astronaut-robot"><span className="text-[#a78bfa] font-medium hover:underline">AI Astronaut Robot Simulator</span></Link>: build and train space robots. <Link href="/quantum-space-agi/sim"><span className="text-[#a78bfa] font-medium hover:underline">Quantum Space AGI</span></Link>: black hole flybys with quantum-assisted optimization.
+          </p>
+        )}
+        {slug ? <BlogHero slug={slug} /> : null}
+        <Suspense fallback={isSimulator ? <div className="simulator-stage rounded-xl bg-slate-950" aria-hidden="true" /> : <div className="min-h-[40vh]" />}>
         <Switch>
           <Route path="/" component={Home} />
           <Route path="/games/space-math" component={SpaceMathGame} />
@@ -179,8 +199,15 @@ function App() {
         </Switch>
         </Suspense>
       </main>
-      <Footer />
+      <Deferred><Footer /></Deferred>
     </div>
+  );
+}
+
+function App() {
+  return (
+    <Router hook={useNormalizedLocation}>
+      <Shell />
     </Router>
   );
 }

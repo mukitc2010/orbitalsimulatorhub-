@@ -160,10 +160,6 @@ export function Simulator() {
         </div>
         </div>
       </section>
-      <p className="subhead">
-        Orbit Simulator: add LEO, MEO, GEO satellites and watch real physics. <Link href="/simulator/swarm"><span className="text-[var(--accent-cyan)] font-medium hover:underline">Swarm Simulator</span></Link>: AI collision avoidance with 500+ satellites. <Link href="/simulator/ai-astronaut-robot"><span className="text-[#a78bfa] font-medium hover:underline">AI Astronaut Robot Simulator</span></Link>: build and train space robots. <Link href="/quantum-space-agi/sim"><span className="text-[#a78bfa] font-medium hover:underline">Quantum Space AGI</span></Link>: black hole flybys with quantum-assisted optimization.
-      </p>
-
       <section className="rounded-xl bg-slate-50 border border-slate-200 p-4" aria-label="How to use the simulator">
         <h2 className="text-sm font-bold text-slate-700 mb-3">How to use</h2>
         <ol className="grid sm:grid-cols-3 gap-4 text-sm text-slate-700 list-none pl-0">
@@ -213,13 +209,13 @@ export function Simulator() {
             </Link>
           </div>
           {show3d ? (
-            <Suspense fallback={<div className="h-[520px] rounded-xl bg-slate-950" aria-hidden="true" />}>
+            <Suspense fallback={<div className="simulator-stage rounded-xl bg-slate-950" aria-hidden="true" />}>
               <EarthVisualization satellites={satellites} scale={SCALE} />
             </Suspense>
           ) : (
             <button
               type="button"
-              className="flex h-[520px] w-full items-center justify-center rounded-xl bg-slate-950 text-sm font-semibold text-cyan-200"
+              className="simulator-stage flex items-center justify-center rounded-xl bg-slate-950 text-sm font-semibold text-cyan-200"
               onClick={() => setShow3d(true)}
             >
               Start 3D view

@@ -4,7 +4,11 @@ import { ErrorBoundary } from "./ErrorBoundary";
 import { ThemeProvider } from "./lib/ThemeContext";
 import App from "./App";
 
-void import("./index.css");
+function loadStyles() {
+  void import("./index.css");
+}
+if (typeof requestIdleCallback === "function") requestIdleCallback(loadStyles, { timeout: 1200 });
+else setTimeout(loadStyles, 1);
 
 // Apply saved theme before React renders to prevent flash
 (function () {

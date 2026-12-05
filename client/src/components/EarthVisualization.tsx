@@ -300,7 +300,7 @@ export function EarthVisualization({
   const [animated,setAnimated]=useState(()=>!window.matchMedia?.("(prefers-reduced-motion: reduce)").matches);
   useEffect(()=>{const media=window.matchMedia?.("(prefers-reduced-motion: reduce)");if(!media)return;const change=()=>setAnimated(!media.matches);media.addEventListener("change",change);return()=>media.removeEventListener("change",change)},[]);
   return (
-    <div className="simulator-visualization colorful-orbit-view w-full h-[520px] rounded-2xl overflow-hidden border" aria-label="Interactive 3D Earth orbit visualization" data-background-motion={animated ? "playing" : "paused"}>
+    <div className="simulator-stage simulator-visualization colorful-orbit-view w-full rounded-2xl overflow-hidden border" aria-label="Interactive 3D Earth orbit visualization" data-background-motion={animated ? "playing" : "paused"}>
       <div className="simulator-hud simulator-hud-top-left">
         <span className="simulator-hud-dot" />
         LIVE ORBITAL VIEW
