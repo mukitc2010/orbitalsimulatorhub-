@@ -31,7 +31,7 @@ npm run agents:check
 - `client/` — React 19, Tailwind, and Three.js
 - `server/` — Express API
 - `shared/` — shared constants
-- `supabase/migrations/` — community schema (001–004) and a sandbox-only drop script (005). Do not run 005 against production until the owner approves it.
+- `supabase/migrations/` — community schema `001`–`003`, plus unnumbered `seed.sql` and `full-setup.sql`. `006_drop_main_site_tables.sql` is sandbox-only. Do not run it against production until the owner approves it. Numbers `004` and `005` are left for other work.
 - `drizzle/` — optional MySQL schema
 - `docs/` — research notes
 - `scripts/` — blog, sitemap, RSS, and news tools
