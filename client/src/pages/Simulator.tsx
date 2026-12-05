@@ -1,4 +1,5 @@
 import { lazy, Suspense, useState, useCallback, useRef, useEffect } from "react";
+import { createPortal } from "react-dom";
 import { Link } from "wouter";
 import type { SatelliteState } from "../components/EarthVisualization";
 
@@ -29,6 +30,7 @@ export function Simulator() {
   const [satellites, setSatellites] = useState<SatelliteState[]>([]);
   const [playing, setPlaying] = useState(false);
   const [show3d, setShow3d] = useState(false);
+  const [stageHost, setStageHost] = useState<HTMLElement | null>(null);
   const [speedIdx, setSpeedIdx] = useState(0);
   const satellitesRef = useRef<SatelliteState[]>([]);
   satellitesRef.current = satellites;
@@ -65,6 +67,20 @@ export function Simulator() {
       orbitalElements: el,
     });
   }, [addSatellite]);
+
+  useEffect(() => {
+    const host = document.getElementById("simulator-stage");
+    setStageHost(host);
+    const button = host?.querySelector("button");
+    const start = () => setShow3d(true);
+    button?.addEventListener("click", start);
+    return () => button?.removeEventListener("click", start);
+  }, []);
+
+  useEffect(() => {
+    const button = stageHost?.querySelector("button");
+    if (button) button.hidden = show3d;
+  }, [show3d, stageHost]);
 
   // Execute ASI Mission Control orders arriving as a deep link,
   // e.g. /simulator?deploy=LEO,MEO,GEO&play=1&speed=4 (see /asi-mission-control)
@@ -133,15 +149,23 @@ export function Simulator() {
     );
   }, [speedIdx]);
 
-  return (
+  const rest = (
     <div className="space-y-6">
       <FAQSchema items={SIMULATOR_FAQS} />
+      {show3d && stageHost
+        ? createPortal(
+            <Suspense fallback={null}>
+              <EarthVisualization satellites={satellites} scale={SCALE} />
+            </Suspense>,
+            stageHost,
+          )
+        : null}
       <section className="mission-control-banner rounded-3xl p-6 md:p-8 border overflow-hidden relative">
         <div className="mission-control-grid" aria-hidden="true" />
         <div className="relative z-10 flex flex-wrap items-center justify-between gap-4">
           <div>
             <p className="text-xs uppercase tracking-[0.22em] font-semibold mb-2" style={{ color: "var(--accent-cyan)" }}>Orbital mission control</p>
-            <h1 className="headline">3D Orbit Simulator</h1>
+            <h2 className="headline">3D Orbit Simulator</h2>
             <p className="subhead mt-2 max-w-3xl">Add LEO, MEO, and GEO satellites, then inspect their trajectories, period, and velocity using transparent two-body estimates.</p>
           </div>
         <div className="flex items-center gap-3">
@@ -208,19 +232,6 @@ export function Simulator() {
               <a className="text-xs text-[var(--accent-cyan)] font-medium hover:underline">Compare Earth vs Mars orbit →</a>
             </Link>
           </div>
-          {show3d ? (
-            <Suspense fallback={<div className="simulator-stage rounded-xl bg-slate-950" aria-hidden="true" />}>
-              <EarthVisualization satellites={satellites} scale={SCALE} />
-            </Suspense>
-          ) : (
-            <button
-              type="button"
-              className="simulator-stage flex items-center justify-center rounded-xl bg-slate-950 text-sm font-semibold text-cyan-200"
-              onClick={() => setShow3d(true)}
-            >
-              Start 3D view
-            </button>
-          )}
           <p className="text-xs text-slate-500 mt-1 mb-2" aria-hidden="true">
             What you&apos;re seeing: you&apos;re looking at Earth from space. Each dot is a satellite; the line behind it is the path it has taken.
           </p>
@@ -288,6 +299,8 @@ export function Simulator() {
       />
     </div>
   );
+  const restHost = document.getElementById("simulator-rest");
+  return restHost ? createPortal(rest, restHost) : null;
 }
 
 const GLOSSARY_TERMS: { term: string; definition: string }[] = [

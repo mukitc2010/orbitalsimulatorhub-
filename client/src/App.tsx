@@ -1,4 +1,4 @@
-import { lazy, Suspense } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 import { Home } from "./pages/Home";
 import { NotFound } from "./pages/NotFound";
 import { Link, Route, Router, Switch, useLocation } from "wouter";
@@ -95,6 +95,32 @@ function blogSlug(path: string): string {
   return slug;
 }
 
+function SimulatorSlot() {
+  const [arm, setArm] = useState(false);
+  useEffect(() => {
+    let cancel = false;
+    const start = () => {
+      if (!cancel) setArm(true);
+    };
+    const onInteract = () => start();
+    window.addEventListener("pointerdown", onInteract, { once: true });
+    window.addEventListener("keydown", onInteract, { once: true });
+    let idleId = 0;
+    let timer = 0;
+    if (typeof requestIdleCallback === "function") idleId = requestIdleCallback(start, { timeout: 2000 });
+    else timer = window.setTimeout(start, 1);
+    return () => {
+      cancel = true;
+      window.removeEventListener("pointerdown", onInteract);
+      window.removeEventListener("keydown", onInteract);
+      if (idleId) cancelIdleCallback(idleId);
+      if (timer) window.clearTimeout(timer);
+    };
+  }, []);
+  if (!arm) return null;
+  return <Suspense fallback={null}><Simulator /></Suspense>;
+}
+
 function Shell() {
   const [path] = useLocation();
   const clean = normalizePath(path);
@@ -109,12 +135,21 @@ function Shell() {
       <NavigationHeader />
       <main className="container mx-auto px-4 py-6 max-w-7xl flex-1 relative">
         {isSimulator && (
-          <p className="subhead lcp-subhead">
-            Orbit Simulator: add LEO, MEO, GEO satellites and watch real physics. <Link href="/simulator/swarm"><span className="text-[var(--accent-cyan)] font-medium hover:underline">Swarm Simulator</span></Link>: AI collision avoidance with 500+ satellites. <Link href="/simulator/ai-astronaut-robot"><span className="text-[#a78bfa] font-medium hover:underline">AI Astronaut Robot Simulator</span></Link>: build and train space robots. <Link href="/quantum-space-agi/sim"><span className="text-[#a78bfa] font-medium hover:underline">Quantum Space AGI</span></Link>: black hole flybys with quantum-assisted optimization.
-          </p>
+          <>
+            <h1 className="lcp-title">3D Orbit Simulator</h1>
+            <p className="subhead lcp-subhead">
+              Orbit Simulator: add LEO, MEO, GEO satellites and watch real physics. <Link href="/simulator/swarm"><span className="text-[var(--accent-cyan)] font-medium hover:underline">Swarm Simulator</span></Link>: AI collision avoidance with 500+ satellites. <Link href="/simulator/ai-astronaut-robot"><span className="text-[#a78bfa] font-medium hover:underline">AI Astronaut Robot Simulator</span></Link>: build and train space robots. <Link href="/quantum-space-agi/sim"><span className="text-[#a78bfa] font-medium hover:underline">Quantum Space AGI</span></Link>: black hole flybys with quantum-assisted optimization.
+            </p>
+            <div className="simulator-stage" id="simulator-stage">
+              <button type="button" className="flex h-full w-full items-center justify-center bg-transparent text-sm font-semibold text-cyan-200">
+                Start 3D view
+              </button>
+            </div>
+            <div id="simulator-rest" className="simulator-rest" style={{ minHeight: 3800 }} />
+          </>
         )}
         {slug ? <BlogHero slug={slug} /> : null}
-        <Suspense fallback={isSimulator ? <div className="simulator-stage rounded-xl bg-slate-950" style={{ minHeight: "120vh" }} aria-hidden="true" /> : slug ? <div style={{ minHeight: "100vh" }} /> : <div className="min-h-[40vh]" />}>
+        <Suspense fallback={slug ? <div style={{ minHeight: "100vh" }} /> : <div className="min-h-[40vh]" />}>
         <Switch>
           <Route path="/" component={Home} />
           <Route path="/games/space-math" component={SpaceMathGame} />
@@ -124,7 +159,7 @@ function Shell() {
           <Route path="/labs/slingshot" component={SlingshotLab} />
           <Route path="/labs" component={Labs} />
           <Route path="/play" component={PlayLearn} />
-          <Route path="/simulator" component={Simulator} />
+          <Route path="/simulator" component={SimulatorSlot} />
           <Route path="/simulator/mission-control" component={OrbitMissionControl} />
           <Route path="/asi-mission-control" component={ASIMissionControl} />
           <Route path="/simulator/swarm" component={SpaceAGISwarmSimulator} />

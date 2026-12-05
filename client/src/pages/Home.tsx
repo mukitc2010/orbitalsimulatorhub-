@@ -1,9 +1,25 @@
-import { lazy, Suspense } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 import { Link } from "wouter";
 import { ShareBar } from "../components/ShareBar";
 import { EARTH_RADIUS_KM, MU_EARTH_KM3_S2 } from "../../../shared/const";
 
 const HomeRest = lazy(() => import("./HomeRest").then((m) => ({ default: m.HomeRest })));
+
+function BelowHero() {
+  const [arm, setArm] = useState(false);
+  useEffect(() => {
+    const start = () => setArm(true);
+    if (typeof requestIdleCallback === "function") {
+      const id = requestIdleCallback(start, { timeout: 2000 });
+      return () => cancelIdleCallback(id);
+    }
+    const id = window.setTimeout(start, 1);
+    return () => window.clearTimeout(id);
+  }, []);
+  const hold = <div style={{ minHeight: "40rem" }} aria-hidden="true" />;
+  if (!arm) return hold;
+  return <Suspense fallback={hold}><HomeRest /></Suspense>;
+}
 
 const LEO_ALTITUDE_KM = 400;
 const LEO_RADIUS_KM = EARTH_RADIUS_KM + LEO_ALTITUDE_KM;
@@ -25,7 +41,7 @@ export function Home() {
             <Link href="/simulator">
               <a className="mt-5 inline-flex w-fit rounded-full bg-cyan-300 px-5 py-2.5 text-sm font-semibold text-slate-950">Launch the simulator</a>
             </Link>
-            <div className="mt-4">
+            <div className="home-hero-share mt-4">
               <ShareBar compact path="/simulator" title={shareTitle} />
             </div>
             <p className="mt-4 text-lg font-semibold text-cyan-100">
@@ -33,9 +49,7 @@ export function Home() {
             </p>
           </div>
         </section>
-        <Suspense fallback={null}>
-          <HomeRest />
-        </Suspense>
+        <BelowHero />
       </div>
     </div>
   );

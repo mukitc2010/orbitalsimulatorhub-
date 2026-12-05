@@ -797,7 +797,11 @@ button:focus-visible {
   width: 100%;
   height: 520px;
   min-height: 520px;
+  margin: 0;
+  padding: 0;
+  border: 0;
   box-sizing: border-box;
+  appearance: none;
 }
 .animate-delay-1 { animation-delay: 0.1s; }
 .animate-delay-2 { animation-delay: 0.2s; }

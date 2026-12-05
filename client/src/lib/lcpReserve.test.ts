@@ -10,8 +10,9 @@ it("reserves the simulator stage and paints its heading from the entry shell", (
   const html = readFileSync(resolve(root, "index.html"), "utf8");
   const stage = readFileSync(resolve(root, "src/pages/Simulator.tsx"), "utf8");
   expect(app).toContain("Orbit Simulator: add LEO, MEO, GEO satellites and watch real physics.");
-  expect(app).toContain('className="simulator-stage');
-  expect(stage).toContain('className="simulator-stage');
+  expect(app).toContain('id="simulator-stage"');
+  expect(app).toContain("Start 3D view");
+  expect(stage).toContain('document.getElementById("simulator-stage")');
   expect(html).toContain(".simulator-stage { width: 100%;");
   expect(html).toContain("min-height: 520px");
 });
