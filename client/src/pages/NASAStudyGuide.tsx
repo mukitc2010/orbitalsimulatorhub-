@@ -1,4 +1,5 @@
 import { Link } from "wouter";
+import { NASAStudyGuideExpansion } from "../components/expansions/NASAStudyGuideExpansion";
 
 export function NASAStudyGuide() {
   return (
@@ -29,6 +30,8 @@ export function NASAStudyGuide() {
           <li><Link href="/ai-in-aerospace"><a className="text-[var(--accent-cyan)] hover:underline font-medium">AI in aerospace</a></Link> — Autonomous rovers, mission planning, satellite operations.</li>
         </ul>
       </div>
+
+      <NASAStudyGuideExpansion />
 
       <div className="rounded-xl border-2 border-[var(--accent-cyan)] bg-[var(--accent-cyan)]/5 p-6">
         <h2 className="text-lg font-bold text-slate-800 mb-2">Practice &amp; tools</h2>

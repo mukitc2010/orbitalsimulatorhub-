@@ -1,5 +1,6 @@
 import { Link } from "wouter";
 import { useState } from "react";
+import { SpaceExperimentsExpansion } from "../components/expansions/SpaceExperimentsExpansion";
 
 interface Experiment {
   title: string;
@@ -175,6 +176,8 @@ export function SpaceExperiments() {
           </div>
         ))}
       </div>
+
+      <SpaceExperimentsExpansion />
 
       <div className="rounded-xl bg-gradient-to-br from-cyan-50 to-blue-50 border-2 border-[var(--accent-cyan)] p-6">
         <h2 className="text-xl font-bold text-slate-800 mb-3">🚀 Try the Simulator!</h2>

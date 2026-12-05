@@ -1,4 +1,5 @@
 import { Link } from "wouter";
+import { Next100YearsExpansion } from "../components/expansions/Next100YearsExpansion";
 
 /**
  * Authority page: Next 100 Years of Humanity
@@ -45,6 +46,8 @@ export function Next100Years() {
           </div>
         </div>
       </section>
+
+      <Next100YearsExpansion />
 
       <section className="rounded-xl border-2 border-slate-200 bg-white p-6 shadow-sm">
         <h2 className="text-xl font-bold text-slate-800 mb-4">Key Technologies</h2>

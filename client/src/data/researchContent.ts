@@ -366,20 +366,20 @@ See NASA JSC Valkyrie program, Georgia Tech AMBER Lab, IEEE-RAS proceedings.`,
     title: "Nuclear Electric Propulsion: NASA SR-1 Freedom and the Future of Deep Space Engineering",
     type: "discovery",
     category: "aerospace",
-    summary: "Analysis of NASA's SR-1 Freedom nuclear-propelled Mars mission (launch 2028), closed Brayton cycle power conversion, and how nuclear electric propulsion transforms deep space mission design.",
+    summary: "Analysis of NASA's SR-1 Freedom fission-powered Mars mission (targeting a late-2028 launch), closed Brayton cycle power conversion, and how nuclear electric propulsion transforms deep space mission design.",
     content: `# Nuclear Electric Propulsion: SR-1 Freedom Mission Analysis
 
 ## Overview
 
-NASA's Space Reactor-1 Freedom (SR-1 Freedom), announced March 2026, will be the first nuclear-propelled spacecraft to exit Earth's sphere of influence. Launching December 2028, it demonstrates Nuclear Electric Propulsion (NEP) — a technology that fundamentally changes the calculus of deep space mission design.
+NASA's Space Reactor-1 Freedom (SR-1 Freedom), introduced in March 2026, is described by NASA as the first fission-powered spacecraft to travel beyond Earth orbit. Targeting launch in late 2028, it demonstrates Nuclear Electric Propulsion (NEP) — a fission reactor generating electricity for electric thrusters. It is not a nuclear thermal rocket. NEP changes the calculus of deep space mission design.
 
 ## Mission Architecture
 
 ### Power System
-- Reactor: 20+ kW HALEU (High-Assay Low-Enriched Uranium) fission reactor
+- Reactor: HALEU (High-Assay Low-Enriched Uranium) fission reactor, 20 kW electric
 - Power Conversion: Closed Brayton cycle
-- Propulsion: Xenon ion thrusters
-- Payload: 3x Ingenuity-class helicopters + science instruments
+- Propulsion: Advanced Electric Propulsion System, 12 kW Hall thruster, on a 48 kW Power and Propulsion Element
+- Payload: SkyFall, three Mars helicopters evolved from Ingenuity, with ground-penetrating radar and imagers
 
 ### Brayton Cycle Efficiency
 \\\`
@@ -394,7 +394,7 @@ The closed Brayton cycle achieves higher efficiency than thermoelectric converte
 | System | Isp (seconds) | Thrust (N) |
 |--------|--------------|-----------|
 | Chemical (LOX/LH2) | 450 | 10⁵-10⁷ |
-| Xenon Ion | 3,000-12,000 | 0.01-1 |
+| Electric (Hall to gridded ion, typical) | 1,500-10,000 | 0.01-1 |
 | Nuclear Thermal | 800-900 | 10⁴-10⁶ |
 
 ### Tsiolkovsky Equation
@@ -402,20 +402,20 @@ The closed Brayton cycle achieves higher efficiency than thermoelectric converte
 Δv = Isp × g₀ × ln(m₀/m_f)
 \\\`
 
-With Isp 10-25x higher than chemical propulsion, ion thrusters achieve equivalent Δv with exponentially less propellant mass.
+With Isp several times higher than chemical propulsion, electric thrusters achieve equivalent Δv with far less propellant mass.
 
-## Testing Heritage (2025)
+## Related Nuclear Thermal Testing (2025, not part of SR-1)
 
-NASA completed 100+ cold-flow tests at Marshall Space Flight Center:
-- Full-scale nuclear rocket reactor prototype
-- First such tests since 1960s NERVA program
-- Validated stable hydrogen flow
-- Confirmed safe operation without dangerous oscillations
-- Produced the most detailed flow data for a flight-like space reactor in 50+ years
+NASA completed 100+ cold-flow tests at Marshall Space Flight Center on a different technology, nuclear thermal propulsion:
+- Full-scale, non-nuclear, flight-like reactor engineering development unit (built by BWXT)
+- First such testing of a flight reactor engineering development unit since the 1960s
+- Flowed gaseous nitrogen or helium (not hydrogen) to reproduce reactor flow conditions
+- Showed the design was not susceptible to destructive flow-induced vibration
+- Produced some of the most detailed flow responses for a flight-like space reactor in 50+ years
 
 ## Mission Impact Analysis
 
-### SR-1 Freedom (2028): Unmanned Mars demonstration, 20 kW
+### SR-1 Freedom (late 2028 target): Uncrewed Mars flyby and SkyFall delivery, 20 kW electric
 ### Cargo Precursor (2030s): 100+ kW, pre-position supplies at Mars
 ### Crewed Transit (2035+): MW-class, potentially reducing Mars transit from 9 to 3-4 months
 
@@ -432,6 +432,7 @@ NASA completed 100+ cold-flow tests at Marshall Space Flight Center:
 See NASA STMD Nuclear Propulsion program, Marshall Space Flight Center test reports, and BWXT reactor development.`,
     keywords: ["nuclear propulsion", "SR-1 Freedom", "NASA", "ion thruster", "Brayton cycle", "NEP", "HALEU", "Mars mission", "space engineering"],
     references: [
+      { title: "NASA: Space Reactor-1 Freedom", url: "https://www.nasa.gov/mission/space-reactor-1-freedom/", source: "NASA", type: "website" },
       { title: "NASA SR-1 Freedom Mission", url: "https://www.nasaspaceflight.com/2026/03/nasa-sr1-freedom-mars-2028/", source: "NASASpaceFlight", type: "website" },
       { title: "NASA Space Nuclear Propulsion Testing", url: "https://www.nasa.gov/directorates/stmd/tech-demo-missions-program/space-nuclear-propulsion-snp/nasa-testing-advances-space-nuclear-propulsion-capabilities/", source: "NASA", type: "website" },
       { title: "BWXT Nuclear Propulsion Cold-Flow Tests", url: "https://www.executivegov.com/articles/nasa-nuclear-propulsion-cold-flow-test-bwxt", source: "ExecutiveGov", type: "paper" }
@@ -442,11 +443,11 @@ See NASA STMD Nuclear Propulsion program, Marshall Space Flight Center test repo
       { name: "Ion Thrust", equation: "F = ṁ × v_exhaust = P_beam × 2 / v_exhaust", description: "Ion thruster force as a function of beam power and exhaust velocity" }
     ],
     dataPoints: [
-      { label: "SR-1 Reactor Power", value: "20+", unit: "kW", source: "NASA" },
-      { label: "Xenon Ion Isp", value: "3000-12000", unit: "seconds", source: "NASA" },
+      { label: "SR-1 Reactor Power", value: "20", unit: "kW electric", source: "NASA" },
+      { label: "Electric Thruster Isp (typical range)", value: "1500-10000", unit: "seconds", source: "Typical Hall to gridded-ion range" },
       { label: "Chemical Rocket Isp", value: "300-450", unit: "seconds", source: "NASA" },
-      { label: "Cold-Flow Tests Completed", value: "100+", unit: "tests", source: "Marshall SFC" },
-      { label: "Mars Arrival", value: "~1", unit: "year after launch", source: "NASA" }
+      { label: "Nuclear Thermal Cold-Flow Tests (not SR-1)", value: "100+", unit: "tests", source: "Marshall SFC" },
+      { label: "Target Mars Arrival", value: "2029", unit: "(launch targeted late 2028)", source: "NASA" }
     ],
     relatedTopics: ["nuclear propulsion", "Mars missions", "ion thrusters", "space reactor", "deep space engineering"],
     seoKeywords: "NASA SR-1 Freedom nuclear propulsion, nuclear electric propulsion Mars 2028, HALEU fission reactor space, xenon ion thruster, Brayton cycle spacecraft"

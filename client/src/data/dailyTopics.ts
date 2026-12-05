@@ -42,7 +42,7 @@ export const DAILY_TOPICS: DailyTopic[] = [
     title: "Nuclear Rockets to Mars: DRACO",
     icon: "🚀",
     category: "nasa",
-    description: "NASA & DARPA launch the world's first nuclear thermal rocket in 2026. Mars in 4 months instead of 9.",
+    description: "DARPA and NASA's DRACO nuclear thermal rocket was cancelled in April 2025. Why nuclear rockets could still shorten trips to Mars.",
     learnMoreUrl: "/blog/nuclear-rockets-mars-draco-space-elevators-future-space-travel",
     keywords: ["nuclear propulsion", "DRACO", "Mars mission", "NASA", "space travel"],
   },

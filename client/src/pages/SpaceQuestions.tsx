@@ -1,4 +1,5 @@
 import { Link } from "wouter";
+import { SpaceQuestionsExpansion } from "../components/expansions/SpaceQuestionsExpansion";
 
 const Q = [
   {
@@ -35,6 +36,8 @@ export function SpaceQuestions() {
           <p className="text-slate-700">{item.a}</p>
         </section>
       ))}
+
+      <SpaceQuestionsExpansion />
 
       <p className="text-center text-sm text-slate-600">
         <Link href="/simulator" className="text-[var(--accent-cyan)] hover:underline">Try the orbit simulator</Link>

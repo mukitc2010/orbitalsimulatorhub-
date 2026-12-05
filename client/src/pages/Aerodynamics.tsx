@@ -1,4 +1,5 @@
 import { Link } from "wouter";
+import { AerodynamicsExpansion } from "../components/expansions/AerodynamicsExpansion";
 
 const TOPICS = [
   { id: "lift-drag", title: "Lift, drag, thrust, weight", desc: "The four forces of flight and how they govern aircraft and spacecraft." },
@@ -53,6 +54,8 @@ export function Aerodynamics() {
           ))}
         </div>
       </section>
+
+      <AerodynamicsExpansion />
 
       <div className="rounded-xl bg-slate-50 border border-slate-200 p-5 text-sm text-slate-700">
         <p className="mb-2">
