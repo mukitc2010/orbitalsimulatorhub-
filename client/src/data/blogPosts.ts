@@ -1,5 +1,5 @@
 import spaceNews from "./spaceNews.json";
-import canonicalPosts from "./canonicalPosts.json";
+import blogIndex from "./blogIndex.json";
 
 export type BlogCategory =
   | "nasa-news"
@@ -25,17 +25,29 @@ export interface BlogPost {
   imageUrl?: string;
 }
 
+const bodyModules = import.meta.glob<{ default: { content?: string } }>("./postBodies/*.json");
+
 const dailyNews = spaceNews as BlogPost[];
 const newsSlugs = new Set(dailyNews.map((post) => post.slug));
 
-/** One post per topic. Dated copies 301 via client/public/_redirects. */
+/** Metadata for every canonical post. Bodies load one file at a time. */
 export const BLOG_POSTS: BlogPost[] = [
   ...dailyNews,
-  ...(canonicalPosts as BlogPost[]).filter((post) => !newsSlugs.has(post.slug)),
+  ...(blogIndex as Omit<BlogPost, "content">[])
+    .filter((post) => !newsSlugs.has(post.slug))
+    .map((post) => ({ ...post, content: "" })),
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
   return BLOG_POSTS.find((post) => post.slug === slug);
+}
+
+export function loadPostBody(slug: string): Promise<string> {
+  const news = dailyNews.find((post) => post.slug === slug);
+  if (news?.content) return Promise.resolve(news.content);
+  const loader = bodyModules[`./postBodies/${slug}.json`];
+  if (!loader) return Promise.resolve("");
+  return loader().then((mod) => mod.default.content ?? "");
 }
 
 export function getPostsByCategory(category: BlogPost["category"]): BlogPost[] {

@@ -8,6 +8,7 @@
  *   node scripts/auto-post-blog.js --auto (generates random post)
  */
 
+import { spawnSync } from 'node:child_process';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -106,6 +107,7 @@ function addBlogPost(post) {
     }
     posts.push(post);
     fs.writeFileSync(BLOG_POSTS_FILE, `${JSON.stringify(posts, null, 2)}\n`, 'utf-8');
+    spawnSync(process.execPath, [path.join(__dirname, 'split-blog-bodies.mjs')], { stdio: 'inherit' });
     return { success: true, message: 'Blog post added successfully' };
   } catch (error) {
     return { success: false, message: `Error adding post: ${error.message}` };

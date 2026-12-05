@@ -1,6 +1,6 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { Link, useRoute } from "wouter";
-import { getPostBySlug, getRecentPosts } from "../data/blogPosts";
+import { getPostBySlug, getRecentPosts, loadPostBody } from "../data/blogPosts";
 import { BlogContent } from "../components/BlogContent";
 import { getBlogImage, handleImageError } from "../data/blogImages";
 import { SEO_CONFIGS } from "../data/seo-config";
@@ -13,7 +13,20 @@ const SITE_URL = "https://www.orbitalsimulatorhub.com";
 export function BlogPost() {
   const [match, params] = useRoute<{ slug: string }>("/blog/:slug");
   const post = match && params ? getPostBySlug(params.slug) : null;
+  const [body, setBody] = useState("");
   const recent = getRecentPosts(5).filter((p) => p.slug !== params?.slug);
+
+  useEffect(() => {
+    if (!post) return;
+    let cancel = false;
+    setBody(post.content);
+    void loadPostBody(post.slug).then((text) => {
+      if (!cancel) setBody(text);
+    });
+    return () => {
+      cancel = true;
+    };
+  }, [post]);
 
   useEffect(() => {
     if (!post) return;
@@ -82,7 +95,7 @@ export function BlogPost() {
             <time className="text-xs text-slate-500">{new Date(post.date).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}</time>
           </div>
           <h1 className="headline mb-4">{post.title}</h1>
-          <BlogContent content={post.content} />
+          {body ? <BlogContent content={body} /> : <p className="text-slate-600">Loading article…</p>}
         {post.tags.length > 0 && (
           <div className="mt-6 pt-6 border-t border-slate-200">
             <p className="text-sm text-slate-600 mb-2">Tags:</p>

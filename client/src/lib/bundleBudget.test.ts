@@ -38,7 +38,7 @@ function staticGraph(start: string): Map<string, string> {
       continue;
     }
     seen.set(file, source);
-    const withoutDynamics = source.replace(DYNAMIC_IMPORT, "");
+    const withoutDynamics = source.replace(DYNAMIC_IMPORT, "").replace(/import\s+type\s+[\s\S]*?from\s+["'][^"']+["'];?/g, "");
     for (const match of withoutDynamics.matchAll(STATIC_IMPORT)) {
       const next = resolveImport(file, match[1]);
       if (next && !seen.has(next)) queue.push(next);

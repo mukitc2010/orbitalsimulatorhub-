@@ -16,6 +16,7 @@
  * closed when the provider is unavailable, preventing uncited content updates.
  */
 
+import { spawnSync } from 'node:child_process';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -190,6 +191,7 @@ function appendBlogPost(post) {
   }
   posts.push(post);
   fs.writeFileSync(BLOG_FILE, `${JSON.stringify(posts, null, 2)}\n`);
+  spawnSync(process.execPath, [path.join(ROOT, 'scripts/split-blog-bodies.mjs')], { stdio: 'inherit' });
 }
 
 // ─── Generate daily content JSON ───────────────────────

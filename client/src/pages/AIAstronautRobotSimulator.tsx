@@ -96,7 +96,7 @@ export function AIAstronautRobotSimulator() {
           {(picker==="robot"?ROBOT_TYPES:picker==="environment"?ENVIRONMENTS:picker==="sensors"?SENSORS:picker==="task"?TASKS:[]).map(option=>{
             const chosen=picker==="robot"?robotType===option.id:picker==="environment"?environment===option.id:picker==="sensors"?sensors.has(option.id):selectedTask===option.id;
             return <button type="button" key={option.id} aria-pressed={chosen} onClick={()=>{if(picker==="robot")setRobotType(option.id);if(picker==="environment")setEnvironment(option.id);if(picker==="task")setSelectedTask(option.id);if(picker==="sensors")toggleSensor(option.id);else setPicker(null)}}>
-              <img src={`/robot-previews/${picker}-${option.id}.png`} alt={`${option.label} simulator preview`}/><strong>{option.label}</strong><small>{chosen?"Selected":"Select"}</small>
+              <img src={`/robot-previews/${picker}-${option.id}.webp`} alt={`${option.label} simulator preview`} width={480} height={270} loading="lazy" decoding="async" onError={(e)=>{const img=e.currentTarget; if(img.dataset.fallback) return; img.dataset.fallback="1"; img.src=img.src.replace(/\.webp$/,".png");}}/><strong>{option.label}</strong><small>{chosen?"Selected":"Select"}</small>
             </button>;
           })}
           </div>
@@ -162,7 +162,7 @@ export function AIAstronautRobotSimulator() {
                     border: `1px solid ${robotType === r.id ? "rgba(0,217,255,0.5)" : "rgba(148,163,184,0.2)"}`,
                   }}
                 >
-                  <img className="robot-option-image" src={`/robot-previews/robot-${r.id}.png`} alt="" loading="lazy"/>
+                  <img className="robot-option-image" src={`/robot-previews/robot-${r.id}.webp`} alt="" width={480} height={270} loading="lazy" decoding="async" onError={(e)=>{const img=e.currentTarget; if(img.dataset.fallback) return; img.dataset.fallback="1"; img.src=img.src.replace(/\.webp$/,".png");}}/>
                   <span className="text-sm font-semibold" style={{ color: "var(--text-primary)" }}>{r.label}</span>
                   <span className="text-xs block mt-0.5" style={{ color: "var(--text-muted)" }}>{r.desc}</span>
                 </button>
@@ -182,7 +182,7 @@ export function AIAstronautRobotSimulator() {
                     border: `1px solid ${sensors.has(s.id) ? "rgba(0,217,255,0.4)" : "rgba(148,163,184,0.2)"}`,
                   }}
                 >
-                  <img className="robot-sensor-image" src={`/robot-previews/sensors-${s.id}.png`} alt="" loading="lazy"/>
+                  <img className="robot-sensor-image" src={`/robot-previews/sensors-${s.id}.webp`} alt="" width={480} height={270} loading="lazy" decoding="async" onError={(e)=>{const img=e.currentTarget; if(img.dataset.fallback) return; img.dataset.fallback="1"; img.src=img.src.replace(/\.webp$/,".png");}}/>
                   <span style={{ color: "var(--text-primary)" }}>{s.label}</span>
                 </button>
               ))}
@@ -221,11 +221,11 @@ export function AIAstronautRobotSimulator() {
                   🤖 Your Robot Build
                 </h3>
                 <div className="robot-build-badges" role="group" aria-label="Your robot build choices">
-                  <button type="button" aria-label={`Change robot: ${ROBOT_TYPES.find(r=>r.id===robotType)?.label}`} onClick={()=>setPicker("robot")}><img src={`/robot-previews/robot-${robotType}.png`} alt=""/><span><small>ROBOT / CHANGE</small>{ROBOT_TYPES.find(r=>r.id===robotType)?.label}</span></button>
-                  <button type="button" aria-label={`Change environment: ${ENVIRONMENTS.find(e=>e.id===environment)?.label}`} onClick={()=>setPicker("environment")}><img src={`/robot-previews/environment-${environment}.png`} alt=""/><span><small>ENVIRONMENT / CHANGE</small>{ENVIRONMENTS.find(e=>e.id===environment)?.label}</span></button>
-                  {Array.from(sensors).map(id=><button type="button" key={id} aria-label={`Change sensors: ${SENSORS.find(x=>x.id===id)?.label}`} onClick={()=>setPicker("sensors")}><img src={`/robot-previews/sensors-${id}.png`} alt=""/><span><small>SENSOR / EDIT</small>{SENSORS.find(x=>x.id===id)?.label}</span></button>)}
+                  <button type="button" aria-label={`Change robot: ${ROBOT_TYPES.find(r=>r.id===robotType)?.label}`} onClick={()=>setPicker("robot")}><img src={`/robot-previews/robot-${robotType}.webp`} alt="" width={96} height={54} decoding="async" onError={(e)=>{const img=e.currentTarget; if(img.dataset.fallback) return; img.dataset.fallback="1"; img.src=img.src.replace(/\.webp$/,".png");}}/><span><small>ROBOT / CHANGE</small>{ROBOT_TYPES.find(r=>r.id===robotType)?.label}</span></button>
+                  <button type="button" aria-label={`Change environment: ${ENVIRONMENTS.find(e=>e.id===environment)?.label}`} onClick={()=>setPicker("environment")}><img src={`/robot-previews/environment-${environment}.webp`} alt="" width={96} height={54} decoding="async" onError={(e)=>{const img=e.currentTarget; if(img.dataset.fallback) return; img.dataset.fallback="1"; img.src=img.src.replace(/\.webp$/,".png");}}/><span><small>ENVIRONMENT / CHANGE</small>{ENVIRONMENTS.find(e=>e.id===environment)?.label}</span></button>
+                  {Array.from(sensors).map(id=><button type="button" key={id} aria-label={`Change sensors: ${SENSORS.find(x=>x.id===id)?.label}`} onClick={()=>setPicker("sensors")}><img src={`/robot-previews/sensors-${id}.webp`} alt="" width={96} height={54} decoding="async" onError={(e)=>{const img=e.currentTarget; if(img.dataset.fallback) return; img.dataset.fallback="1"; img.src=img.src.replace(/\.webp$/,".png");}}/><span><small>SENSOR / EDIT</small>{SENSORS.find(x=>x.id===id)?.label}</span></button>)}
                   <button type="button" className="robot-add-sensor" onClick={()=>setPicker("sensors")}>Edit sensors</button>
-                  <button type="button" aria-label={`Change task: ${TASKS.find(t=>t.id===selectedTask)?.label||"Choose a task"}`} onClick={()=>setPicker("task")}><img src={`/robot-previews/task-${selectedTask||"inspect"}.png`} alt=""/><span><small>TASK / CHANGE</small>{TASKS.find(t=>t.id===selectedTask)?.label||"Choose a task"}</span></button>
+                  <button type="button" aria-label={`Change task: ${TASKS.find(t=>t.id===selectedTask)?.label||"Choose a task"}`} onClick={()=>setPicker("task")}><img src={`/robot-previews/task-${selectedTask||"inspect"}.webp`} alt="" width={96} height={54} decoding="async" onError={(e)=>{const img=e.currentTarget; if(img.dataset.fallback) return; img.dataset.fallback="1"; img.src=img.src.replace(/\.webp$/,".png");}}/><span><small>TASK / CHANGE</small>{TASKS.find(t=>t.id===selectedTask)?.label||"Choose a task"}</span></button>
                 </div>
               </div>
 
@@ -328,7 +328,7 @@ export function AIAstronautRobotSimulator() {
                   border: `1px solid ${environment === e.id ? "rgba(0,217,255,0.5)" : "rgba(148,163,184,0.2)"}`,
                 }}
               >
-                <img className="robot-option-image" src={`/robot-previews/environment-${e.id}.png`} alt="" loading="lazy"/>
+                <img className="robot-option-image" src={`/robot-previews/environment-${e.id}.webp`} alt="" width={480} height={270} loading="lazy" decoding="async" onError={(e)=>{const img=e.currentTarget; if(img.dataset.fallback) return; img.dataset.fallback="1"; img.src=img.src.replace(/\.webp$/,".png");}}/>
                 <span className="font-semibold text-sm" style={{ color: "var(--text-primary)" }}>{e.label}</span>
                 <span className="text-xs block mt-0.5" style={{ color: "var(--text-muted)" }}>{e.desc}</span>
               </button>
@@ -381,7 +381,7 @@ export function AIAstronautRobotSimulator() {
                   border: `1px solid ${selectedTask === t.id ? "rgba(0,217,255,0.5)" : "rgba(148,163,184,0.2)"}`,
                 }}
               >
-                <img className="robot-sensor-image" src={`/robot-previews/task-${t.id}.png`} alt="" loading="lazy"/>
+                <img className="robot-sensor-image" src={`/robot-previews/task-${t.id}.webp`} alt="" width={480} height={270} loading="lazy" decoding="async" onError={(e)=>{const img=e.currentTarget; if(img.dataset.fallback) return; img.dataset.fallback="1"; img.src=img.src.replace(/\.webp$/,".png");}}/>
                 <span className="font-semibold" style={{ color: "var(--text-primary)" }}>{t.label}</span>
               </button>
             ))}

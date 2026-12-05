@@ -1,6 +1,5 @@
 import { useLayoutEffect, useRef } from "react";
 import { useLocation } from "wouter";
-import { getSEOConfig, NOINDEX_PATHS } from "../data/seo-config";
 import { normalizePath } from "../lib/normalizePath";
 
 const DEFAULT_TITLE = "Orbital Mechanics Simulator — Free 3D Satellite Orbit Simulator | NASA & Space Study";
@@ -45,7 +44,7 @@ export function SEOHead() {
   useLayoutEffect(() => {
     let cancel = false;
 
-    const apply = (config: ReturnType<typeof getSEOConfig>) => {
+    const apply = (config: { title?: string; description?: string; keywords?: string; ogTitle?: string; ogDescription?: string } | null, noindexPaths: Set<string>) => {
       if (cancel) return;
       const isHome = cleanPath === "/";
       const title = config?.title ?? (isHome ? DEFAULT_TITLE : titleFromPath(cleanPath));
@@ -59,7 +58,7 @@ export function SEOHead() {
       prevTitle.current = title;
 
       const known = Boolean(config);
-      const noindex = !known || NOINDEX_PATHS.has(cleanPath);
+      const noindex = !known || noindexPaths.has(cleanPath);
 
       setMeta("description", description);
       setMeta("keywords", keywords);
@@ -82,13 +81,16 @@ export function SEOHead() {
       else document.querySelector('link[rel="canonical"]')?.remove();
     };
 
-    apply(getSEOConfig(cleanPath));
-    if (cleanPath.startsWith("/blog/") && !cleanPath.startsWith("/blog/category/")) {
-      void import("../data/blogSeo").then(({ blogPostSEO }) => {
-        const blog = blogPostSEO(cleanPath);
-        if (blog) apply(blog);
-      });
-    }
+    void import("../data/seo-config").then(({ getSEOConfig, NOINDEX_PATHS }) => {
+      if (cancel) return;
+      apply(getSEOConfig(cleanPath), NOINDEX_PATHS);
+      if (cleanPath.startsWith("/blog/") && !cleanPath.startsWith("/blog/category/")) {
+        void import("../data/blogSeo").then(({ blogPostSEO }) => {
+          const blog = blogPostSEO(cleanPath);
+          if (blog && !cancel) apply(blog, NOINDEX_PATHS);
+        });
+      }
+    });
 
     return () => {
       cancel = true;

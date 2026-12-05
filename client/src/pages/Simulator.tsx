@@ -1,6 +1,8 @@
-import { useState, useCallback, useRef, useEffect } from "react";
+import { lazy, Suspense, useState, useCallback, useRef, useEffect } from "react";
 import { Link } from "wouter";
-import { EarthVisualization, type SatelliteState } from "../components/EarthVisualization";
+import type { SatelliteState } from "../components/EarthVisualization";
+
+const EarthVisualization = lazy(() => import("../components/EarthVisualization").then((m) => ({ default: m.EarthVisualization })));
 import { FAQSchema } from "../components/FAQSchema";
 import { SatelliteCreationForm } from "../components/SatelliteCreationForm";
 import { SimulatorInfoPanel } from "../components/SimulatorInfoPanel";
@@ -26,6 +28,7 @@ const SIMULATOR_FAQS = [
 export function Simulator() {
   const [satellites, setSatellites] = useState<SatelliteState[]>([]);
   const [playing, setPlaying] = useState(false);
+  const [show3d, setShow3d] = useState(false);
   const [speedIdx, setSpeedIdx] = useState(0);
   const satellitesRef = useRef<SatelliteState[]>([]);
   satellitesRef.current = satellites;
@@ -209,7 +212,19 @@ export function Simulator() {
               <a className="text-xs text-[var(--accent-cyan)] font-medium hover:underline">Compare Earth vs Mars orbit →</a>
             </Link>
           </div>
-          <EarthVisualization satellites={satellites} scale={SCALE} />
+          {show3d ? (
+            <Suspense fallback={<div className="h-[520px] rounded-xl bg-slate-950" aria-hidden="true" />}>
+              <EarthVisualization satellites={satellites} scale={SCALE} />
+            </Suspense>
+          ) : (
+            <button
+              type="button"
+              className="flex h-[520px] w-full items-center justify-center rounded-xl bg-slate-950 text-sm font-semibold text-cyan-200"
+              onClick={() => setShow3d(true)}
+            >
+              Start 3D view
+            </button>
+          )}
           <p className="text-xs text-slate-500 mt-1 mb-2" aria-hidden="true">
             What you&apos;re seeing: you&apos;re looking at Earth from space. Each dot is a satellite; the line behind it is the path it has taken.
           </p>
