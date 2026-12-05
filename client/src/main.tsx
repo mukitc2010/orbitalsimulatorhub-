@@ -3,11 +3,7 @@ import { createRoot } from "react-dom/client";
 import { ErrorBoundary } from "./ErrorBoundary";
 import { ThemeProvider } from "./lib/ThemeContext";
 import App from "./App";
-import { afterFirstInteraction } from "./lib/afterInteraction";
-
-afterFirstInteraction(() => {
-  void import("./index.css");
-});
+import "./index.css";
 
 // Apply saved theme before React renders to prevent flash
 (function () {

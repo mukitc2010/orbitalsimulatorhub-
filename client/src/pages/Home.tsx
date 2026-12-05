@@ -1,19 +1,20 @@
-import { lazy, Suspense, useEffect, useState } from "react";
+import { lazy, Suspense } from "react";
 import { Link } from "wouter";
 import { ShareBar } from "../components/ShareBar";
 import { EARTH_RADIUS_KM, MU_EARTH_KM3_S2 } from "../../../shared/const";
-import { afterFirstInteraction } from "../lib/afterInteraction";
+import { useWhenReady } from "../lib/whenReady";
 
 const HomeRest = lazy(() => import("./HomeRest").then((m) => ({ default: m.HomeRest })));
 
 function BelowHero() {
-  const [arm, setArm] = useState(false);
-  useEffect(() => afterFirstInteraction(() => setArm(true)), []);
-  if (!arm) return null;
+  const ready = useWhenReady(() => document.getElementById("home-below"));
+  if (!ready) return <div id="home-below" style={{ minHeight: "20rem" }} aria-hidden="true" />;
   return (
-    <Suspense fallback={null}>
-      <HomeRest />
-    </Suspense>
+    <div id="home-below">
+      <Suspense fallback={<div style={{ minHeight: "20rem" }} aria-hidden="true" />}>
+        <HomeRest />
+      </Suspense>
+    </div>
   );
 }
 

@@ -1,6 +1,6 @@
-import { useEffect, useRef } from "react";
+import { useLayoutEffect, useRef } from "react";
 import { useLocation } from "wouter";
-import { afterFirstInteraction } from "../lib/afterInteraction";
+import { getSEOConfig, NOINDEX_PATHS } from "../data/seo-config";
 import { normalizePath } from "../lib/normalizePath";
 
 const DEFAULT_TITLE = "Orbital Mechanics Simulator — Free 3D Satellite Orbit Simulator | NASA & Space Study";
@@ -42,7 +42,7 @@ export function SEOHead() {
   const cleanPath = normalizePath(path);
   const prevTitle = useRef(document.title);
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     let cancel = false;
 
     const apply = (config: { title?: string; description?: string; keywords?: string; ogTitle?: string; ogDescription?: string } | null, noindexPaths: Set<string>) => {
@@ -82,22 +82,15 @@ export function SEOHead() {
       else document.querySelector('link[rel="canonical"]')?.remove();
     };
 
-    const run = () => {
-    void import("../data/seo-config").then(({ getSEOConfig, NOINDEX_PATHS }) => {
-      if (cancel) return;
-      apply(getSEOConfig(cleanPath), NOINDEX_PATHS);
-      if (cleanPath.startsWith("/blog/") && !cleanPath.startsWith("/blog/category/")) {
-        void import("../data/blogSeo").then(({ blogPostSEO }) => {
-          const blog = blogPostSEO(cleanPath);
-          if (blog && !cancel) apply(blog, NOINDEX_PATHS);
-        });
-      }
-    });
-    };
-    const stop = afterFirstInteraction(run);
+    apply(getSEOConfig(cleanPath), NOINDEX_PATHS);
+    if (cleanPath.startsWith("/blog/") && !cleanPath.startsWith("/blog/category/")) {
+      void import("../data/blogSeo").then(({ blogPostSEO }) => {
+        const blog = blogPostSEO(cleanPath);
+        if (blog && !cancel) apply(blog, NOINDEX_PATHS);
+      });
+    }
     return () => {
       cancel = true;
-      stop();
       document.title = prevTitle.current;
     };
   }, [cleanPath]);

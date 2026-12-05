@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect, useState } from "react";
+import { lazy, Suspense } from "react";
 import { Home } from "./pages/Home";
 import { NotFound } from "./pages/NotFound";
 import { Link, Route, Router, Switch, useLocation } from "wouter";
@@ -7,7 +7,7 @@ import { Footer } from "./components/Footer";
 import { BlogHero } from "./components/BlogHero";
 import { SEOHead } from "./components/SEOHead";
 import { useNormalizedLocation } from "./lib/normalizedLocation";
-import { afterFirstInteraction } from "./lib/afterInteraction";
+import { useWhenReady } from "./lib/whenReady";
 import { normalizePath } from "./lib/normalizePath";
 
 
@@ -97,19 +97,8 @@ function blogSlug(path: string): string {
 }
 
 function SimulatorSlot() {
-  const [arm, setArm] = useState(false);
-  useEffect(() => {
-    let cancel = false;
-    const start = () => {
-      if (!cancel) setArm(true);
-    };
-    const stop = afterFirstInteraction(start);
-    return () => {
-      cancel = true;
-      stop();
-    };
-  }, []);
-  if (!arm) return null;
+  const ready = useWhenReady(() => document.getElementById("simulator-rest"));
+  if (!ready) return null;
   return <Suspense fallback={null}><Simulator /></Suspense>;
 }
 
@@ -140,7 +129,7 @@ function Shell() {
                 Start 3D view
               </button>
             </div>
-            <div id="simulator-rest" className="simulator-rest" style={{ minHeight: 3800 }} />
+            <div id="simulator-rest" className="simulator-rest" style={{ minHeight: "32rem" }} />
           </>
         )}
         {slug ? <BlogHero slug={slug} /> : null}
