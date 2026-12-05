@@ -30,7 +30,7 @@ For local checks, put the same variable in `.env`. The live route is the Netlify
 ## Architecture
 
 - **`netlify/functions/asi-agent.ts`** — Netlify Function entry. `netlify.toml` rewrites `/api/asi-agent` to it.
-- **`netlify/functions/asi-agent-handler.ts`** — Claude Opus 5 (`claude-opus-5`) tool loop. Returns `{ reply, actions, toolTrace }`.
+- **`netlify/lib/asi-agent-handler.ts`** — Claude Opus 5 (`claude-opus-5`) tool loop. Returns `{ reply, actions, toolTrace }`. It lives outside `netlify/functions` so Netlify does not publish it as its own endpoint.
 - **`client/src/pages/ASIMissionControl.tsx`** — the mission-control HUD chat. Renders tool-trace chips and turns queued actions into a `/simulator?deploy=LEO,MEO&play=1&speed=4` deep link.
 - **`client/src/pages/Simulator.tsx`** — reads those query params on mount and auto-deploys/plays, so agent orders execute in the real 3D scene.
 
