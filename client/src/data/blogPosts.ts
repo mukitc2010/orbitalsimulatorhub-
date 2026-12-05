@@ -147,7 +147,9 @@ Master the vis-viva equation and you've mastered the core of orbital mechanics. 
     slug: "artemis-ii-launch-pad-ops-february-2026-nasa-begins-countdown",
     title: "Artemis II Launch Pad Ops: NASA Begins Countdown After Successful Fuel Test",
     excerpt: "NASA completed a successful wet dress rehearsal for Artemis II on Feb 19, 2026. Over 700,000 gallons of propellant loaded. Crew in quarantine for March launch. ISS research contributed to Orion life support.",
-    content: `**Artemis II: Launch Pad Operations Underway**
+    content: `**Update, April 2026: Artemis II flew and returned safely.** This post is a February 2026 snapshot of pre-launch work. NASA launched Artemis II on April 1, 2026 and the crew splashed down on April 10, 2026. See "Artemis II Outcome (NASA)" at the end of this post for what NASA has confirmed.
+
+**Artemis II: Launch Pad Operations Underway**
 
 NASA successfully completed a wet dress rehearsal for Artemis II on February 19, 2026, loading over 700,000 gallons of liquid propellant into the Space Launch System (SLS) rocket and demonstrating the full launch countdown. The test proved successful for hydrogen fueling operations—a critical milestone after previous attempts revealed seal issues.
 
@@ -190,6 +192,22 @@ Research on the International Space Station has directly contributed to Artemis 
 
 - **SpaceX Crew-12** launched to the ISS—four crew members began a science expedition
 - **Private astronaut missions:** NASA selected Vast and Axiom Space for the fifth and sixth private astronaut missions to the station (targeted 2027)
+
+---
+
+**Artemis II Outcome (NASA)**
+
+Everything below is from NASA's own mission-completion release, "NASA Welcomes Record-Setting Artemis II Moonfarers Back to Earth" (April 10, 2026; updated May 7, 2026):
+
+- **Launch:** April 1, 2026 at 6:35 p.m. EDT on the SLS rocket from Launch Pad 39B at Kennedy Space Center, with 8.8 million pounds of thrust at liftoff. The crew named their Orion spacecraft Integrity.
+- **Early checkout:** On flight day one the crew and ground teams confirmed the spacecraft was healthy, and NASA deployed four CubeSats from international partners to Earth orbit. On day two Orion's service module fired its main engine to send the crew toward the Moon.
+- **Lunar flyby (April 6):** closest approach was 4,067 miles above the lunar surface. The crew captured more than 7,000 images of the Moon and of a solar eclipse seen from Orion.
+- **Distance record:** 252,756 miles from Earth at the farthest point, farther than any humans have travelled and beyond the Apollo 13 record set in 1970. NASA reports 695,081 miles flown in total.
+- **Testing:** the crew tested Orion's life support systems, flew manual piloting demonstrations to gather data for future rendezvous and docking with human-rated landers, and supported science including the AVATAR tissue and radiation investigation.
+- **Return:** Orion splashed down at 8:07 p.m. EDT (5:07 p.m. PDT) on April 10, 2026 off San Diego, after a nearly 10-day mission. The crew went by helicopter to the USS John P. Murtha for medical checks and returned to Houston on April 11.
+- **Next:** NASA says Artemis III is planned for 2027, a test of integrated operations with commercially built Moon landers in low Earth orbit. NASA says astronauts are scheduled to land near the Moon's South Pole in 2028.
+
+Source: https://www.nasa.gov/news-release/NASA-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/ · Splashdown photos: https://www.nasa.gov/gallery/artemis-ii-splashdown-and-recovery/
 
 ---
 
@@ -275,18 +293,18 @@ Infinity isn't just abstract—it defines escape, approximates dynamics, and des
   {
     slug: "nuclear-rockets-mars-draco-space-elevators-future-space-travel",
     title: "Nuclear Rockets to Mars and Beyond: DRACO, Space Elevators, and the Future of Space Travel",
-    excerpt: "NASA and DARPA are launching the world's first nuclear thermal rocket in 2026. Mars in 4 months instead of 9. Plus: orbital rings, space elevators, and megastructures that could transform humanity's reach.",
+    excerpt: "DARPA and NASA's DRACO nuclear thermal rocket was cancelled in April 2025, but the idea of nuclear rockets for faster Mars trips lives on. Plus: orbital rings, space elevators, and megastructures that could transform humanity's reach.",
     content: `**The Future of Space Travel Is Here**
 
 While chemical rockets have taken us to the Moon and the ISS, they hit a hard limit: fuel efficiency. To reach Mars in a reasonable time, we need something radically better. Enter **nuclear thermal propulsion**—and the megastructures that could one day make space travel as routine as flying across the ocean.
 
 ---
 
-**DRACO: The World's First Nuclear Rocket in Orbit**
+**DRACO: The Nuclear Rocket That Was Cancelled Before Launch**
 
-In late 2025 or early 2026, NASA and DARPA will launch **DRACO** (Demonstration Rocket for Agile Cislunar Operations)—the world's first in-orbit test of a nuclear thermal rocket engine. Lockheed Martin is building the spacecraft; BWX Technologies is developing the reactor. The program budget is nearly $500 million.
+**DRACO** (Demonstration Rocket for Agile Cislunar Operations) was a NASA–DARPA program to fly the first nuclear thermal rocket engine in space. Lockheed Martin was building the spacecraft and BWX Technologies the reactor. **Update (December 2026): the program has ended.** DARPA issued a stop-work memo to Lockheed Martin on 2 April 2025, NASA's TechPort record lists the project as closed out in April 2025, and DARPA's DRACO page now says "This program is now complete." No DRACO engine ever launched, so a nuclear thermal rocket has still not been tested in orbit.
 
-**How it works:** A nuclear reactor heats hydrogen propellant to extreme temperatures. The hot gas shoots out the nozzle, creating thrust. Unlike chemical rockets that burn fuel and oxidizer, nuclear thermal engines use the reactor as a heat source. Result: **2–3 times higher efficiency** than the best chemical engines.
+**How it works:** A nuclear reactor heats hydrogen propellant to extreme temperatures. The hot gas shoots out the nozzle, creating thrust. Unlike chemical rockets that burn fuel and oxidizer, nuclear thermal engines use the reactor as a heat source. Result: **roughly 2–5 times higher specific impulse** than in-space chemical propulsion, according to DARPA.
 
 **Why it matters for Mars:**
 
@@ -298,13 +316,13 @@ In late 2025 or early 2026, NASA and DARPA will launch **DRACO** (Demonstration 
 
 Shorter transit means less cosmic radiation, fewer supplies, and lower risk. NASA aims for crewed Mars missions in the late 2030s or early 2040s—and nuclear propulsion is now a central piece of that plan.
 
-**Safety:** DRACO uses low-enriched uranium (HALEU). The reactor stays cold until it reaches orbit; it will be launched on a Vulcan Centaur rocket with U.S. Space Force support. This isn't science fiction—it's scheduled hardware.
+**Safety (design intent):** DRACO was designed around high-assay low-enriched uranium (HALEU), with the reactor kept cold until it reached orbit. That safety approach is a model for any future nuclear thermal flight, but the DRACO flight itself will not happen.
 
 ---
 
 **From NERVA to DRACO: A 50-Year Journey**
 
-NASA studied nuclear propulsion in the 1960s and 70s through the **NERVA** (Nuclear Engine for Rocket Vehicle Application) program. Ground tests proved the concept, but the program was canceled in 1973. DRACO picks up where NERVA left off—with modern materials, safety protocols, and a clear mission: prove it works in space.
+NASA studied nuclear propulsion in the 1960s and 70s through the **NERVA** (Nuclear Engine for Rocket Vehicle Application) program. Ground tests proved the concept, but the program was canceled in 1973. DRACO was meant to pick up where NERVA left off—with modern materials, safety protocols, and a clear mission: prove it works in space. That demonstration did not happen, but NASA has continued ground testing of nuclear thermal reactor components, including more than 100 cold-flow tests at Marshall Space Flight Center in 2025.
 
 ---
 
@@ -322,8 +340,8 @@ Nuclear rockets are near-term. But what about the far future? Engineers and phys
 
 **The Roadmap: 2026 to 2040**
 
-- **2026:** DRACO launches, demonstrates nuclear thermal propulsion in orbit
-- **2027:** In-space engine tests, data for Mars mission design
+- **April 2025:** DARPA stops work on DRACO; no in-orbit nuclear thermal demonstration is flown
+- **Late 2028 (target):** NASA's SR-1 Freedom flies a fission reactor beyond Earth orbit, demonstrating nuclear electric propulsion—see our [SR-1 Freedom explainer](/blog/nasa-sr1-freedom-nuclear-propulsion-mars-2028)
 - **2030s:** Artemis Moon base, Gateway station, Mars mission development
 - **2040s:** First crewed Mars missions with nuclear propulsion
 - **Beyond:** Orbital rings, space elevators, and megastructures—if we choose to build them
@@ -334,7 +352,9 @@ Nuclear rockets are near-term. But what about the far future? Engineers and phys
 
 Nuclear rockets and megastructures both rely on the same physics: **orbital mechanics**, gravity, and thrust. You can explore these concepts with our [3D orbit simulator](/simulator), [formulas library](/formulas-library), and [orbital mechanics guide](/learn/orbital-mechanics). Understanding how the ISS orbits at 7.66 km/s is the first step toward understanding how we might one day ride an elevator to space.
 
-**Stay updated:** Follow our [Space News](/space-news) and [Mission Timeline](/missions/timeline) for DRACO launch updates and the latest in space exploration.`,
+**Sources (checked December 2026):** NASA TechPort project 105665 (https://techport.nasa.gov/projects/105665) and the DARPA DRACO program page (https://www.darpa.mil/research/programs/demonstration-rocket-for-agile-cislunar-operations).
+
+**Stay updated:** Follow our [Space News](/space-news) and [Mission Timeline](/missions/timeline) for nuclear propulsion updates and the latest in space exploration.`,
     category: "nasa-news",
     date: "2026-02-20",
     tags: ["nuclear propulsion", "DRACO", "Mars mission", "space elevator", "orbital ring", "future space travel", "NASA", "DARPA"],
@@ -347,6 +367,8 @@ Nuclear rockets and megastructures both rely on the same physics: **orbital mech
     content: `**Space News Roundup — February 2026**
 
 **Artemis II: March Launch Target**
+
+Update, April 2026: Artemis II launched April 1, 2026 and the crew splashed down safely on April 10, 2026 after a lunar flyby (source: NASA). The February status below is kept as written.
 
 The first crewed Moon mission in over 50 years is on track for a March 2026 launch. A wet dress rehearsal in early February revealed hydrogen fuel leaks and minor technical issues. Engineers completed repairs—including replacing a suspect filter in ground support equipment at Launch Pad 39B—and scheduled a second fueling test for February 19. The 50-hour countdown began February 17.
 
@@ -639,7 +661,7 @@ Artemis is The next-generation Moon mission designed to:
 
 **Current progress (2026)**
 
-- Artemis II preparing for crewed lunar flyby
+- Artemis II flew a crewed lunar flyby, launching April 1 and splashing down April 10, 2026 (NASA). This post was written in February, before launch.
 - Orion spacecraft testing complete
 - Lunar Gateway station under development
 - New lunar spacesuits being tested
@@ -887,9 +909,9 @@ The HLS is the spacecraft that takes astronauts from Gateway down to the Moon's 
 
 **Artemis I (2022):** Uncrewed test flight—Orion orbited the Moon and returned safely.
 
-**Artemis II (2025):** First crewed flight—astronauts will orbit the Moon but not land.
+**Artemis II (April 2026):** First crewed flight—flew around the Moon and back without landing; launched April 1 and splashed down April 10, 2026.
 
-**Artemis III (2026):** First crewed landing—astronauts will land near the Moon's South Pole.
+**Artemis III (2027):** NASA's current plan is a crewed test of integrated operations with commercially built Moon landers in low Earth orbit. NASA says astronauts are scheduled to land near the Moon's South Pole in 2028.
 
 **Artemis IV+:** Regular missions to build the lunar base and conduct science.
 
@@ -4242,22 +4264,26 @@ Explore how AI guides autonomous systems in our [Space-AGI Roadmap](/research/sp
   {
     slug: "nasa-sr1-freedom-nuclear-propulsion-mars-2028",
     title: "NASA's SR-1 Freedom: Nuclear-Powered Mars Mission Launching 2028",
-    excerpt: "NASA unveiled Space Reactor-1 Freedom — the first nuclear-propelled spacecraft to exit Earth's sphere of influence, carrying xenon ion thrusters powered by a fission reactor.",
+    excerpt: "NASA's Space Reactor-1 Freedom is the first fission-powered spacecraft planned to travel beyond Earth orbit. It demonstrates nuclear electric propulsion (a fission reactor powering electric thrusters), not a nuclear thermal rocket.",
     content: `**Introduction**
 
-NASA announced the Space Reactor-1 Freedom (SR-1 Freedom) mission in March 2026, set to launch in December 2028. This will be the first-ever nuclear-propelled spacecraft to exit Earth's sphere of influence, demonstrating Nuclear Electric Propulsion (NEP) — a technology that could revolutionize deep space exploration and cut Mars transit times dramatically.
+NASA introduced the Space Reactor-1 Freedom (SR-1 Freedom) mission in March 2026 and is targeting a launch in late 2028. NASA describes it as the first fission-powered spacecraft to travel beyond Earth orbit, demonstrating **nuclear electric propulsion (NEP)** — a technology that could change deep space exploration.
+
+**Important distinction:** SR-1 Freedom uses nuclear electric propulsion: a fission reactor makes electricity, and electric thrusters use that electricity to push the spacecraft. It is **not** a nuclear thermal rocket, which heats hydrogen directly in a reactor core (the approach behind the cancelled DARPA/NASA DRACO engine — see our [nuclear thermal propulsion explainer](/blog/nuclear-thermal-propulsion-draco-mars-transit-2026)).
 
 ---
 
 **What is SR-1 Freedom?**
 
-SR-1 Freedom is a technology demonstration mission combining a 20+ kilowatt fission reactor with xenon ion thrusters:
+SR-1 Freedom is a technology demonstration mission that combines a fission reactor with electric propulsion (figures from NASA's SR-1 Freedom mission page):
 
 - **Reactor:** High-Assay Low-Enriched Uranium (HALEU) fission reactor
-- **Power Conversion:** Advanced closed Brayton cycle — a high-efficiency, closed-loop heat engine converting thermal energy to electrical power
-- **Propulsion:** Xenon ion thrusters powered by reactor electricity
-- **Payload:** Three Ingenuity-class Mars helicopters plus science instruments
-- **Timeline:** Launch December 2028, arrive near Mars approximately one year later
+- **Power:** 20 kilowatts electric, using a closed Brayton cycle power conversion system — a closed-loop heat engine that turns reactor heat into electricity
+- **Spacecraft bus:** Power and Propulsion Element generating 48 kilowatts of electrical power
+- **Thrusters:** Advanced Electric Propulsion System, 12-kilowatt Hall thruster (electric, not thermal)
+- **Payload:** SkyFall — three Mars helicopters evolved from Ingenuity, carrying ground-penetrating radar and imagers
+- **Timeline:** NASA lists launch in 2028 (targeting late 2028) and target arrival in 2029, for a Martian flyby and science payload deployment
+- **Operations (NASA, 24 November 2026):** the reactor starts after the spacecraft leaves Earth orbit and runs for an initial period, solar arrays power the cruise to Mars, and the reactor restarts after SkyFall is delivered
 
 This represents a fundamental shift from chemical rockets. Where traditional propulsion provides high thrust for short burns, nuclear electric propulsion delivers continuous low thrust over months, achieving higher total velocity changes with far less propellant.
 
@@ -4268,7 +4294,7 @@ This represents a fundamental shift from chemical rockets. Where traditional pro
 The specific impulse (Isp) advantage of ion propulsion over chemical rockets is dramatic:
 
 - **Chemical rockets:** Isp ≈ 300-450 seconds
-- **Xenon ion thrusters:** Isp ≈ 3,000-12,000 seconds
+- **Electric thrusters (typical ranges):** Hall thrusters, the type SR-1 uses, roughly 1,500-3,000 seconds; gridded ion thrusters up to about 10,000 seconds
 
 The Tsiolkovsky rocket equation shows why this matters:
 
@@ -4276,7 +4302,7 @@ The Tsiolkovsky rocket equation shows why this matters:
 Δv = Isp × g₀ × ln(m_initial / m_final)
 \\\`\\\`\\\`
 
-With 10x higher Isp, ion thrusters achieve the same Δv with exponentially less propellant mass. This means more payload capacity, longer missions, and the ability to reach destinations that chemical rockets simply cannot.
+With several times higher Isp, electric thrusters achieve the same Δv with far less propellant mass. This means more payload capacity, longer missions, and the ability to reach destinations that chemical rockets simply cannot.
 
 The closed Brayton cycle operates at higher efficiency than traditional thermoelectric converters:
 
@@ -4288,16 +4314,15 @@ This thermodynamic efficiency, combined with the compact HALEU reactor, makes th
 
 ---
 
-**Testing Milestones**
+**Related Nuclear Propulsion Testing (nuclear thermal, not SR-1)**
 
-NASA completed critical testing milestones in 2025:
+NASA also tested hardware for a different technology, **nuclear thermal propulsion**, in 2025. Those tests are not part of SR-1 Freedom:
 
-- **100+ cold-flow tests** on a full-scale nuclear rocket reactor prototype at Marshall Space Flight Center — the first such tests since the 1960s NERVA program
-- Validated stable hydrogen flow through the reactor
-- Confirmed the design operates safely without dangerous oscillations
-- Generated "some of the most detailed flow responses for a flight-like space reactor design in more than 50 years"
+- **100+ cold-flow tests** (July–September 2025) on a full-scale, non-nuclear, flight-like reactor engineering development unit at Marshall Space Flight Center, built by BWX Technologies — NASA's first such testing of a flight reactor engineering development unit since the 1960s
+- The tests flowed gaseous nitrogen or helium (not hydrogen) through the unit to reproduce reactor flow conditions, and showed the design was not susceptible to destructive flow-induced vibration
+- NASA's Space Nuclear Propulsion Office described the series as generating "some of the most detailed flow responses for a flight-like space reactor design in more than 50 years"
 
-These tests bridge a 60-year gap in nuclear propulsion development, proving that modern materials and engineering can make space nuclear propulsion safe and reliable.
+SR-1 Freedom's own milestones are different: NASA completed a major mission design review at Glenn Research Center in October 2026 and awarded a $39.3 million contract to Johns Hopkins University Applied Physics Laboratory for the reactor's heat rejection system.
 
 ---
 
@@ -4317,9 +4342,9 @@ Nuclear propulsion solves several fundamental challenges of deep space explorati
 
 SR-1 Freedom is a stepping stone. The technology it demonstrates scales up to crewed missions:
 
-- **SR-1 (2028):** 20 kW demo, unmanned, Mars flyby
-- **Future cargo missions:** 100+ kW reactors pre-positioning supplies at Mars
-- **Crewed transit vehicles:** Megawatt-class reactors cutting Mars transit from 9 months to potentially 3-4 months
+- **SR-1 (late 2028 target):** 20 kWe reactor demo, uncrewed, Mars flyby and SkyFall delivery
+- **Future cargo missions (concept, not an announced NASA mission):** 100+ kW reactors pre-positioning supplies at Mars
+- **Crewed transit vehicles (long-term concept):** Megawatt-class reactors that could cut Mars transit from 9 months to perhaps 3-4 months
 
 Combined with NASA's Artemis program building lunar infrastructure, nuclear propulsion creates a realistic pathway to sustainable Mars exploration.
 
@@ -4328,6 +4353,11 @@ Combined with NASA's Artemis program building lunar infrastructure, nuclear prop
 **Conclusion**
 
 SR-1 Freedom represents the most significant propulsion advancement since the Space Shuttle. By demonstrating nuclear electric propulsion beyond Earth orbit, NASA is laying the foundation for a new era of deep space exploration. The fusion of nuclear engineering and space engineering makes missions possible that were pure science fiction a decade ago.
+
+**Sources (checked December 2026):**
+- NASA, "Space Reactor-1 Freedom" mission page: https://www.nasa.gov/mission/space-reactor-1-freedom/
+- NASA, "Teams Lock in Mission Architecture for NASA's SR-1 Freedom" (24 November 2026): https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/
+- NASA, "NASA Testing Advances Space Nuclear Propulsion Capabilities" (27 January 2026), for the nuclear thermal cold-flow tests: https://www.nasa.gov/directorates/stmd/tech-demo-missions-program/space-nuclear-propulsion-snp/nasa-testing-advances-space-nuclear-propulsion-capabilities/
 
 Calculate orbital transfers and trajectory planning in our [orbit simulator](/simulator) and explore the [space engineering formulas library](/formulas-library).`,
     category: "space-engineering",
@@ -6696,13 +6726,13 @@ Multi-agent orchestration is the bridge between today's narrow AI and tomorrow's
   },
   {
     slug: "nuclear-thermal-propulsion-draco-mars-transit-2026",
-    title: "Nuclear Thermal Propulsion: How NASA's DRACO Engine Cuts Mars Transit to 3 Months",
-    excerpt: "NASA's DRACO nuclear thermal rocket achieves 900+ seconds of specific impulse — twice chemical rockets — potentially reducing Earth-to-Mars transit from 7 months to 100 days.",
+    title: "Nuclear Thermal Propulsion for Mars: What the Cancelled DRACO Engine Was Meant to Prove",
+    excerpt: "DARPA and NASA's DRACO nuclear thermal rocket was cancelled in April 2025, before any engine flew. Here is the physics it was meant to prove: roughly 900 seconds of specific impulse, twice chemical rockets, and shorter Mars transits.",
     content: `**Introduction**
 
 Chemical rockets got us to the Moon, but they may not be enough for Mars. The transit time with conventional propulsion is 7-9 months each way — exposing crews to cosmic radiation, muscle atrophy, and psychological strain. Nuclear thermal propulsion (NTP) could cut that to 3-4 months by delivering roughly twice the efficiency of chemical engines.
 
-NASA's Demonstration Rocket for Agile Cislunar Operations (DRACO) program, in partnership with DARPA and Lockheed Martin, is building the first nuclear thermal rocket engine for space testing by 2027.
+**Status (updated December 2026): DRACO was cancelled before flight.** The Demonstration Rocket for Agile Cislunar Operations (DRACO) was a NASA–DARPA partnership, with Lockheed Martin and BWX Technologies, to build and flight-test the first nuclear thermal rocket engine in space, originally targeted for 2027. DARPA issued a stop-work memo to Lockheed Martin on 2 April 2025, NASA's TechPort record lists the project as closed out in April 2025, and DARPA's DRACO page now reads "This program is now complete." No DRACO engine was launched. The sections below describe the design the program was pursuing and the physics behind it; NASA has continued nuclear thermal propulsion technology work since.
 
 ---
 
@@ -6728,7 +6758,7 @@ Doubling Isp means the same Δv with exponentially less propellant. For a Mars t
 
 ---
 
-**DRACO Engine Specifications**
+**DRACO Design Targets (program cancelled before flight)**
 
 | Parameter | Value |
 |---|---|
@@ -6738,7 +6768,7 @@ Doubling Isp means the same Δv with exponentially less propellant. For a Mars t
 | Thrust class | 25,000 lbf (111 kN) |
 | Reactor temperature | ~2,700 K |
 | Development partners | NASA, DARPA, Lockheed Martin, BWX Technologies |
-| First space test | Targeted 2027 |
+| First space test | Planned for 2027; never flown (program ended April 2025) |
 
 ---
 
@@ -6786,9 +6816,13 @@ Combined with in-space refueling, NTP could make the solar system accessible the
 
 **Conclusion**
 
-Nuclear thermal propulsion is not science fiction — it's engineering in progress. DRACO represents a paradigm shift: from the chemical rockets that defined the Space Age to nuclear engines that will define the Mars Age. The physics is clear, the technology is maturing, and the need is urgent.
+Nuclear thermal propulsion is real engineering with real test data, but DRACO itself will not fly: it was cancelled in April 2025, so no nuclear thermal engine has yet been demonstrated in space. The physics has not changed. Heating hydrogen in a reactor still offers roughly two to five times the specific impulse of in-space chemical propulsion (DARPA's figure), and NASA continues NTP technology work. For NASA's current flight-bound nuclear mission, which uses nuclear electric rather than nuclear thermal propulsion, read our [SR-1 Freedom explainer](/blog/nasa-sr1-freedom-nuclear-propulsion-mars-2028).
 
 **Calculate orbital transfers and Δv budgets with our [Orbit Calculators](/calculators) and explore the [Formulas Library](/formulas-library).**
+
+**Sources (checked December 2026):**
+- NASA TechPort, "Demonstration Rocket for Agile Cis-lunar Operations (DRACO)", project 105665: closed out April 2025; DARPA stop-work memo to Lockheed Martin dated 2 April 2025. https://techport.nasa.gov/projects/105665
+- DARPA, DRACO program page ("This program is now complete"). https://www.darpa.mil/research/programs/demonstration-rocket-for-agile-cislunar-operations
 
 **Recommended Reading:**
 - [Space Propulsion Analysis and Design](https://www.amazon.com/dp/0070606331?tag=hubdepot-20)

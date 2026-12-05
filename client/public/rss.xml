@@ -5,7 +5,7 @@
     <link>https://www.orbitalsimulatorhub.com/blog</link>
     <description>Space technology, orbital mechanics, spacecraft simulation, robotics, artificial intelligence, and Space-AGI research.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 20:31:45 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:09:35 GMT</lastBuildDate>
     <generator>OrbitalSimulatorHub RSS Generator</generator>
     <atom:link href="https://www.orbitalsimulatorhub.com/rss.xml" rel="self" type="application/rss+xml" />
     <image>
@@ -5432,10 +5432,10 @@
       <author>OrbitalSimulatorHub</author>
     </item>
     <item>
-      <title>Nuclear Thermal Propulsion: How NASA&apos;s DRACO Engine Cuts Mars Transit to 3 Months</title>
+      <title>Nuclear Thermal Propulsion for Mars: What the Cancelled DRACO Engine Was Meant to Prove</title>
       <link>https://www.orbitalsimulatorhub.com/blog/nuclear-thermal-propulsion-draco-mars-transit-2026</link>
       <guid isPermaLink="true">https://www.orbitalsimulatorhub.com/blog/nuclear-thermal-propulsion-draco-mars-transit-2026</guid>
-      <description>NASA&apos;s DRACO nuclear thermal rocket achieves 900+ seconds of specific impulse — twice chemical rockets — potentially reducing Earth-to-Mars transit from 7 months to 100 days.</description>
+      <description>DARPA and NASA&apos;s DRACO nuclear thermal rocket was cancelled in April 2025, before any engine flew. Here is the physics it was meant to prove: roughly 900 seconds of specific impulse, twice chemical rockets, and shorter Mars transits.</description>
       <pubDate>Sun, 05 Apr 2026 00:00:00 GMT</pubDate>
       <category>space-engineering</category>
       <author>OrbitalSimulatorHub</author>
@@ -5687,7 +5687,7 @@
       <title>NASA&apos;s SR-1 Freedom: Nuclear-Powered Mars Mission Launching 2028</title>
       <link>https://www.orbitalsimulatorhub.com/blog/nasa-sr1-freedom-nuclear-propulsion-mars-2028</link>
       <guid isPermaLink="true">https://www.orbitalsimulatorhub.com/blog/nasa-sr1-freedom-nuclear-propulsion-mars-2028</guid>
-      <description>NASA unveiled Space Reactor-1 Freedom — the first nuclear-propelled spacecraft to exit Earth&apos;s sphere of influence, carrying xenon ion thrusters powered by a fission reactor.</description>
+      <description>NASA&apos;s Space Reactor-1 Freedom is the first fission-powered spacecraft planned to travel beyond Earth orbit. It demonstrates nuclear electric propulsion (a fission reactor powering electric thrusters), not a nuclear thermal rocket.</description>
       <pubDate>Thu, 26 Mar 2026 00:00:00 GMT</pubDate>
       <category>space-engineering</category>
       <author>OrbitalSimulatorHub</author>
@@ -6209,7 +6209,7 @@
       <title>Nuclear Rockets to Mars and Beyond: DRACO, Space Elevators, and the Future of Space Travel</title>
       <link>https://www.orbitalsimulatorhub.com/blog/nuclear-rockets-mars-draco-space-elevators-future-space-travel</link>
       <guid isPermaLink="true">https://www.orbitalsimulatorhub.com/blog/nuclear-rockets-mars-draco-space-elevators-future-space-travel</guid>
-      <description>NASA and DARPA are launching the world&apos;s first nuclear thermal rocket in 2026. Mars in 4 months instead of 9. Plus: orbital rings, space elevators, and megastructures that could transform humanity&apos;s reach.</description>
+      <description>DARPA and NASA&apos;s DRACO nuclear thermal rocket was cancelled in April 2025, but the idea of nuclear rockets for faster Mars trips lives on. Plus: orbital rings, space elevators, and megastructures that could transform humanity&apos;s reach.</description>
       <pubDate>Fri, 20 Feb 2026 00:00:00 GMT</pubDate>
       <category>nasa-news</category>
       <author>OrbitalSimulatorHub</author>

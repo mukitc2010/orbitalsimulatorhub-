@@ -1,10 +1,11 @@
 import { lazy, Suspense } from "react";
 import { Home } from "./pages/Home";
 import { NotFound } from "./pages/NotFound";
-import { Route, Switch } from "wouter";
+import { Route, Router, Switch } from "wouter";
 import { NavigationHeader } from "./components/NavigationHeader";
 import { Footer } from "./components/Footer";
 import { SEOHead } from "./components/SEOHead";
+import { useNormalizedLocation } from "./lib/normalizedLocation";
 
 
 const SpaceMathGame = lazy(() => import("./pages/SpaceMathGame").then((m) => ({ default: m.SpaceMathGame })));
@@ -91,6 +92,7 @@ const PrivacyPolicy = lazy(() => import("./pages/PrivacyPolicy").then((m) => ({ 
 
 function App() {
   return (
+    <Router hook={useNormalizedLocation}>
     <div className="app-shell min-h-screen blueprint-bg flex flex-col">
       <div className="ambient-orb ambient-orb-1" />
       <div className="ambient-orb ambient-orb-2" />
@@ -190,6 +192,7 @@ function App() {
       </main>
       <Footer />
     </div>
+    </Router>
   );
 }
 

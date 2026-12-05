@@ -417,7 +417,7 @@ export function SpacecraftOperations() {
 
   return (
     <div ref={rootRef} className="craft-ops">
-      <header className="top"><div><strong>Spacecraft Operations Simulator</strong><small>Orbital Simulator Hub</small></div><div><b id="clk">T+ 0 s</b><span id="mname"></span></div></header>
+      <header className="top"><div><h1>Spacecraft Operations Simulator</h1><small>Orbital Simulator Hub</small></div><div><b id="clk">T+ 0 s</b><span id="mname"></span></div></header>
       <div className="main">
         <div id="stage"><canvas ref={canvasRef} id="cv" aria-label="3D animated spacecraft with a humanoid repair robot. Drag to rotate, scroll to zoom." /></div>
         <section className="panel" id="ctl" aria-label="Controls">
@@ -460,7 +460,7 @@ export function SpacecraftOperations() {
       <style>{`
         .craft-ops{--bg:#05080f;--panel:rgba(10,17,31,.92);--line:#22314f;--ink:#e9eef8;--mute:#8fa0bf;--blue:#3d7be0;background:var(--bg);color:var(--ink);min-height:calc(100vh - 8rem);display:flex;flex-direction:column;margin:-1.5rem -1rem 0}
         .craft-ops .top{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;border-top:3px solid var(--blue);border-bottom:1px solid var(--line);background:#070d1a}
-        .craft-ops .top strong{display:block}.craft-ops .top small,.craft-ops .top span{color:var(--mute)}
+        .craft-ops .top h1{display:block;margin:0;font-size:1rem;font-weight:700}.craft-ops .top small,.craft-ops .top span{color:var(--mute)}
         .craft-ops .main{position:relative;flex:1;min-height:640px}
         .craft-ops #stage{position:absolute;inset:0}
         .craft-ops #cv{width:100%;height:100%;display:block;touch-action:none;cursor:grab}

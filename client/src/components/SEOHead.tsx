@@ -1,9 +1,18 @@
-import { useEffect, useRef } from "react";
+import { useLayoutEffect, useRef } from "react";
 import { useLocation } from "wouter";
-import { getSEOConfig } from "../data/seo-config";
+import { getSEOConfig, NOINDEX_PATHS } from "../data/seo-config";
+import { normalizePath } from "../lib/normalizePath";
 
 const DEFAULT_TITLE = "Orbital Mechanics Simulator — Free 3D Satellite Orbit Simulator | NASA & Space Study";
 const DEFAULT_DESCRIPTION = "Free orbital mechanics simulator: 3D satellite orbits, AI swarm collision avoidance, 110+ space articles, 500+ astronaut profiles, planet explorer, NASA missions, Space AGI research. ISS 7.66 km/s, Starlink, Mars. No signup.";
+const OFF_HOME_DESCRIPTION = "Space study page on Orbital Simulator Hub.";
+const ROBOTS = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
+
+function titleFromPath(cleanPath: string): string {
+  const last = cleanPath.split("/").filter(Boolean).pop() ?? "Page";
+  const label = last.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+  return `${label} | Orbital Simulator Hub`;
+}
 const SITE_URL = "https://www.orbitalsimulatorhub.com";
 const SITE_NAME = "Orbital Simulator Hub";
 const OG_IMAGE = `${SITE_URL}/og-image.png`;
@@ -42,33 +51,31 @@ function setJsonLd(id: string, data: object) {
 
 export function SEOHead() {
   const [path] = useLocation();
-  const cleanPath = path.split("?")[0].split("#")[0];
+  const cleanPath = normalizePath(path);
   const prevTitle = useRef(document.title);
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     let cancel = false;
 
-    void (async () => {
-      let config = getSEOConfig(cleanPath);
-      if (cleanPath.startsWith("/blog/") && !cleanPath.startsWith("/blog/category/")) {
-        const { blogPostSEO } = await import("../data/blogSeo");
-        config = blogPostSEO(cleanPath) ?? config;
-      }
+    const apply = (config: ReturnType<typeof getSEOConfig>) => {
       if (cancel) return;
-
-      const title = config?.title ?? DEFAULT_TITLE;
-      const description = config?.description ?? DEFAULT_DESCRIPTION;
+      const isHome = cleanPath === "/";
+      const title = config?.title ?? (isHome ? DEFAULT_TITLE : titleFromPath(cleanPath));
+      const description = config?.description ?? (isHome ? DEFAULT_DESCRIPTION : OFF_HOME_DESCRIPTION);
       const keywords = config?.keywords ?? "";
       const ogTitle = config?.ogTitle ?? config?.title ?? title;
       const ogDescription = config?.ogDescription ?? config?.description ?? description;
-      const fullUrl = `${SITE_URL}${cleanPath || "/"}`;
+      const fullUrl = cleanPath === "/" ? `${SITE_URL}/` : `${SITE_URL}${cleanPath}`;
 
       document.title = title;
       prevTitle.current = title;
 
+      const known = Boolean(config);
+      const noindex = !known || NOINDEX_PATHS.has(cleanPath);
+
       setMeta("description", description);
       setMeta("keywords", keywords);
-      setMeta("robots", "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1");
+      setMeta("robots", noindex ? "noindex" : ROBOTS);
 
       setMeta("og:title", ogTitle, true);
       setMeta("og:description", ogDescription, true);
@@ -83,7 +90,8 @@ export function SEOHead() {
       setMeta("twitter:description", ogDescription);
       setMeta("twitter:image", OG_IMAGE);
 
-      setLink("canonical", fullUrl);
+      if (known) setLink("canonical", fullUrl);
+      else document.querySelector('link[rel="canonical"]')?.remove();
 
       setJsonLd("seo-website", {
         "@context": "https://schema.org",
@@ -117,7 +125,15 @@ export function SEOHead() {
           })),
         });
       }
-    })();
+    };
+
+    apply(getSEOConfig(cleanPath));
+    if (cleanPath.startsWith("/blog/") && !cleanPath.startsWith("/blog/category/")) {
+      void import("../data/blogSeo").then(({ blogPostSEO }) => {
+        const blog = blogPostSEO(cleanPath);
+        if (blog) apply(blog);
+      });
+    }
 
     return () => {
       cancel = true;

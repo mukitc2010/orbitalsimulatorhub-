@@ -1,4 +1,5 @@
 import { Link } from "wouter";
+import { HowSatellitesWorkExpansion } from "../components/expansions/HowSatellitesWorkExpansion";
 
 export function HowSatellitesWork() {
   return (
@@ -32,6 +33,8 @@ export function HowSatellitesWork() {
           Communications (phone, internet, TV), navigation (GPS), weather forecasting, Earth observation (climate, agriculture), science (telescopes, Mars rovers rely on orbiters to relay data), and national security. Each mission uses the same physics: <Link href="/formulas-library"><a className="text-[var(--accent-cyan)] hover:underline">orbital velocity</a></Link>, launch, and station-keeping.
         </p>
       </div>
+
+      <HowSatellitesWorkExpansion />
 
       <div className="rounded-xl border-2 border-[var(--accent-cyan)] bg-[var(--accent-cyan)]/5 p-6">
         <h2 className="text-lg font-bold text-slate-800 mb-2">Learn by doing</h2>
