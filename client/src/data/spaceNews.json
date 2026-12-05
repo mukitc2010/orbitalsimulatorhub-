@@ -1,5 +1,55 @@
 [
   {
+    "slug": "space-news-2026-12-05",
+    "title": "Daily Space News - 2026-12-05",
+    "excerpt": "5 recent, attributed space headlines, grouped by planet and mission topic.",
+    "content": "Daily space news desk for 2026-12-05 (America/New_York).\n\nAttributed headlines published within the last 7 days, because fewer than four headlines fell inside 48 hours. Follow each source for the full reporting; publication dates are not necessarily event dates.\n\n## Earth\n\n- [Cygnus XL Deploys Solar Arrays and Orbits Earth Toward Station](https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth-toward-station/) - NASA station, published 2026-11-29.\n\n## Mars\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Neptune\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Mercury\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Venus\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Jupiter\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Saturn\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Uranus\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Moon\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Space\n\n- [APOD: 2026 December 5 – MESSENGER’s First Day](https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/) - NASA, published 2026-12-05.\n\n- [Sols 5091-5096: The Little Camera That Could](https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/) - NASA, published 2026-12-05.\n\n- [Crew Studies Medicine for New Muscle and Cancer Treatments, Insights](https://www.nasa.gov/blogs/spacestation/2026/12/03/crew-studies-medicine-for-new-muscle-and-cancer-treatments-insights/) - NASA station, published 2026-12-03.\n\n- [First Portion of NASA Hybrid Jet Engine Project Yields Successes](https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/) - NASA, published 2026-12-03.\n\n## Coverage note\nOne or more feeds were unavailable; this roundup has partial source coverage.",
+    "category": "nasa-news",
+    "date": "2026-12-05",
+    "tags": [
+      "Space news",
+      "Earth",
+      "Space"
+    ],
+    "sources": [
+      {
+        "title": "Cygnus XL Deploys Solar Arrays and Orbits Earth Toward Station",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth-toward-station/",
+        "source": "NASA station",
+        "published": "2026-11-29T20:16:31+00:00",
+        "topic": "Earth"
+      },
+      {
+        "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+        "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+        "source": "NASA",
+        "published": "2026-12-05T05:05:00+00:00",
+        "topic": "Space"
+      },
+      {
+        "title": "Sols 5091-5096: The Little Camera That Could",
+        "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+        "source": "NASA",
+        "published": "2026-12-05T00:20:06+00:00",
+        "topic": "Space"
+      },
+      {
+        "title": "Crew Studies Medicine for New Muscle and Cancer Treatments, Insights",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/12/03/crew-studies-medicine-for-new-muscle-and-cancer-treatments-insights/",
+        "source": "NASA station",
+        "published": "2026-12-03T19:00:01+00:00",
+        "topic": "Space"
+      },
+      {
+        "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+        "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
+        "source": "NASA",
+        "published": "2026-12-03T18:00:00+00:00",
+        "topic": "Space"
+      }
+    ]
+  },
+  {
     "slug": "space-news-2026-12-04",
     "title": "Daily Space News - 2026-12-04",
     "excerpt": "8 recent, attributed space headlines, grouped by planet and mission topic.",
@@ -68,70 +118,6 @@
         "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
         "source": "NASA",
         "published": "2026-12-03T21:14:28+00:00",
-        "topic": "Space"
-      }
-    ]
-  },
-  {
-    "slug": "space-news-2026-12-03",
-    "title": "Daily Space News - 2026-12-03",
-    "excerpt": "7 recent, attributed space headlines, grouped by planet and mission topic.",
-    "content": "Daily space news desk for 2026-12-03 (America/New_York).\n\nAttributed headlines published within the last 48 hours. Follow each source for the full reporting; publication dates are not necessarily event dates.\n\n## Earth\n\n- [America’s First Homestead Claim](https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/) - NASA, published 2026-12-03.\n\n- [Expedition 74 Crew Reflects on Mission, Honors Teams on Earth](https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/) - NASA, published 2026-12-02.\n\n- [NASA Town Hall Schedule at AGU Fall Meeting](https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/) - NASA, published 2026-12-02.\n\n## Mars\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Neptune\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Mercury\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Venus\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Jupiter\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Saturn\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Uranus\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Moon\n\nNo new eligible headline found in the checked feeds for this topic today.\n\n## Space\n\n- [Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science](https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/) - NASA, published 2026-12-03.\n\n- [Curiosity Blog, Sols 5077-5083: Investigating the Layers](https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/) - NASA, published 2026-12-03.\n\n- [APOD: 2026 December 3 – The Dragon’s Egg](https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/) - NASA, published 2026-12-03.\n\n- [Tons of New Science and Supplies Unpacked and Activated Aboard Station](https://www.nasa.gov/blogs/spacestation/2026/12/02/tons-of-new-science-and-supplies-unpacked-and-activated-aboard-station/) - NASA station, published 2026-12-02.\n\n## Coverage note\nOne or more feeds were unavailable; this roundup has partial source coverage.",
-    "category": "nasa-news",
-    "date": "2026-12-03",
-    "tags": [
-      "Space news",
-      "Earth",
-      "Space"
-    ],
-    "sources": [
-      {
-        "title": "America’s First Homestead Claim",
-        "url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
-        "source": "NASA",
-        "published": "2026-12-03T05:01:00+00:00",
-        "topic": "Earth"
-      },
-      {
-        "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
-        "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
-        "source": "NASA",
-        "published": "2026-12-02T20:22:56+00:00",
-        "topic": "Earth"
-      },
-      {
-        "title": "NASA Town Hall Schedule at AGU Fall Meeting",
-        "url": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/",
-        "source": "NASA",
-        "published": "2026-12-02T17:04:56+00:00",
-        "topic": "Earth"
-      },
-      {
-        "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
-        "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
-        "source": "NASA",
-        "published": "2026-12-03T07:56:43+00:00",
-        "topic": "Space"
-      },
-      {
-        "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
-        "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
-        "source": "NASA",
-        "published": "2026-12-03T07:12:31+00:00",
-        "topic": "Space"
-      },
-      {
-        "title": "APOD: 2026 December 3 – The Dragon’s Egg",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
-        "source": "NASA",
-        "published": "2026-12-03T05:05:00+00:00",
-        "topic": "Space"
-      },
-      {
-        "title": "Tons of New Science and Supplies Unpacked and Activated Aboard Station",
-        "url": "https://www.nasa.gov/blogs/spacestation/2026/12/02/tons-of-new-science-and-supplies-unpacked-and-activated-aboard-station/",
-        "source": "NASA station",
-        "published": "2026-12-02T20:39:32+00:00",
         "topic": "Space"
       }
     ]
