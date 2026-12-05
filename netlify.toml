@@ -30,6 +30,30 @@
   status = 200
   force = true
 
+[[redirects]]
+  from = "/api/chat"
+  to = "/.netlify/functions/chat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/trpc"
+  to = "/.netlify/functions/trpc"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/trpc/*"
+  to = "/.netlify/functions/trpc"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/qsagi/leaderboard"
+  to = "/.netlify/functions/qsagi-leaderboard"
+  status = 200
+  force = true
+
 # SEO 301s. Listed before the SPA catch-all so they win.
 # Both slash forms of each old URL. No force: nothing in the publish
 # directory is a file at these paths, so no asset can shadow them.
