@@ -27,9 +27,10 @@ function updateSEOConfig(updates: z.infer<typeof seoConfigSchema>): { success: b
     let content = fs.readFileSync(SEO_CONFIG_FILE, "utf-8");
     const { path: pagePath, ...seoFields } = updates;
 
-    // Same key as client/src/lib/normalizePath.ts: strip a trailing slash, keep "/".
-    const rawKey = pagePath.split("?")[0].split("#")[0];
-    const pathKey = rawKey.length > 1 && rawKey.endsWith("/") ? rawKey.replace(/\/+$/, "") || "/" : rawKey || "/";
+    // Same key as client/src/lib/normalizePath.ts: strip trailing slashes, keep "/".
+    let pathKey = pagePath.split("?")[0].split("#")[0];
+    while (pathKey.length > 1 && pathKey.endsWith("/")) pathKey = pathKey.slice(0, -1);
+    if (!pathKey) pathKey = "/";
     const configRegex = new RegExp(
       `"${pathKey.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}":\\s*{([\\s\\S]*?)}`,
       "g"

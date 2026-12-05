@@ -1,6 +1,6 @@
 import { useLayoutEffect, useRef } from "react";
 import { useLocation } from "wouter";
-import { getSEOConfig } from "../data/seo-config";
+import { getSEOConfig, NOINDEX_PATHS } from "../data/seo-config";
 import { normalizePath } from "../lib/normalizePath";
 
 const DEFAULT_TITLE = "Orbital Mechanics Simulator — Free 3D Satellite Orbit Simulator | NASA & Space Study";
@@ -70,9 +70,12 @@ export function SEOHead() {
       document.title = title;
       prevTitle.current = title;
 
+      const known = Boolean(config);
+      const noindex = !known || NOINDEX_PATHS.has(cleanPath);
+
       setMeta("description", description);
       setMeta("keywords", keywords);
-      setMeta("robots", ROBOTS);
+      setMeta("robots", noindex ? "noindex" : ROBOTS);
 
       setMeta("og:title", ogTitle, true);
       setMeta("og:description", ogDescription, true);
@@ -87,7 +90,8 @@ export function SEOHead() {
       setMeta("twitter:description", ogDescription);
       setMeta("twitter:image", OG_IMAGE);
 
-      setLink("canonical", fullUrl);
+      if (known) setLink("canonical", fullUrl);
+      else document.querySelector('link[rel="canonical"]')?.remove();
 
       setJsonLd("seo-website", {
         "@context": "https://schema.org",

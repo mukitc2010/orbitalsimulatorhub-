@@ -4,9 +4,9 @@
  * patterns are stored without one. "/" is preserved.
  */
 export function normalizePath(path: string): string {
-  const withoutSuffix = path.split("?")[0].split("#")[0];
-  if (withoutSuffix.length > 1 && withoutSuffix.endsWith("/")) {
-    return withoutSuffix.replace(/\/+$/, "") || "/";
+  let withoutSuffix = path.split("?")[0].split("#")[0];
+  while (withoutSuffix.length > 1 && withoutSuffix.endsWith("/")) {
+    withoutSuffix = withoutSuffix.slice(0, -1);
   }
   return withoutSuffix || "/";
 }

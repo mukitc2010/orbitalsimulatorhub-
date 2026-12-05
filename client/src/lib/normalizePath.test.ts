@@ -11,6 +11,7 @@ describe("normalizePath", () => {
     expect(normalizePath("/blog/")).toBe("/blog");
     expect(normalizePath("/astronauts/neil-armstrong/")).toBe("/astronauts/neil-armstrong");
     expect(normalizePath("/planets/mars//")).toBe("/planets/mars");
+    expect(normalizePath(`/missions/apollo-11/${"/".repeat(40)}`)).toBe("/missions/apollo-11");
     expect(normalizePath("/missions/apollo-11/")).toBe("/missions/apollo-11");
   });
 
