@@ -34,7 +34,7 @@ This error means n8n can't verify your API key. Here's how to fix it:
 
 **Your key should look like:**
 ```
-sk-proj-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+sk-proj-YOUR_KEY
 ```
 
 ---

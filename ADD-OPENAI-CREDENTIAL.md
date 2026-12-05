@@ -29,7 +29,7 @@ The workflows use the **"OpenAI"** credential type. Here's how to add it:
    
 2. **Paste your OpenAI API key** in the "API Key" field:
    ```
-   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
+   sk-proj-YOUR_KEY
    ```
 
 3. **Leave Organization ID blank** (unless you have one)
