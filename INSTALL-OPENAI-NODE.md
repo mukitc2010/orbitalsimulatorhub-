@@ -121,7 +121,7 @@ Since the OpenAI node isn't installed, let's use HTTP Request instead. This is a
 **Method:** POST
 
 **Headers:**
-- `Authorization`: `Bearer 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`
+- `Authorization`: `Bearer sk-proj-YOUR_KEY`
 
 **Body (JSON):**
 ```json

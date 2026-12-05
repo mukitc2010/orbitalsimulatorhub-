@@ -8,6 +8,13 @@
 [build.environment]
   NODE_VERSION = "22.23.4"
 
+# asi-agent previously set Vercel maxDuration = 60.
+# Netlify does not accept a per-function timeout key (it is not in the
+# netlify.toml schema). Every synchronous function, on every plan, stops
+# at 60 seconds. That is the same ceiling, so asi-agent stays synchronous
+# at that platform limit. Background mode can run 15 minutes, but the
+# client gets 202 and the response body is discarded, which this chat
+# handler cannot use.
 [functions]
   node_bundler = "esbuild"
 

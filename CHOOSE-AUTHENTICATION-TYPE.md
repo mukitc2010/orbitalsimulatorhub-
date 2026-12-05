@@ -37,7 +37,7 @@
 
 **You'll see fields:**
 - **Name:** `Authorization`
-- **Value:** `Bearer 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`
+- **Value:** `Bearer sk-proj-YOUR_KEY`
 
 **Paste your API key in the Value field**
 
