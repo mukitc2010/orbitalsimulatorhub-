@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { oracleMessage } from "../lib/oracleReply";
 import { Link } from "wouter";
 import { SEOHead } from "../components/SEOHead";
 
@@ -92,18 +93,20 @@ export function ASIMissionControl() {
       const data = (await res.json()) as {
         reply?: string;
         error?: string;
+        code?: string;
         actions?: AgentAction[];
         toolTrace?: ToolTraceEntry[];
       };
-      if (!res.ok || data.error) {
+      const spoken = oracleMessage(res.status, data);
+      if (spoken.warn) {
         setMessages((prev) => [
           ...prev,
-          { role: "oracle", text: `⚠ ${data.error ?? "Telemetry lost. Please try again."}` },
+          { role: "oracle", text: `⚠ ${spoken.text}` },
         ]);
       } else {
         setMessages((prev) => [
           ...prev,
-          { role: "oracle", text: data.reply ?? "", actions: data.actions, toolTrace: data.toolTrace },
+          { role: "oracle", text: spoken.text, actions: data.actions, toolTrace: data.toolTrace },
         ]);
       }
     } catch {

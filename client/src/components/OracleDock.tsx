@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "wouter";
+import { oracleMessage } from "../lib/oracleReply";
 
 /**
  * ORACLE dock — a compact mission-control agent panel embedded on the
@@ -63,12 +64,13 @@ export function OracleDock({ onDeploy, onSimulate }: OracleDockProps) {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ message: trimmed, history }),
       });
-      const data = (await res.json()) as { reply?: string; error?: string; actions?: AgentAction[] };
-      if (!res.ok || data.error) {
-        setMessages((prev) => [...prev, { role: "oracle", text: `⚠ ${data.error ?? "Telemetry lost."}` }]);
+      const data = (await res.json()) as { reply?: string; error?: string; code?: string; actions?: AgentAction[] };
+      const spoken = oracleMessage(res.status, data);
+      if (spoken.warn) {
+        setMessages((prev) => [...prev, { role: "oracle", text: `⚠ ${spoken.text}` }]);
       } else {
         const executed = data.actions && data.actions.length > 0 ? executeActions(data.actions) : undefined;
-        setMessages((prev) => [...prev, { role: "oracle", text: data.reply ?? "", executed }]);
+        setMessages((prev) => [...prev, { role: "oracle", text: spoken.text, executed }]);
       }
     } catch {
       setMessages((prev) => [...prev, { role: "oracle", text: "⚠ Communication blackout — try again." }]);

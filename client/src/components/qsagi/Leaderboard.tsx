@@ -8,8 +8,15 @@ export function Leaderboard({ scenario }: { scenario: string }) {
     (async () => {
       setErr(null);
       const res = await fetch(`/api/qsagi/leaderboard?scenario=${encodeURIComponent(scenario)}`);
-      const data = await res.json();
-      if (!res.ok) setErr(data.error || "Failed");
+      const raw = await res.text();
+      let data: { error?: string; leaderboard?: unknown[] } = {};
+      try {
+        data = raw ? JSON.parse(raw) : {};
+      } catch {
+        setErr("The leaderboard is offline right now.");
+        return;
+      }
+      if (!res.ok) setErr(data.error || "The leaderboard is offline right now.");
       else setRows(data.leaderboard || []);
     })();
   }, [scenario]);

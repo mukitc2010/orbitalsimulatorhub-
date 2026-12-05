@@ -15,4 +15,18 @@ describe('Netlify mission API', () => {
   it('rejects malformed JSON', async () => {
     expect((await handler({ httpMethod: 'POST', body: '{bad' })).statusCode).toBe(400);
   });
+  it('answers in plain language when the language model key is missing', async () => {
+    const previous = process.env.ANTHROPIC_API_KEY;
+    delete process.env.ANTHROPIC_API_KEY;
+    try {
+      const response = await handler({ httpMethod: 'POST', body: JSON.stringify({ message: 'Tell me a story about a comet' }) });
+      const body = JSON.parse(response.body);
+      expect(response.statusCode).toBe(200);
+      expect(body.code).toBe('model_unavailable');
+      expect(body.reply).toMatch(/isn't connected/i);
+      expect(response.body).not.toMatch(/ANTHROPIC_API_KEY/);
+    } finally {
+      if (previous !== undefined) process.env.ANTHROPIC_API_KEY = previous;
+    }
+  });
 });

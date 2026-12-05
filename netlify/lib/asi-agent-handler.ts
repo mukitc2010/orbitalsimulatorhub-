@@ -166,8 +166,10 @@ export default async function handler(req: ApiRequest, res: ApiResponse) {
 
   const apiKey = process.env.ANTHROPIC_API_KEY;
   if (!apiKey || apiKey.length < 10) {
-    return res.status(500).json({
-      error: "ORACLE is not configured. Add ANTHROPIC_API_KEY in the Netlify environment variables.",
+    console.error("ORACLE language model is not configured.");
+    return res.status(200).json({
+      code: "model_unavailable",
+      reply: "ORACLE's language model isn't connected right now. Orbit math and mission plans still work — ask for a speed, a period, or a LEO, MEO, and GEO demo.",
     });
   }
 
@@ -278,7 +280,11 @@ export default async function handler(req: ApiRequest, res: ApiResponse) {
       return res.status(429).json({ error: "Mission Control is at capacity — try again in a moment." });
     }
     if (err instanceof Anthropic.AuthenticationError) {
-      return res.status(500).json({ error: "ORACLE is misconfigured (invalid ANTHROPIC_API_KEY)." });
+      console.error("ORACLE language model rejected the API key.");
+      return res.status(200).json({
+        code: "model_unavailable",
+        reply: "ORACLE's language model isn't connected right now. Orbit math and mission plans still work — ask for a speed, a period, or a LEO, MEO, and GEO demo.",
+      });
     }
     return res.status(500).json({ error: "Telemetry lost — something went wrong. Please try again." });
   }

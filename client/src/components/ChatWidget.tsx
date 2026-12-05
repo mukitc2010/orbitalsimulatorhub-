@@ -50,18 +50,25 @@ export function ChatWidget() {
         body: JSON.stringify({ message: msg, history }),
       });
 
-      const data = await res.json();
+      const raw = await res.text();
+      let data: { reply?: string; error?: string } = {};
+      try {
+        data = raw ? JSON.parse(raw) : {};
+      } catch {
+        data = { error: "The space chat is offline right now. The simulator, daily challenge, and labs still work." };
+      }
 
       if (!res.ok) {
-        setError(data.error || "Something went wrong");
-        setMessages((m) => [...m, { role: "assistant", content: data.error || "Failed to get a response." }]);
+        const message = data.error || "The space chat is offline right now. The simulator, daily challenge, and labs still work.";
+        setError(message);
+        setMessages((m) => [...m, { role: "assistant", content: message }]);
         return;
       }
 
       setMessages((m) => [...m, { role: "assistant", content: data.reply || "" }]);
     } catch {
-      setError("Failed to connect. Check that the API server is running and OPENAI_API_KEY is set.");
-      setMessages((m) => [...m, { role: "assistant", content: "Could not reach the AI. Add OPENAI_API_KEY in .env and run the local API server." }]);
+      setError("The space chat is offline right now.");
+      setMessages((m) => [...m, { role: "assistant", content: "The space chat is offline right now. The simulator, daily challenge, and labs still work." }]);
     } finally {
       setLoading(false);
     }

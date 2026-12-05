@@ -1,6 +1,6 @@
 import { meetsNodeSecurityBaseline } from "../scripts/check-node-runtime.mjs";
 /** Adapt the existing request handler to Netlify without duplicating mission logic. */
-export async function runApi(api: (req: any, res: any) => unknown, event: { httpMethod: string; body: string | null }) {
+export async function runApi(api: (req: any, res: any) => unknown, event: { httpMethod: string; body: string | null; queryStringParameters?: Record<string, string | undefined> | null }) {
   let statusCode = 200;
   let body = '';
   const headers: Record<string, string> = {
@@ -14,7 +14,7 @@ export async function runApi(api: (req: any, res: any) => unknown, event: { http
   };
   try {
     const payload = event.body ? JSON.parse(event.body) : {};
-    await api({ method: event.httpMethod, body: payload }, response);
+    await api({ method: event.httpMethod, body: payload, query: event.queryStringParameters ?? {} }, response);
     return { statusCode, headers, body };
   } catch {
     return { statusCode: 400, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ error: 'Request could not be processed' }) };
