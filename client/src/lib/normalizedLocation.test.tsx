@@ -33,6 +33,7 @@ it("matches sitemap routes with and without a trailing slash", async () => {
   expect(screen.getByText("astro:neil-armstrong")).toBeInTheDocument();
   expect(screen.queryByText("missing")).not.toBeInTheDocument();
   expect(document.body.textContent).not.toContain("Page not found");
+  window.dispatchEvent(new Event("pointerdown"));
   await waitFor(() => {
     expect(document.title).toBe(getSEOConfig("/astronauts/neil-armstrong")?.title);
   });
@@ -45,6 +46,7 @@ it("resolves /blog/ to the blog index entry", async () => {
   window.history.pushState({}, "", "/blog/");
   render(<Probe />);
   expect(screen.getByText("blog-index")).toBeInTheDocument();
+  window.dispatchEvent(new Event("pointerdown"));
   await waitFor(() => {
     expect(document.title).toBe(getSEOConfig("/blog")?.title);
   });

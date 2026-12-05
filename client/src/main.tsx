@@ -3,12 +3,11 @@ import { createRoot } from "react-dom/client";
 import { ErrorBoundary } from "./ErrorBoundary";
 import { ThemeProvider } from "./lib/ThemeContext";
 import App from "./App";
+import { afterFirstInteraction } from "./lib/afterInteraction";
 
-function loadStyles() {
+afterFirstInteraction(() => {
   void import("./index.css");
-}
-if (typeof requestIdleCallback === "function") requestIdleCallback(loadStyles, { timeout: 1200 });
-else setTimeout(loadStyles, 1);
+});
 
 // Apply saved theme before React renders to prevent flash
 (function () {

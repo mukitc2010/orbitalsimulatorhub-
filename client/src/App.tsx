@@ -7,6 +7,7 @@ import { Footer } from "./components/Footer";
 import { BlogHero } from "./components/BlogHero";
 import { SEOHead } from "./components/SEOHead";
 import { useNormalizedLocation } from "./lib/normalizedLocation";
+import { afterFirstInteraction } from "./lib/afterInteraction";
 import { normalizePath } from "./lib/normalizePath";
 
 
@@ -102,19 +103,10 @@ function SimulatorSlot() {
     const start = () => {
       if (!cancel) setArm(true);
     };
-    const onInteract = () => start();
-    window.addEventListener("pointerdown", onInteract, { once: true });
-    window.addEventListener("keydown", onInteract, { once: true });
-    let idleId = 0;
-    let timer = 0;
-    if (typeof requestIdleCallback === "function") idleId = requestIdleCallback(start, { timeout: 2000 });
-    else timer = window.setTimeout(start, 1);
+    const stop = afterFirstInteraction(start);
     return () => {
       cancel = true;
-      window.removeEventListener("pointerdown", onInteract);
-      window.removeEventListener("keydown", onInteract);
-      if (idleId) cancelIdleCallback(idleId);
-      if (timer) window.clearTimeout(timer);
+      stop();
     };
   }, []);
   if (!arm) return null;
@@ -134,6 +126,9 @@ function Shell() {
       <SEOHead />
       <NavigationHeader />
       <main className="container mx-auto px-4 py-6 max-w-7xl flex-1 relative">
+        {clean === "/" && (
+          <h1 className="lcp-title">Watch a satellite fall around Earth.</h1>
+        )}
         {isSimulator && (
           <>
             <h1 className="lcp-title">3D Orbit Simulator</h1>

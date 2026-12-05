@@ -1,5 +1,6 @@
 import { useEffect, useRef } from "react";
 import { useLocation } from "wouter";
+import { afterFirstInteraction } from "../lib/afterInteraction";
 import { normalizePath } from "../lib/normalizePath";
 
 const DEFAULT_TITLE = "Orbital Mechanics Simulator — Free 3D Satellite Orbit Simulator | NASA & Space Study";
@@ -93,18 +94,10 @@ export function SEOHead() {
       }
     });
     };
-    if (typeof requestIdleCallback === "function") {
-      const id = requestIdleCallback(run, { timeout: 1500 });
-      return () => {
-        cancel = true;
-        cancelIdleCallback(id);
-        document.title = prevTitle.current;
-      };
-    }
-    run();
-
+    const stop = afterFirstInteraction(run);
     return () => {
       cancel = true;
+      stop();
       document.title = prevTitle.current;
     };
   }, [cleanPath]);
